@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
+import thumbs from './scripts/thumbs.mjs';
 import { rehypeBlokovi } from './src/lib/blokovi.mjs';
 import { rehypePojmovnik } from './src/lib/pojmovnik-rehype.mjs';
 
@@ -39,6 +40,7 @@ export default defineConfig({
   base: '/',
   integrations: [
     tailwind({ applyBaseStyles: false }),
+    thumbs(),
   ],
   output: 'static',
   // CSS se upisuje u HTML: preglednik ne čeka zasebnu datoteku prije prikaza.

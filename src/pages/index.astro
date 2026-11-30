@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection, getEntry } from 'astro:content';
+import { thumb } from '../lib/thumb';
 import { buildGraph, webPageNode, ORG_ID } from '../lib/schema';
 
 const site = (await getEntry('settings', 'site'))!.data;
@@ -154,7 +155,7 @@ const jsonLd = await buildGraph([
             />
             <div class="block overflow-hidden flex-shrink-0 h-[130px] lg:h-[160px] bg-bg-pale">
               <img
-                src={article.data.image}
+                src={thumb(article.data.image, 'md')}
                 alt=""
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                 loading="eager"
@@ -206,7 +207,7 @@ const jsonLd = await buildGraph([
               </span>
               <div class="w-14 h-14 flex-shrink-0 rounded-lg overflow-hidden bg-bg-pale">
                 <img
-                  src={article.data.image}
+                  src={thumb(article.data.image, 'sm')}
                   alt={article.data.title}
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   loading="lazy"
@@ -239,7 +240,7 @@ const jsonLd = await buildGraph([
               </span>
               <div class="w-14 h-14 flex-shrink-0 rounded-lg overflow-hidden bg-bg-pale">
                 <img
-                  src={article.data.image}
+                  src={thumb(article.data.image, 'sm')}
                   alt={article.data.title}
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                   loading="lazy"
@@ -272,7 +273,7 @@ const jsonLd = await buildGraph([
               </span>
               <div class="w-14 h-14 flex-shrink-0 rounded-lg overflow-hidden bg-bg-pale">
                 <img
-                  src={article.data.image}
+                  src={thumb(article.data.image, 'sm')}
                   alt={article.data.title}
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                   loading="lazy"
@@ -339,7 +340,7 @@ const jsonLd = await buildGraph([
               />
               <div class="w-24 h-24 flex-shrink-0 bg-bg-pale overflow-hidden">
                 <img
-                  src={article.data.image}
+                  src={thumb(article.data.image, 'sm')}
                   alt=""
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   loading="lazy"
@@ -379,7 +380,7 @@ const jsonLd = await buildGraph([
             />
             <div class="overflow-hidden h-48 flex-shrink-0 bg-bg-pale">
               <img
-                src={article.data.image}
+                src={thumb(article.data.image, 'md')}
                 alt=""
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                 loading="lazy"

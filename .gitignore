@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# manje verzije slika, stvaraju se pri buildu
+public/images/thumbs/
