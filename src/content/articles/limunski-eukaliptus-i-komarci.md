@@ -48,6 +48,8 @@ related_articles:
   - vodič-kroz-vrste-eukaliptusa-od-drveta-do-buketa
   - biljke-protiv-komaraca-mit-ili-stvarna-pomoć
 noindex: false
+metaTitle: "Limunski eukaliptus i komarci: što djeluje, a što ne"
+metaDescription: "Repelenti s OLE-om ili PMD-om iz limunskog eukaliptusa štite od komaraca, a čisto eterično ulje i biljka u tegli ne. Kako ih koristiti i zašto ne kod male djece."
 ---
 
 Limunski eukaliptus visoko je australsko stablo čiji listovi mirišu na limun. Iz njegova ulja dobiva se PMD, jedna od rijetkih tvari biljnog podrijetla za koje postoje dobri dokazi da tjeraju komarce. Pritom treba razlikovati registrirane repelente s PMD-om od čistog eteričnog ulja, koje američki Centar za kontrolu i prevenciju bolesti (CDC) za tu namjenu ne preporučuje. U nastavku saznajte kako djeluje, koliko dugo štiti, kako ga sigurno koristiti uz djecu i kako ga uzgojiti u vrtu ili tegli.

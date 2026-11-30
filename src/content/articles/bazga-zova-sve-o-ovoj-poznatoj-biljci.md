@@ -17,7 +17,6 @@ editors_pick: true
 tags:
   - bazga
   - zdravlje
-metaTitle: "Bazga (zova): sve o ovoj poznatoj biljci"
 noindex: false
 ukratko:
   naslov: Bazga ukratko
@@ -68,6 +67,8 @@ related_articles:
   - bazgine-bobice-kalorije-u-svježem-plodu-soku-i-sirupu
   - čaj-od-bazge-ljekovitost-pravilna-priprema-i-moguće-nuspojave
   - aronija-sastav-upotreba-i-istrazivanja
+metaTitle: "Bazga (zova): prepoznavanje, berba i sigurna upotreba"
+metaDescription: "Kako razlikovati crnu bazgu od otrovne abdovine, kada brati cvjetove i bobice te zašto se bobice jedu samo zrele i kuhane. Što istraživanja kažu o prehladi?"
 ---
 
 Bazga ili zova grm je čiji se cvjetovi i bobice stoljećima koriste u kuhinji i narodnoj medicini, najviše kod prehlade i gripe. Bobice sadrže mnogo antocijana, tamnih biljnih pigmenata. Za većinu učinaka koji se bazgi pripisuju nema pouzdanih dokaza na ljudima, a kod prehlade postoje tek manja klinička istraživanja s ekstraktom bobica. U nastavku saznajte kako prepoznati crnu bazgu, što sadrže cvjetovi i bobice, što pokazuju istraživanja te kako bazgu uzgojiti, ubrati i sigurno pripremiti.

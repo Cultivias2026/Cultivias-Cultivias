@@ -29,6 +29,8 @@ related_articles:
   - aronija-sastav-upotreba-i-istrazivanja
   - je-li-aronija-štetna-po-naše-zdravlje
   - aronija-kalorije-svježe-bobice-sok-prah-i-sušena-aronija
+metaTitle: "Nuspojave soka od aronije: probava, količina i oprez"
+metaDescription: "Sok od aronije većina ljudi dobro podnosi. Koje su moguće nuspojave, zašto se češće javljaju kod većih količina i kada se prije pijenja savjetovati s liječnikom?"
 ---
 
 Sok od [aronije](https://www.cultivias.com/voce/aronija-sastav-upotreba-i-istrazivanja/) većina ljudi dobro podnosi, ali zbog opora okusa, kiselosti i velike koncentracije biljnih spojeva nekima može smetati. Nuspojave su najčešće blage i probavne, a javljaju se uglavnom kad se popije više soka nego što piše na deklaraciji. U nastavku saznajte koje su moguće nuspojave soka od aronije, tko treba biti oprezan i kako ga piti s manje tegoba.

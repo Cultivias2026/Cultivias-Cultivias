@@ -27,6 +27,8 @@ related_articles:
   - majcina-dusica-sastav-uzgoj-i-upotreba
   - čaj-od-kamilice
   - čaj-od-mente--svojstva-priprema-i-zanimljivosti
+metaTitle: "Čaj od majčine dušice: djelovanje, priprema i oprez"
+metaDescription: "Kako pravilno pripremiti čaj od majčine dušice, što istraživanja kažu o djelovanju kod kašlja i kada je potreban oprez: mala djeca, trudnoća i ciroza jetre."
 ---
 
 Čaj od majčine dušice tradicionalni je biljni napitak, a znanstvenici istražuju jesu li svojstva koja mu se pripisuju potkrijepljena dokazima. Bilo da ga kupujete u rinfuzi, berete sami ili birate domaće proizvođače poput **Subana** i **Siladija**, važno je znati kako ga pravilno pripremiti i kada ga je sigurno piti. U nastavku saznajte što pokazuju istraživanja o djelovanju na **kašalj, probavu, prostatu i kožu**, kako se čaj priprema te što trebaju znati **roditelji, trudnice** i osobe s bolestima jetre.

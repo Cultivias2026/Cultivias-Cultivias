@@ -36,6 +36,7 @@ const jsonLd = await buildGraph([
   image={page.data.ogImage}
   canonical={`/${page.slug}/`}
   noindex={page.data.noindex}
+  noindexFollow
   jsonLd={jsonLd}
 >
   <!-- Breadcrumbs -->

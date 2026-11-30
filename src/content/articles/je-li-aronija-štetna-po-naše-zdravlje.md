@@ -17,7 +17,6 @@ editors_pick: true
 tags:
   - aronija
   - zdravlje
-metaTitle: Je li aronija štetna po naše zdravlje?
 noindex: false
 oprez:
   stavke:
@@ -32,6 +31,8 @@ related_articles:
   - aronija-sastav-upotreba-i-istrazivanja
   - nuspojave-soka-od-aronije-što-trebate-znati-prije-konzumacije
   - aronija-kalorije-svježe-bobice-sok-prah-i-sušena-aronija
+metaTitle: "Je li aronija štetna? Trudnoća, željezo i lijekovi"
+metaDescription: "Aronija u uobičajenim količinama za većinu ljudi nije štetna. Oprez je potreban kod koncentrata u trudnoći i dojenju, kod manjka željeza i uz neke lijekove."
 ---
 
 [Aronija](https://www.cultivias.com/voce/aronija-sastav-upotreba-i-istrazivanja/) (*Aronia melanocarpa*) za većinu je ljudi sigurno voće kad se jede kao hrana, svježa, u džemu ili u soku. Oprez je potreban uglavnom kod koncentriranih proizvoda, poput matičnog soka, praha i kapsula, te kod pojedinih skupina ljudi. U nastavku saznajte što aronija sadrži, kome može smetati, koliko soka se obično pije i što o njezinoj ljekovitosti zaista kažu istraživanja.

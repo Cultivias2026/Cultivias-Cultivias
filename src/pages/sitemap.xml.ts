@@ -93,7 +93,7 @@ export const GET: APIRoute = async () => {
 
   // Stranice autora (bez lastmod iz istog razloga); samo autori s barem jednim člankom.
   const authorEntries: Entry[] = authors
-    .filter(a => articles.some(x => x.data.author === a.data.slug))
+    .filter(a => a.data.slug !== 'redakcija' && articles.some(x => x.data.author === a.data.slug))
     .map(a => ({ path: `/autor/${a.data.slug}/` }));
 
   // Stranice tema (/tema/<oznaka>/): samo oznake s dovoljno indeksabilnih članaka (minArticles).

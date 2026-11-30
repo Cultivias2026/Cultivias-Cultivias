@@ -22,6 +22,8 @@ interface Props {
   };
   jsonLd?: object | object[];
   noindex?: boolean;
+  /** Uz noindex: dopusti praćenje poveznica (npr. pravne stranice). */
+  noindexFollow?: boolean;
   preloadImage?: string;
 }
 
@@ -34,6 +36,7 @@ const {
   article,
   jsonLd,
   noindex = false,
+  noindexFollow = false,
   preloadImage,
 } = Astro.props;
 
@@ -108,7 +111,7 @@ const jsonLdData = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [defau
 
   <title>{title}</title>
   <meta name="description" content={description} />
-  {noindex && <meta name="robots" content="noindex, nofollow" />}
+  {noindex && <meta name="robots" content={noindexFollow ? "noindex, follow" : "noindex, nofollow"} />}
 
   <link rel="canonical" href={canonicalUrl} />
 
