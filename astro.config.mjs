@@ -41,6 +41,8 @@ export default defineConfig({
     tailwind({ applyBaseStyles: false }),
   ],
   output: 'static',
+  // CSS se upisuje u HTML: preglednik ne čeka zasebnu datoteku prije prikaza.
+  build: { inlineStylesheets: 'always' },
   // Preusmjeravanja sa starih URL-ova (naslovi promijenjeni u neutralnije, 23. 11. 2026.).
   // GitHub Pages ne podržava 301, pa Astro stvara stranicu s trenutnim preusmjeravanjem i canonical oznakom.
   redirects: {

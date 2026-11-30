@@ -167,12 +167,7 @@ const jsonLdData = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [defau
     html,body{background-color:${s.colorBgMint};font-family:'Inter',system-ui,sans-serif;color:#222222}
   `}></style>
 
-  <!-- Font loading: Optimized -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@400;500;600;700&display=swap" />
-  
-  {preloadImage && <link rel="preload" as="image" href={preloadImage} />}
+  {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
 </head>
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSPFCXPB"
