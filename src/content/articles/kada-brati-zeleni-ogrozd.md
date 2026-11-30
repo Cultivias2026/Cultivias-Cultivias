@@ -3,7 +3,7 @@ title: "Kada brati zeleni ogrozd za kompot, džem i kolače"
 category: voce
 author: redakcija
 image: /images/articles/berba-zelenog-ogrozda.webp
-perex: "Ogrozd sazrijeva ljeti, ali za džem i kiselkaste nadjeve ne morate čekati punu zrelost. Za kompot birajte zrele, još čvrste bobice. Stvarno vrijeme berbe ovisi o sorti, položaju i vremenu te godine, pa spremnost provjeravajte na plodovima."
+perex: "Ogrozd sazrijeva ljeti, ali za džem i kiselkaste nadjeve ne morate čekati punu zrelost. Za kompot birajte zdrave, zrele bobice. Stvarno vrijeme berbe ovisi o sorti, položaju i vremenu te godine, pa spremnost provjeravajte na plodovima."
 readTime: 3
 publishedAt: 2026-11-30
 expert_reviewed: false
@@ -25,7 +25,7 @@ ukratko:
     - k: Za džem i kiselkaste nadjeve
       v: Plodovi pune veličine koji još nisu potpuno dozreli
     - k: Za kompot
-      v: Zdrave, zrele, još čvrste bobice
+      v: Zdrave, zrele i slatke bobice ujednačene boje
     - k: Zelena boja
       v: Neke sorte ostaju zelene i kad dozriju
     - k: Kako brati
@@ -42,7 +42,7 @@ kalendar:
     - radnja: Dozrijevanje
       vrsta: berba
       mjeseci: [7, 8]
-      opis: od početka srpnja do sredine kolovoza, ovisno o sorti i položaju
+      opis: srpanj i kolovoz prema britanskim uputama; ovisi o sorti i položaju
 oprez:
   stavke:
     - Ako je grm tretiran zaštitnim sredstvom, ne berite prije isteka karence navedene na etiketi.
@@ -50,13 +50,13 @@ oprez:
 ---
 ## Zrelost odaberite prema namjeni
 
-[Okvirno dozrijevanje od početka srpnja do sredine kolovoza](https://www.agroklub.com/sortna-lista/voce/ogrozd-22/), koje navodi hrvatski poljoprivredni portal Agroklub u svojoj sortnoj listi, nije jedinstveni rok za sve vrtove. Više o samoj biljci pročitajte u vodiču o [ogrozdu](https://www.cultivias.com/voce/ogrozd-zaboravljeno-voce/).
+U [uputama za uzgoj ogrozda](https://www.rhs.org.uk/fruit/gooseberries/grow-your-own) britanskog Kraljevskog hortikulturnog društva (RHS) potpuno zreli plodovi beru se u srpnju i kolovozu. To su britanski okvirni termini, a ne jedinstveni rok za sve vrtove. Više o samoj biljci pročitajte u vodiču o [ogrozdu](https://www.cultivias.com/voce/ogrozd-zaboravljeno-voce/).
 
 **Zeleni ogrozd nije nužno nezreo.** Neke sorte imaju zelene plodove i kad dozriju, pa uz boju pratite veličinu, čvrstoću i okus. Potpuno zrele bobice mekše su i slađe, ali i osjetljivije na pritisak.
 
 Za džem i kiselkasti nadjev pite odgovaraju plodovi pune veličine koji još nisu potpuno dozreli, prema [uputama za berbu sitnog voća](https://yardandgarden.extension.iastate.edu/how-to/harvesting-and-storing-small-fruit) savjetodavne službe Sveučilišta Iowa State. Moguća je i berba u dva navrata, koju opisuju [upute za uzgoj ogrozda](https://www.rhs.org.uk/fruit/gooseberries/grow-your-own) britanskog Kraljevskog hortikulturnog društva (RHS): prvo se dio nedozrelih bobica prorijedi za kuhanje, a ostale ostaju na grmu i povećavaju se. To nije glavna berba, pa nemojte zbog toga pobrati sve sitne plodove.
 
-Za kompot odaberite zdrave, zrele bobice ujednačene sortne boje, bez prezrelih i zgnječenih. Takav izbor podupiru [smjernice za konzerviranje cijelih bobica](https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/berries-whole/) američkog Nacionalnog centra za kućno konzerviranje hrane (National Center for Home Food Preservation). Za kolač kojem želite blaži, slađi voćni okus pričekajte zrelije plodove; za naglašeno kiselkast nadjev uberite ih ranije. Ideje potražite među [receptima s ogrozdom](https://www.cultivias.com/voce/ogrozd-u-kuhinji-najbolji-recepti-od-poznatih-gastro-portala/), a prije kuhanja provjerite i [koliko kalorija imaju svježi ogrozd, kompot i džem](https://www.cultivias.com/voce/ogrozd-kalorije-svjezi-plod-kompot-dzem/).
+Za kompot odaberite zrele, slatke bobice ujednačene boje, kako preporučuju [smjernice za konzerviranje cijelih bobica](https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/berries-whole/) američkog Nacionalnog centra za kućno konzerviranje hrane (National Center for Home Food Preservation). Zgnječene izdvojite. Za kolač kojem želite blaži, slađi voćni okus pričekajte zrelije plodove; za naglašeno kiselkast nadjev uberite ih ranije. Ideje potražite među [receptima s ogrozdom](https://www.cultivias.com/voce/ogrozd-u-kuhinji-najbolji-recepti-od-poznatih-gastro-portala/), a prije kuhanja provjerite i [koliko kalorija imaju svježi ogrozd, kompot i džem](https://www.cultivias.com/voce/ogrozd-kalorije-svjezi-plod-kompot-dzem/).
 
 ## Pregledajte grm pa berite bez stiskanja
 
@@ -68,7 +68,7 @@ Pripremite rukavice koje štite od bodlji, odjeću dugih rukava i plitku čistu 
 
 Ostavite plodove koji još ne odgovaraju odabranoj namjeni i ponovno pregledajte grm prije sljedeće berbe. Nije potrebno isprazniti ga u jednom prolazu.
 
-![Infografika: kada brati ogrozd – za džem i nadjeve plodovi pune veličine koji nisu potpuno zreli, za kompot zrele i čvrste bobice; bobice ne stiskajte i ne povlačite cijeli izbojak](/images/articles/infografika-ogrozd-berba.webp)
+![Infografika: kada brati ogrozd – za džem i nadjeve plodovi pune veličine koji nisu potpuno zreli, za kompot zrele i slatke bobice ujednačene boje; bobice ne stiskajte i ne povlačite cijeli izbojak](/images/articles/infografika-ogrozd-berba.webp)
 
 ## Nakon berbe provjerite vlagu i oštećenja
 
