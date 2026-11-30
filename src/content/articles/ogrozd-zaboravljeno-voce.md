@@ -222,7 +222,7 @@ Zamrznut ogrozd čuva okus i dobar je za smoothie, kompote i kolače. Bobice pri
 
 ## Berba i skladištenje
 
-Ogrozd se bere ručno. Za kuhanje se bere dok je još čvrst i kiselkast, a za svježu potrošnju kad potpuno sazrije i malo omekša. Pravi trenutak ovisi o sorti.
+Ogrozd se bere ručno. Za kuhanje se bere dok je još čvrst i kiselkast, a za svježu potrošnju kad potpuno sazrije i malo omekša. Pravi trenutak ovisi o sorti. Detaljnije o tome [kada brati zeleni ogrozd za kompot, džem i kolače](https://www.cultivias.com/voce/kada-brati-zeleni-ogrozd/).
 
 Pri branju nosite rukavice, jer većina sorti ima oštro trnje. Berite ujutro, dok je zrak svjež, jer plodovi tada dulje ostaju svježi.
 

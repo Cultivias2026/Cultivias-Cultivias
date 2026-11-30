@@ -47,6 +47,17 @@ export function receptStavke(c, kolicina) {
     .join('');
 }
 
+/** Litre supstrata za teglu ravnih stijenki; rub = prazan prostor ispod vrha (cm). */
+export function teglaRez(oblik, s, d, rub) {
+  const h = d - rub;
+  if (!(s > 0 && d > 0 && rub >= 0 && h > 0)) {
+    return 'Upišite širinu i dubinu veće od nule; dubina mora biti veća od praznog ruba.';
+  }
+  const povrsina = oblik === 'cetvrtasta' ? s * s : Math.PI * (s / 2) ** 2;
+  const litre = Math.round((povrsina * h) / 1000);
+  return `Posuda tih mjera do zadanog ruba prima oko <strong>${litre} ${mnozina(litre, ['litru', 'litre', 'litara'])}</strong>.`;
+}
+
 export function kalorijeRez(c, i, g, u) {
   const s = c.stavke[i] ?? c.stavke[0];
   if (!(g >= 0) || !(u >= 0)) return 'Upišite količinu u gramima.';

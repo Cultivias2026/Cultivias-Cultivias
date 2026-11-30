@@ -144,6 +144,8 @@ Kineski ogrozd stari je, danas rijetko korišten naziv za **kivi** (*Actinidia d
 
 Kivi je penjačica podrijetlom iz Kine, s dlakavom kožicom i zelenim mesom punim sitnih sjemenki. Nije u srodstvu s ogrozdom, a razlikuje se i po uzgoju i po okusu.
 
+Ako su vam pri izboru najvažnije bodlje, usporedite [sorte ogrozda za lakšu berbu](https://www.cultivias.com/voce/ogrozd-bez-bodlji-sorte/).
+
 ![Infografika: ogrozd (Ribes uva-crispa), indijski ogrozd ili amla (Phyllanthus emblica) i kineski ogrozd ili kivi (Actinidia deliciosa) tri su različite biljke, uz upozorenje da se rezultati istraživanja o amli ne prenose na ogrozd](/images/articles/infografika-ogrozd-amla.webp)
 
 Kad znate te razlike, lakše ćete odabrati pravi ogrozd (*Ribes uva-crispa*) za vrt i za [recepte s ogrozdom](https://www.cultivias.com/voce/ogrozd-u-kuhinji-najbolji-recepti-od-poznatih-gastro-portala/).

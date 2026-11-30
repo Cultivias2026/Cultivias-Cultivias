@@ -1,6 +1,6 @@
 // Kalkulatori u članku: računaju dok čitatelj mijenja polja.
 // Početni rezultat već je u HTML-u (izračunat pri buildu istim funkcijama).
-import { sadniceRez, receptStavke, kalorijeRez } from '../lib/kalk-racun.mjs';
+import { sadniceRez, receptStavke, kalorijeRez, teglaRez } from '../lib/kalk-racun.mjs';
 
 const broj = (el: HTMLInputElement | HTMLSelectElement | null) => {
   const v = parseFloat(String(el?.value ?? '').replace(',', '.'));
@@ -24,6 +24,8 @@ document.querySelectorAll<HTMLElement>('[data-kalk]').forEach((el) => {
       rez.innerHTML = sadniceRez(c, broj(q('d')), broj(q('w')), broj(q('s')), broj(q('r')));
     } else if (tip === 'recept') {
       rez.innerHTML = receptStavke(c, broj(q('kol')));
+    } else if (tip === 'tegla') {
+      rez.innerHTML = teglaRez(q('oblik')?.value, broj(q('s')), broj(q('d')), broj(q('rub')));
     } else if (tip === 'kalorije') {
       rez.innerHTML = kalorijeRez(c, Number(q('stavka')?.value ?? 0), broj(q('g')), c.dodatak ? broj(q('u')) || 0 : 0);
     }

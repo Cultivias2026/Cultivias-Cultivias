@@ -146,6 +146,8 @@ Ova je metoda brža, ali traži više pažnje. Reznice se uzimaju rano ljeti, u 
 * **mini staklenik** – posude prekrijte prozirnom folijom ili prerezanom plastičnom bocom
 * **mjesto** – držite ih na toplom mjestu u sjeni; ukorjenjivanje traje 4–6 tjedana
 
+Za balkon i terasu mjere sadnje su drukčije, a opisuje ih vodič za [uzgoj ogrozda u tegli](https://www.cultivias.com/voce/ogrozd-u-tegli-uzgoj-na-balkonu/).
+
 ## Cijepljenje: Kako nastaje ogrozd na stablu?
 
 Ogrozd na stablu ne može se dobiti rezidbom grma, nego cijepljenjem (kalemljenjem), odnosno spajanjem dviju biljaka, kako opisuje i RHS u [uputama za rezidbu i oblikovanje ogrozda](https://www.rhs.org.uk/fruit/gooseberries/gooseberry-pruning-and-training).

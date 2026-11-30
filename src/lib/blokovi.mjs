@@ -7,7 +7,7 @@
 // Sve se pretvara u običan HTML već pri buildu, pa ga Google i čitatelji vide bez JavaScripta.
 
 import { KALKULATORI } from '../data/kalkulatori.mjs';
-import { esc, fmt, sadniceRez, receptStavke, kalorijeRez } from './kalk-racun.mjs';
+import { esc, fmt, sadniceRez, receptStavke, kalorijeRez, teglaRez } from './kalk-racun.mjs';
 
 const MJESECI = ['siječanj', 'veljača', 'ožujak', 'travanj', 'svibanj', 'lipanj', 'srpanj', 'kolovoz', 'rujan', 'listopad', 'studeni', 'prosinac'];
 const MJ_KRATKO = ['sij', 'velj', 'ožu', 'tra', 'svi', 'lip', 'srp', 'kol', 'ruj', 'lis', 'stu', 'pro'];
@@ -169,6 +169,21 @@ function renderKalkulator(id) {
       (c.dodatak ? polje(`${c.dodatak.n} (g)`, 'u', 0, { min: 0, max: 200, step: 1 }) : '') +
       '</div>' +
       `<p class="cv-kalk__rez" data-rez aria-live="polite">${kalorijeRez(c, 0, s.g, 0)}</p>` +
+      `<p class="cv-kalk__nap">${inline(c.napomena)}</p></div>`
+    );
+  }
+
+  if (c.tip === 'tegla') {
+    return (
+      kalkPocetak('tegla', c) +
+      '<div class="cv-kalk__polja">' +
+      '<label class="cv-kalk__polje cv-kalk__polje--siroko"><span>Oblik posude</span><select data-k="oblik">' +
+      '<option value="okrugla">Okrugla</option><option value="cetvrtasta">Četvrtasta</option></select></label>' +
+      polje('Unutarnja širina ili promjer (cm)', 's', c.s, { min: 10, max: 150, step: 1 }) +
+      polje('Unutarnja dubina (cm)', 'd', c.d, { min: 10, max: 150, step: 1 }) +
+      polje('Prazan prostor do ruba (cm)', 'rub', c.rub, { min: 0, max: 20, step: 1 }) +
+      '</div>' +
+      `<p class="cv-kalk__rez" data-rez aria-live="polite">${teglaRez('okrugla', c.s, c.d, c.rub)}</p>` +
       `<p class="cv-kalk__nap">${inline(c.napomena)}</p></div>`
     );
   }

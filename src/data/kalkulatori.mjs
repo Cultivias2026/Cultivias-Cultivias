@@ -6,6 +6,7 @@
 // Tipovi:
 //   sadnice  – koliko biljaka stane na gredicu (razmak u redu i između redova)
 //   recept   – preračun količina recepta prema glavnom sastojku
+//   tegla    – litre supstrata prema obliku i mjerama posude
 //   kalorije – kalorije porcije prema masi (kcal na 100 g) + po želji dodatak (npr. ulje)
 
 export const KALKULATORI = {
@@ -281,5 +282,15 @@ export const KALKULATORI = {
     ],
     napomena:
       'Količine su zaokružene na 5 g ili 5 ml. Veća tura kuha se dulje, a gustoću provjerite na hladnom tanjuriću. I veća količina ostaje namaz za hladnjak ili zamrzivač, a ne zimnica za policu.',
+  },
+
+  'ogrozd-tegla': {
+    tip: 'tegla',
+    naslov: 'Koliko supstrata stane u vašu teglu?',
+    s: 40,
+    d: 40,
+    rub: 5,
+    napomena:
+      'Račun je geometrijski i vrijedi za posudu ravnih stijenki. U posudu koja se prema dnu sužava stane manje, a dio prostora zauzet će i korijen sa zemljom iz lonca, pa će vam novog supstrata trebati manje od izračunatog.',
   },
 };
