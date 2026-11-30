@@ -2,7 +2,7 @@
 title: "Loma Linda i dugovječnost: što su adventisti jeli i kako su živjeli"
 category: vijesti
 author: redakcija
-image: /images/articles/01_hook_73.png
+image: /images/articles/01_hook_73.webp
 perex: Cultivias serijal Plave Zone polazi od priče koju je široj publici
   približio Dan Buettner. Loma Linda u Kaliforniji peta je i posljednja postaja
   našeg serijala, a prema Blue Zonesu jedina je plava zona u Sjedinjenim
