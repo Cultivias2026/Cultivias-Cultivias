@@ -757,14 +757,21 @@ const articleTags = ownTags.map(key => {
   const traka = document.querySelector<HTMLElement>('#citanje-traka > span');
   const javljeno = new Set<string>();
   let uRadu = false;
-  // "Pravo čitanje": 75 % teksta + aktivno vrijeme na stranici (kartica vidljiva, korisnik nešto radi)
-  // barem pola procijenjene duljine čitanja (najmanje 30 s, najviše 4 min). Sam scroll nije dovoljan.
+  // "Pravo čitanje": scroll + aktivno vrijeme na stranici (kartica vidljiva, korisnik nešto radi).
+  // 75 % teksta traži pola procijenjene duljine čitanja (min 30 s, max 4 min),
+  // 50 % teksta traži četvrtinu (min 15 s, max 2 min). Sam scroll nije dovoljan.
   const minuta = Number(tijelo?.dataset.readtime) || 5;
   const trebaSekundi = Math.min(240, Math.max(30, Math.round(minuta * 60 * 0.5)));
+  const trebaSekundi50 = Math.min(120, Math.max(15, Math.round(minuta * 60 * 0.25)));
   let aktivno = 0;
   let zadnjaAkcija = Date.now();
+  let doSio50 = false;
   let doSio75 = false;
   function provjeriAngazman() {
+    if (doSio50 && aktivno >= trebaSekundi50 && !javljeno.has('angazman50')) {
+      javljeno.add('angazman50');
+      dl({ event: 'article_read_engaged_50' });
+    }
     if (doSio75 && aktivno >= trebaSekundi && !javljeno.has('angazman')) {
       javljeno.add('angazman');
       dl({ event: 'article_read_engaged' });
@@ -785,6 +792,10 @@ const articleTags = ownTags.map(key => {
     const r = tijelo.getBoundingClientRect();
     const p = Math.min(1, Math.max(0, (window.innerHeight * 0.5 - r.top) / r.height));
     if (traka) traka.style.transform = `scaleX(${p})`;
+    if (p >= 0.5 && !doSio50) {
+      doSio50 = true;
+      provjeriAngazman();
+    }
     if (p >= 0.75 && !javljeno.has('75')) {
       javljeno.add('75');
       dl({ event: 'article_read_75' });
