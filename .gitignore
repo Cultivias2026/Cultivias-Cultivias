@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # manje verzije slika, stvaraju se pri buildu
 public/images/thumbs/
+
+# JPG kopije infografika za dijeljenje, stvaraju se pri buildu
+public/images/dijeli/

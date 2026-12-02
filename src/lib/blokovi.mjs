@@ -8,6 +8,7 @@
 
 import { KALKULATORI } from '../data/kalkulatori.mjs';
 import { esc, fmt, sadniceRez, receptStavke, kalorijeRez, teglaRez } from './kalk-racun.mjs';
+import { politika, gumb, dodajDijeljenje, dozvoljenUkratko, dozvoljenKalendar, dozvoljenKalkulator } from './dijeljenje.mjs';
 
 const MJESECI = ['siječanj', 'veljača', 'ožujak', 'travanj', 'svibanj', 'lipanj', 'srpanj', 'kolovoz', 'rujan', 'listopad', 'studeni', 'prosinac'];
 const MJ_KRATKO = ['sij', 'velj', 'ožu', 'tra', 'svi', 'lip', 'srp', 'kol', 'ruj', 'lis', 'stu', 'pro'];
@@ -55,8 +56,11 @@ function rasponi(mjeseci) {
   return dijelovi.join(', ');
 }
 
-function renderKalendar(k) {
-  let h = '<div class="cv-kal"><p class="cv-kal__naslov">Kalendar radova</p>';
+function renderKalendar(k, pol) {
+  const dij = dozvoljenKalendar(pol)
+    ? gumb({ tip: 'kalendar', naslov: 'Kalendar radova', sidro: 'kalendar', ispis: true })
+    : '';
+  let h = `<div class="cv-kal" id="kalendar"><p class="cv-kal__naslov"><span>Kalendar radova</span>${dij}</p>`;
   h +=
     '<div class="cv-kal__red cv-kal__zaglavlje" aria-hidden="true"><div class="cv-kal__opis"></div><div class="cv-kal__traka">' +
     MJ_KRATKO.map((m, i) => `<span><span class="cv-kal__dug">${m}</span><span class="cv-kal__rim">${RIMSKI[i]}</span></span>`).join('') +
@@ -83,19 +87,23 @@ function renderKalendar(k) {
 }
 
 function renderUkratko(fm) {
+  const pol = politika(fm);
   const u = fm.ukratko;
   const k = fm.kalendar;
   if (!u?.stavke?.length && !k?.redovi?.length) return '';
   const naslov = u?.naslov || 'Ukratko';
-  let h = `<aside class="cv-blok cv-ukratko not-prose" aria-label="${esc(naslov)}">`;
-  h += `<p class="cv-blok__naslov">${IKONA_LIST}<span>${esc(naslov)}</span></p>`;
+  const dij = u?.stavke?.length && dozvoljenUkratko(pol)
+    ? gumb({ tip: 'ukratko', naslov, sidro: 'ukratko', ispis: true })
+    : '';
+  let h = `<aside class="cv-blok cv-ukratko not-prose" id="ukratko" aria-label="${esc(naslov)}">`;
+  h += `<p class="cv-blok__naslov">${IKONA_LIST}<span>${esc(naslov)}</span>${dij}</p>`;
   if (u?.stavke?.length) {
     h +=
       '<dl class="cv-ukratko__dl">' +
       u.stavke.map((s) => `<div><dt>${esc(s.k)}</dt><dd>${inline(s.v)}</dd></div>`).join('') +
       '</dl>';
   }
-  if (k?.redovi?.length) h += renderKalendar(k);
+  if (k?.redovi?.length) h += renderKalendar(k, pol);
   if (u?.izvori?.length) h += `<p class="cv-blok__izvor">Izvori: ${u.izvori.map(inline).join(' · ')}</p>`;
   return h + '</aside>';
 }
@@ -116,10 +124,19 @@ const polje = (label, k, v, { min, max, step }, mod = '') =>
   `<label class="cv-kalk__polje${mod}"><span>${esc(label)}</span>` +
   `<input type="number" inputmode="decimal" min="${min}" max="${max}" step="${step}" value="${v}" data-k="${k}"></label>`;
 
+let kalkBroj = 0;
+let kalkPolitika = null;
+
 function kalkPocetak(tip, c) {
+  kalkBroj += 1;
+  const id = `kalkulator-${kalkBroj}`;
+  const dij =
+    kalkPolitika && dozvoljenKalkulator(kalkPolitika, tip)
+      ? gumb({ tip: 'kalkulator', naslov: c.naslov, sidro: id })
+      : '';
   return (
-    `<div class="cv-blok cv-kalk not-prose" data-kalk="${tip}" data-config="${esc(JSON.stringify(c))}">` +
-    `<p class="cv-blok__naslov">${IKONA_KALK}<span>${esc(c.naslov)}</span></p>`
+    `<div class="cv-blok cv-kalk not-prose" id="${id}" data-kalk="${tip}" data-config="${esc(JSON.stringify(c))}">` +
+    `<p class="cv-blok__naslov">${IKONA_KALK}<span>${esc(c.naslov)}</span>${dij}</p>`
   );
 }
 
@@ -197,6 +214,8 @@ export function rehypeBlokovi() {
   return (tree, file) => {
     const fm = file.data?.astro?.frontmatter ?? {};
     const djeca = tree.children;
+    kalkBroj = 0;
+    kalkPolitika = politika(fm);
     let imaUkratko = false;
     let imaOprez = false;
 
@@ -224,8 +243,10 @@ export function rehypeBlokovi() {
       const h = renderOprez(fm);
       if (h) umetni.push(h);
     }
-    if (!umetni.length) return;
+    if (umetni.length) umetniBlokove();
+    dodajDijeljenje(djeca, fm);
 
+    function umetniBlokove() {
     // Iza uvodnog odlomka (prvi <p> prije prvog naslova). Ako tekst počinje napomenom
     // (blockquote) bez odlomka, iza napomene; inače na početak teksta.
     let mjesto = 0;
@@ -240,5 +261,6 @@ export function rehypeBlokovi() {
       }
     }
     djeca.splice(mjesto, 0, ...umetni.map((value) => ({ type: 'raw', value })));
+    }
   };
 }

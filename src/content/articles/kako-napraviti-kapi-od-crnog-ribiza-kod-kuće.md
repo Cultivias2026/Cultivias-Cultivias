@@ -15,6 +15,7 @@ tags:
   - crni-ribiz
   - recepti
 noindex: false
+dijeljenje: ne
 oprez:
   stavke:
     - Kapi sadrže alkohol, pa nisu za djecu, trudnice ni dojilje.

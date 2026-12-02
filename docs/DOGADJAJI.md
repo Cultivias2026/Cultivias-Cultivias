@@ -1,0 +1,52 @@
+# Događaji za mjerenje angažmana (Cultivias)
+
+Stranica šalje ove događaje u `dataLayer`. Google Tag Manager (GTM) ostaje nepromijenjen: događaji se
+vide u GTM-u i Google Analyticsu (GA4) tek kad im u GTM-u dodaš okidač (trigger) i oznaku (tag), kako je opisano niže.
+Slanje poštuje postojeći pristanak za kolačiće (Consent Mode), pa se bez privole ništa ne mjeri.
+
+Svaki događaj ima i parametar `page_path` (adresa članka, npr. `/voce/berba-crnog-ribiza-kako-i-kada/`).
+
+| Događaj (`event`) | Kad se šalje | Dodatni parametri |
+|---|---|---|
+| `article_read_50` | pročitano pola stranice (već je postojao) | |
+| `article_read_75` | pročitano 75 % članka | |
+| `article_read_end` | stigao do kraja članka | |
+| `share_menu_open` | netko je kliknuo „Podijeli” | `content_type`, `item_id`, `share_title` |
+| `share` | netko je stvarno podijelio (ili kopirao, ispisao, spremio sliku) | `method`, `content_type`, `item_id`, `share_title` |
+| `podijelite_s_nekim_klik` | klik na mrežu u kutiji ispod članka | `method` |
+| `calculator_use` | prvi put kad netko promijeni nešto u kalkulatoru | `calculator_type`, `calculator_title` |
+| `feedback_clanak` | klik na „Da” ili „Ne” („Je li vam članak bio koristan?”) | `feedback_value` (`da` / `ne`) |
+| `anketa_odgovor` | odgovor na „Koji vam je dio najkorisniji?” | `poll_answer` (naslov odjeljka) |
+| `toc_klik` | klik na naslov u sadržaju članka | `toc_heading` |
+| `nastavi_citati_klik` | klik na karticu u „Nastavi čitati” | `link_url` |
+| `sljedece_citati_klik` | klik na „Pročitajte sljedeće” | `link_url` |
+| `link_interni_klik` | klik na poveznicu na drugi članak unutar teksta | `link_url`, `link_text` |
+
+Vrijednosti `content_type`: `clanak`, `infografika`, `kalkulator`, `ukratko`, `kalendar`, `tablica`, `odjeljak`.
+Vrijednosti `method`: `facebook`, `whatsapp`, `viber`, `x`, `linkedin`, `pinterest`, `telegram`, `email`,
+`kopiraj`, `spremi_sliku`, `ispis`, `nativno` (izbornik za dijeljenje na mobitelu).
+
+`share` je standardni GA4 događaj, pa se u GA4 prikazuje i u izvješćima o događajima bez dodatnog posla.
+
+## Što se ne dijeli
+Crveni okvir „Oprez”, nuspojave, kalorije i zdravstveni dijelovi nemaju gumb za dijeljenje; zdravstveni članci
+nemaju gumb za cijeli članak. Pravila su u `src/lib/dijeljenje.mjs`. U frontmatteru članka može se dodati
+`dijeljenje: ne` (nigdje gumba) ili `dijeljenje: bez-clanka` (gumbi samo na elementima).
+
+## Oznake u poveznicama koje se dijele
+Svaka podijeljena poveznica nosi oznake `utm_source` (mreža), `utm_medium=social`, `utm_campaign=podijeli` i
+`utm_content` (što je podijeljeno). Tako u GA4 u izvješću o prometu vidiš koliko posjeta dolazi od dijeljenja, s koje mreže i
+kojeg elementa. Google ih ignorira pri indeksiranju jer je `canonical` uvijek čista adresa članka.
+
+## Kako to uključiti u GTM (ti radiš, ja GTM ne diram)
+1. GTM → Variables → New → **Data Layer Variable**. Napravi po jednu za: `method`, `content_type`, `item_id`,
+   `share_title`, `calculator_type`, `calculator_title`, `feedback_value`, `poll_answer`, `toc_heading`, `link_url`, `link_text`.
+2. GTM → Triggers → New → **Custom Event**, „Use regex matching” uključeno, naziv događaja:
+   `^(article_read_75|article_read_end|share_menu_open|share|podijelite_s_nekim_klik|calculator_use|feedback_clanak|anketa_odgovor|toc_klik|nastavi_citati_klik|sljedece_citati_klik|link_interni_klik)$`
+3. GTM → Tags → New → **Google Analytics: GA4 Event**; „Event Name” = `{{Event}}`, a u „Event Parameters” dodaj gornje varijable.
+4. Pregledaj u Preview modu, pa objavi (Submit).
+5. GA4 → Admin → Custom definitions → napravi **event-scoped** dimenzije za `content_type`, `method`, `poll_answer`,
+   `toc_heading` i `calculator_type` da ih možeš birati u izvješćima.
+
+Pokazatelji koje možeš pratiti nakon 2–4 tjedna: udio sesija s `article_read_75`, broj `share` po članku i mreži,
+koji `content_type` se najviše dijeli, `calculator_use` po kalkulatoru, odgovori ankete, klikovi na „Nastavi čitati”.

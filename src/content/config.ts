@@ -44,6 +44,11 @@ const articlesCollection = defineCollection({
     canonicalUrl: z.string().optional(),
     ogImage: z.string().optional(),
     noindex: z.boolean().default(false),
+    // Dijeljenje na društvenim mrežama: 'ne' = nigdje gumba, 'bez-clanka' = bez gumba za cijeli članak.
+    // Zdravstveni članci (oznake zdravlje, kalorije, cajevi) ionako nemaju gumb za cijeli članak.
+    dijeljenje: z.enum(['ne', 'bez-clanka']).optional(),
+    // Kartica "Pročitajte sljedeće" na kraju članka (slug članka i kratki razlog)
+    sljedece: z.object({ slug: z.string(), tekst: z.string().optional() }).optional(),
     // Okvir "Ukratko" (profil biljke) – umeće se iza uvodnog odlomka
     ukratko: z.object({
       naslov: z.string().optional(),

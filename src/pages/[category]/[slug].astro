@@ -3,6 +3,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { pageTitle } from '../../lib/naslov';
 import { TAGS, minArticles, knownTags, tagPath, tagLabel } from '../../data/tags';
 import ArticleCard from '../../components/ArticleCard.astro';
+import { politika } from '../../lib/dijeljenje.mjs';
+import { MREZE, tekstZaDijeljenje, urlSOznakama } from '../../lib/mreze.mjs';
+import { thumb } from '../../lib/thumb';
 import { getCollection, getEntry } from 'astro:content';
 import { buildGraph, webPageNode, breadcrumbNode, authorRef, abs, webPageId, ORG_ID, extractQuestions, faqQuestionNodes } from '../../lib/schema';
 
@@ -39,13 +42,23 @@ if (article.data.related_articles?.length > 0) {
     .slice(0, 3);
 }
 
-// Fallback: same category, excluding already added
+// "Nastavi čitati": prvo ručno odabrani (related_articles), zatim najsličniji po oznakama
+// (biljka vrijedi 3, tema 1) i kategoriji; istim ocjenama koristi se i za izjednačene.
 if (relatedArticles.length < 3) {
   const existingSlugs = new Set(relatedArticles.map(a => a.slug));
-  const additional = allArticles
-    .filter(a => a.data.category === article.data.category && a.slug !== articleSlug && !existingSlugs.has(a.slug))
+  const mojeOznake = knownTags(article.data.tags);
+  const ocjena = (a: (typeof allArticles)[number]) => {
+    let o = a.data.category === article.data.category ? 0.5 : 0;
+    for (const k of knownTags(a.data.tags)) {
+      if (mojeOznake.includes(k)) o += TAGS[k].group === 'biljka' ? 3 : 1;
+    }
+    return o;
+  };
+  const dodatni = allArticles
+    .filter(a => a.slug !== articleSlug && !existingSlugs.has(a.slug) && !a.data.noindex)
+    .sort((a, b) => ocjena(b) - ocjena(a) || new Date(b.data.publishedAt).getTime() - new Date(a.data.publishedAt).getTime())
     .slice(0, 3 - relatedArticles.length);
-  relatedArticles = [...relatedArticles, ...additional];
+  relatedArticles = [...relatedArticles, ...dodatni];
 }
 
 const categoryLabels: Record<string, string> = {
@@ -62,6 +75,20 @@ function formatDate(dateStr: string) {
     day: 'numeric', month: 'long', year: 'numeric',
   });
 }
+
+// Dijeljenje i angažman
+const pravilaDijeljenja = politika(article.data);
+const kanonskiUrl = abs(articlePathForShare());
+function articlePathForShare() { return article.data.canonicalUrl ? new URL(article.data.canonicalUrl, 'https://www.cultivias.com').pathname : `/${article.data.category}/${articleSlug}/`; }
+const porukaPodijeli = tekstZaDijeljenje(article.data.title);
+const staticneMreze = ['whatsapp', 'viber', 'facebook', 'email'].map(k => {
+  const mreza = MREZE.find(m => m.k === k)!;
+  const url = urlSOznakama(kanonskiUrl, { mreza: k, tip: 'clanak', sidro: '' });
+  return { k, n: mreza.n, href: mreza.url({ u: url, t: porukaPodijeli, naslov: article.data.title, slika: '' }) };
+});
+const komuPreporuciti = ({ voce: 'voće', povrce: 'povrće', bilje: 'bilje' } as Record<string, string>)[article.data.category];
+const sljedeceUnos = article.data.sljedece ? allArticles.find(a => a.slug === article.data.sljedece!.slug) : undefined;
+const anketaOpcije = tocHeadings.filter(h => h.depth === 2 && !/izvori|literatura/i.test(h.text)).slice(0, 6).map(h => h.text);
 
 const showExpertBadge = article.data.expert_reviewed && author?.role === 'expert';
 
@@ -175,6 +202,8 @@ const articleTags = ownTags.map(key => {
   }}
   jsonLd={allJsonLd}
 >
+  <div class="cv-traka" id="citanje-traka" aria-hidden="true"><span></span></div>
+
   <div class="w-full bg-bg-pale" style="max-height: 520px; overflow: hidden; min-height: 200px;">
     <img
       src={article.data.image}
@@ -211,7 +240,7 @@ const articleTags = ownTags.map(key => {
               class="flex items-center justify-between w-full text-sm font-semibold text-dark"
               aria-expanded="false"
             >
-              <span>Sadržaj članka</span>
+              <span>Sadržaj članka<span id="toc-trenutni" class="cv-toc-trenutni"></span></span>
               <svg id="toc-chevron" class="w-4 h-4 text-primary transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
               </svg>
@@ -266,6 +295,23 @@ const articleTags = ownTags.map(key => {
           <blockquote class="article-perex">
             {article.data.perex}
           </blockquote>
+
+          {pravilaDijeljenja.clanak && (
+            <div class="cv-dij-red">
+              <span>Korisno? Pošaljite ga nekome.</span>
+              <button
+                type="button"
+                class="cv-dij"
+                data-dij="clanak"
+                data-pagefind-ignore
+                aria-haspopup="dialog"
+                aria-label="Podijeli članak"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+                <span>Podijeli članak</span>
+              </button>
+            </div>
+          )}
         </header>
 
         {author && (
@@ -385,6 +431,24 @@ const articleTags = ownTags.map(key => {
           </span>
         </a>
 
+        {pravilaDijeljenja.clanak && (
+          <section class="cv-podijeli-blok" aria-labelledby="podijeli-naslov" data-pagefind-ignore>
+            <h2 id="podijeli-naslov">Podijelite s nekim tko to treba</h2>
+            <p>
+              {komuPreporuciti
+                ? `Znate li nekoga tko uzgaja ${komuPreporuciti}? Pošaljite mu ovaj članak.`
+                : 'Znate li nekoga koga bi ovo zanimalo? Pošaljite mu ovaj članak.'}
+            </p>
+            <div class="cv-podijeli-blok__mreze">
+              {staticneMreze.map(m => (
+                <a href={m.href} data-dij-mreza={m.k} target={m.k === 'viber' || m.k === 'email' ? undefined : '_blank'} rel="noopener noreferrer">{m.n}</a>
+              ))}
+              <button type="button" data-dij-mreza="kopiraj">Kopiraj poveznicu</button>
+              <button type="button" data-dij-mreza="nativno" hidden>Više opcija …</button>
+            </div>
+          </section>
+        )}
+
         <div class="mt-8 bg-white rounded-2xl border border-bg-pale p-6 text-center" id="feedback-module">
           <h3 class="text-lg font-bold text-dark mb-4 font-heading">Je li vam ovaj članak bio koristan?</h3>
           <div class="flex items-center justify-center gap-3" id="feedback-buttons">
@@ -404,11 +468,32 @@ const articleTags = ownTags.map(key => {
           <p id="feedback-thanks" class="hidden text-primary font-semibold text-sm mt-3 font-body">
             Hvala na povratnoj informaciji! 🌱
           </p>
+          {anketaOpcije.length > 1 && (
+            <div class="cv-anketa hidden" id="anketa" data-pagefind-ignore>
+              <h4>Koji vam je dio najkorisniji?</h4>
+              <div class="cv-anketa__opcije">
+                {anketaOpcije.map(o => <button type="button" data-anketa={o}>{o}</button>)}
+                <button type="button" data-anketa="Ništa od ovoga">Ništa od ovoga</button>
+              </div>
+            </div>
+          )}
+          <p id="anketa-hvala" class="hidden text-primary font-semibold text-sm mt-3 font-body">Hvala, to nam puno pomaže pri odabiru tema.</p>
         </div>
 
+        {sljedeceUnos && (
+          <a href={`${base}${sljedeceUnos.data.category}/${sljedeceUnos.slug}/`} class="cv-sljedece" data-ev="sljedece_citati" data-pagefind-ignore>
+            <img src={thumb(sljedeceUnos.data.image, 'sm')} alt="" width="88" height="88" loading="lazy" decoding="async" />
+            <span>
+              <span class="cv-sljedece__oznaka">Pročitajte sljedeće</span>
+              <span class="cv-sljedece__naslov">{sljedeceUnos.data.title}</span>
+              {article.data.sljedece?.tekst && <span class="cv-sljedece__tekst">{article.data.sljedece.tekst}</span>}
+            </span>
+          </a>
+        )}
+
         {relatedArticles.length > 0 && (
-          <section class="mt-12" aria-label="Povezani članci">
-            <h2 class="section-heading">Možda vas zanima i ovo</h2>
+          <section class="mt-12" aria-label="Nastavi čitati" id="nastavi-citati" data-pagefind-ignore>
+            <h2 class="section-heading">Nastavi čitati</h2>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
               {relatedArticles.map(related => (
                 <ArticleCard
@@ -555,17 +640,26 @@ const articleTags = ownTags.map(key => {
 
 <script>
   import '../../scripts/kalkulatori.ts';
+  import '../../scripts/dijeljenje.ts';
 </script>
 
 <script>
   // IZMJENA 4: Obrisana sekcija za JS generiranje naslova. Ostaje samo funkcionalnost za glatko skrolanje (smooth scroll).
   // ===== TOC Smooth scroll =====
+  // Događaji za mjerenje angažmana (GTM ostaje nepromijenjen; popis u docs/DOGADJAJI.md)
+  const dl = (o: Record<string, unknown>) => {
+    const w = window as any;
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push({ page_path: location.pathname, ...o });
+  };
+
   const tocLists = [document.getElementById('toc-list-desktop'), document.getElementById('toc-list-mobile')];
   
   tocLists.forEach(list => {
     list?.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', (e) => {
         e.preventDefault();
+        dl({ event: 'toc_klik', toc_heading: (e.currentTarget as HTMLElement).textContent?.trim() || '' });
         const target = document.querySelector((e.currentTarget as HTMLAnchorElement).getAttribute('href') || '');
         if (target) {
           target.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -589,6 +683,8 @@ const articleTags = ownTags.map(key => {
           link.style.color = '';
         });
         const id = entry.target.getAttribute('id');
+        const trenutni = document.getElementById('toc-trenutni');
+        if (trenutni) trenutni.textContent = entry.target.textContent?.trim() || '';
         if (id) {
           document.querySelectorAll<HTMLAnchorElement>(`.toc-link[href="#${id}"]`).forEach(link => {
             link.classList.add('active');
@@ -621,21 +717,81 @@ const articleTags = ownTags.map(key => {
     }
   });
 
-  // ===== Feedback module =====
+  // ===== Feedback module + anketa =====
   const FEEDBACK_KEY = `feedback_${window.location.pathname}`;
+  const ANKETA_KEY = `anketa_${window.location.pathname}`;
+  const anketa = document.getElementById('anketa');
+
+  function prikaziAnketu() {
+    if (!anketa || localStorage.getItem(ANKETA_KEY) !== null) return;
+    anketa.classList.remove('hidden');
+  }
 
   function setFeedback(value: boolean) {
     localStorage.setItem(FEEDBACK_KEY, String(value));
     document.getElementById('feedback-buttons')?.classList.add('hidden');
     document.getElementById('feedback-thanks')?.classList.remove('hidden');
+    dl({ event: 'feedback_clanak', feedback_value: value ? 'da' : 'ne' });
+    prikaziAnketu();
   }
 
   // Check if already voted
   if (localStorage.getItem(FEEDBACK_KEY) !== null) {
     document.getElementById('feedback-buttons')?.classList.add('hidden');
     document.getElementById('feedback-thanks')?.classList.remove('hidden');
+    prikaziAnketu();
   }
 
   document.getElementById('feedback-yes')?.addEventListener('click', () => setFeedback(true));
   document.getElementById('feedback-no')?.addEventListener('click', () => setFeedback(false));
+
+  anketa?.querySelectorAll<HTMLButtonElement>('[data-anketa]').forEach((b) => {
+    b.addEventListener('click', () => {
+      localStorage.setItem(ANKETA_KEY, b.dataset.anketa || '');
+      dl({ event: 'anketa_odgovor', poll_answer: b.dataset.anketa || '' });
+      anketa.classList.add('hidden');
+      document.getElementById('anketa-hvala')?.classList.remove('hidden');
+    });
+  });
+
+  // ===== Napredak čitanja i događaji =====
+  const tijelo = document.getElementById('article-body');
+  const traka = document.querySelector<HTMLElement>('#citanje-traka > span');
+  const javljeno = new Set<string>();
+  let uRadu = false;
+  function napredak() {
+    uRadu = false;
+    if (!tijelo) return;
+    const r = tijelo.getBoundingClientRect();
+    const p = Math.min(1, Math.max(0, (window.innerHeight * 0.5 - r.top) / r.height));
+    if (traka) traka.style.transform = `scaleX(${p})`;
+    if (p >= 0.75 && !javljeno.has('75')) {
+      javljeno.add('75');
+      dl({ event: 'article_read_75' });
+    }
+    if (r.bottom <= window.innerHeight && !javljeno.has('kraj')) {
+      javljeno.add('kraj');
+      dl({ event: 'article_read_end' });
+    }
+  }
+  window.addEventListener('scroll', () => {
+    if (!uRadu) {
+      uRadu = true;
+      requestAnimationFrame(napredak);
+    }
+  }, { passive: true });
+  napredak();
+
+  // Klikovi na poveznice: "Nastavi čitati", "Pročitajte sljedeće" i interni linkovi u tekstu
+  document.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement | null)?.closest?.('a') as HTMLAnchorElement | null;
+    if (!a) return;
+    if (a.closest('#nastavi-citati')) {
+      dl({ event: 'nastavi_citati_klik', link_url: a.pathname });
+    } else if (a.matches('[data-ev="sljedece_citati"]')) {
+      dl({ event: 'sljedece_citati_klik', link_url: a.pathname });
+    } else if (a.closest('#article-body') && a.origin === location.origin && !a.hash) {
+      dl({ event: 'link_interni_klik', link_url: a.pathname, link_text: (a.textContent || '').trim().slice(0, 80) });
+    }
+  });
 </script>
