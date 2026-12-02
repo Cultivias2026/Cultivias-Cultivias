@@ -1,7 +1,6 @@
 # Događaji za mjerenje angažmana (Cultivias)
 
-Stranica šalje ove događaje u `dataLayer`. Google Tag Manager (GTM) ostaje nepromijenjen: događaji se
-vide u GTM-u i Google Analyticsu (GA4) tek kad im u GTM-u dodaš okidač (trigger) i oznaku (tag), kako je opisano niže.
+Stranica šalje ove događaje u `dataLayer`. Događaji se u Google Tag Manageru (GTM) i Google Analyticsu (GA4) vide preko okidača (trigger) i oznake (tag) opisanih niže (postavljeno u GTM-u, radni prostor 6).
 Slanje poštuje postojeći pristanak za kolačiće (Consent Mode), pa se bez privole ništa ne mjeri.
 
 Svaki događaj ima i parametar `page_path` (adresa članka, npr. `/voce/berba-crnog-ribiza-kako-i-kada/`).
@@ -38,7 +37,11 @@ Svaka podijeljena poveznica nosi oznake `utm_source` (mreža), `utm_medium=socia
 `utm_content` (što je podijeljeno). Tako u GA4 u izvješću o prometu vidiš koliko posjeta dolazi od dijeljenja, s koje mreže i
 kojeg elementa. Google ih ignorira pri indeksiranju jer je `canonical` uvijek čista adresa članka.
 
-## Kako to uključiti u GTM (ti radiš, ja GTM ne diram)
+## Kako je postavljeno u GTM-u i GA4
+Nazivi: varijable `DLV - <naziv parametra>`, okidač `CE - angazman (dijeljenje, kalkulator, anketa, klikovi)`, oznaka `GA4 - angazman (dijeljenje, kalkulator, anketa, klikovi)`. Oznaka `article_read_50` je ostala netaknuta.
+Svaki događaj iz koda (`src/scripts/dl.ts`) postavlja nekorištene parametre na `null`, da GTM ne prenese stare vrijednosti iz prethodnog događaja.
+
+Koraci (ako treba ponoviti):
 1. GTM → Variables → New → **Data Layer Variable**. Napravi po jednu za: `method`, `content_type`, `item_id`,
    `share_title`, `calculator_type`, `calculator_title`, `feedback_value`, `poll_answer`, `toc_heading`, `link_url`, `link_text`.
 2. GTM → Triggers → New → **Custom Event**, „Use regex matching” uključeno, naziv događaja:

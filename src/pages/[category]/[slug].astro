@@ -644,14 +644,11 @@ const articleTags = ownTags.map(key => {
 </script>
 
 <script>
+  import { dlPush } from '../../scripts/dl';
   // IZMJENA 4: Obrisana sekcija za JS generiranje naslova. Ostaje samo funkcionalnost za glatko skrolanje (smooth scroll).
   // ===== TOC Smooth scroll =====
   // Događaji za mjerenje angažmana (GTM ostaje nepromijenjen; popis u docs/DOGADJAJI.md)
-  const dl = (o: Record<string, unknown>) => {
-    const w = window as any;
-    w.dataLayer = w.dataLayer || [];
-    w.dataLayer.push({ page_path: location.pathname, ...o });
-  };
+  const dl = (o: Record<string, unknown>) => dlPush(o);
 
   const tocLists = [document.getElementById('toc-list-desktop'), document.getElementById('toc-list-mobile')];
   

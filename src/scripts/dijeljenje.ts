@@ -2,14 +2,12 @@
 // Gumbe stavlja build (src/lib/dijeljenje.mjs). Bez vanjskih skripti; klikovi se bilježe u dataLayer
 // (događaji "share_menu_open" i "share", vidi docs/DOGADJAJI.md), a GTM ostaje nepromijenjen.
 import { MREZE, MARKA, tekstZaDijeljenje, urlSOznakama } from '../lib/mreze.mjs';
+import { dlPush } from './dl';
 
 type Podaci = { tip: string; naslov: string; sidro: string; slika: string; ispis: boolean };
 
 const w = window as any;
-const dl = (o: Record<string, unknown>) => {
-  w.dataLayer = w.dataLayer || [];
-  w.dataLayer.push({ page_path: location.pathname, ...o });
-};
+const dl = (o: Record<string, unknown>) => dlPush(o);
 
 const canonical = () =>
   (document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null)?.href || location.origin + location.pathname;

@@ -1,6 +1,7 @@
 // Kalkulatori u članku: računaju dok čitatelj mijenja polja.
 // Početni rezultat već je u HTML-u (izračunat pri buildu istim funkcijama).
 import { sadniceRez, receptStavke, kalorijeRez, teglaRez } from '../lib/kalk-racun.mjs';
+import { dlPush } from './dl';
 
 const broj = (el: HTMLInputElement | HTMLSelectElement | null) => {
   const v = parseFloat(String(el?.value ?? '').replace(',', '.'));
@@ -52,9 +53,7 @@ document.querySelectorAll<HTMLElement>('[data-kalk]').forEach((el) => {
   const javi = () => {
     if (javljeno) return;
     javljeno = true;
-    const w = window as any;
-    w.dataLayer = w.dataLayer || [];
-    w.dataLayer.push({ event: 'calculator_use', calculator_type: tip, calculator_title: c.naslov || '', page_path: location.pathname });
+    dlPush({ event: 'calculator_use', calculator_type: tip, calculator_title: c.naslov || '' });
   };
   el.addEventListener('input', (e) => {
     javi();
