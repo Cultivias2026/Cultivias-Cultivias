@@ -376,6 +376,7 @@ const articleTags = ownTags.map(key => {
 
         <div
           id="article-body"
+          data-readtime={article.data.readTime || 5}
           data-pagefind-body
           class="prose prose-cultivias max-w-none text-text font-body"
           style="font-family: 'Inter', sans-serif; line-height: 1.8; font-size: 1.0625rem;"
@@ -756,6 +757,28 @@ const articleTags = ownTags.map(key => {
   const traka = document.querySelector<HTMLElement>('#citanje-traka > span');
   const javljeno = new Set<string>();
   let uRadu = false;
+  // "Pravo čitanje": 75 % teksta + aktivno vrijeme na stranici (kartica vidljiva, korisnik nešto radi)
+  // barem pola procijenjene duljine čitanja (najmanje 30 s, najviše 4 min). Sam scroll nije dovoljan.
+  const minuta = Number(tijelo?.dataset.readtime) || 5;
+  const trebaSekundi = Math.min(240, Math.max(30, Math.round(minuta * 60 * 0.5)));
+  let aktivno = 0;
+  let zadnjaAkcija = Date.now();
+  let doSio75 = false;
+  function provjeriAngazman() {
+    if (doSio75 && aktivno >= trebaSekundi && !javljeno.has('angazman')) {
+      javljeno.add('angazman');
+      dl({ event: 'article_read_engaged' });
+    }
+  }
+  ['scroll', 'mousemove', 'keydown', 'touchstart', 'click'].forEach((e) =>
+    window.addEventListener(e, () => { zadnjaAkcija = Date.now(); }, { passive: true })
+  );
+  setInterval(() => {
+    if (document.visibilityState === 'visible' && Date.now() - zadnjaAkcija < 15000) {
+      aktivno += 1;
+      provjeriAngazman();
+    }
+  }, 1000);
   function napredak() {
     uRadu = false;
     if (!tijelo) return;
@@ -765,6 +788,8 @@ const articleTags = ownTags.map(key => {
     if (p >= 0.75 && !javljeno.has('75')) {
       javljeno.add('75');
       dl({ event: 'article_read_75' });
+      doSio75 = true;
+      provjeriAngazman();
     }
     if (r.bottom <= window.innerHeight && !javljeno.has('kraj')) {
       javljeno.add('kraj');
