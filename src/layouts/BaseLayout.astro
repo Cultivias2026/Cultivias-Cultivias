@@ -79,6 +79,16 @@ const jsonLdData = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [defau
       oaiq("init",{pixelId:"4yYmcihnV9ymxzKFWkVXDX",debug:true});
     };
 
+    // Microsoft Clarity (analitika ponašanja) – učitava se samo uz analitičku privolu
+    window.cvLoadAnalytics = function(marketing){
+      try {
+        if (!window.clarity) {
+          (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zmx89urv00");
+        }
+        window.clarity('consentv2', { ad_Storage: marketing ? 'granted' : 'denied', analytics_Storage: 'granted' });
+      } catch (e) {}
+    };
+
     // Vraćanje ranije spremljenog odabira posjetitelja
     (function(){
       try {
@@ -92,6 +102,7 @@ const jsonLdData = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [defau
           ad_personalization: v(c.marketing)
         });
         if (c.marketing) window.cvLoadMarketing();
+        if (c.analytics) window.cvLoadAnalytics(!!c.marketing);
       } catch (e) {}
     })();
   </script>

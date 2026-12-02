@@ -43,6 +43,20 @@ Kolačići (eng. *cookies*) su male tekstualne datoteke koje se pohranjuju na va
   * Trajanje: 24 sata od postavljanja
   * Vrsta: Kolačić treće strane
 
+* Primjeri (Microsoft Clarity – analitika ponašanja, uključuje se samo uz vašu analitičku privolu):
+
+  * Naziv: _clck
+  * Provider (Domena): .cultivias.com / clarity.ms
+  * Svrha: Pamti jedinstveni identifikator korisnika za Clarity (statistika kretanja po stranici, toplinske karte).
+  * Trajanje: 1 godina od postavljanja
+  * Vrsta: Kolačić treće strane
+
+  * Naziv: _clsk
+  * Provider (Domena): .cultivias.com / clarity.ms
+  * Svrha: Povezuje više pregleda stranica u jednu sesiju.
+  * Trajanje: 1 dan od postavljanja
+  * Vrsta: Kolačić treće strane
+
 2.3. Funkcionalni kolačići
 
 * Opis: Funkcionalni kolačići omogućuju Stranici pružanje naprednijih i personaliziranih značajki (poput prilagođenog jezika, spremanja postavki, pamćenja prijave itd.).
@@ -89,9 +103,10 @@ Ako onemogućite ili izbrišete kolačiće, moguće je da neke funkcionalnosti S
 
 4. KOLAČIĆI TREĆIH STRANA
 
-Stranica može koristiti usluge trećih strana (npr. Google Analytics, Facebook Pixel) koje također mogu postaviti svoje kolačiće. Ovi kolačići nisu pod našom kontrolom, stoga predlažemo da pročitate politike privatnosti tih trećih strana kako biste saznali više o načinu na koji oni obrađuju podatke:
+Stranica može koristiti usluge trećih strana (npr. Google Analytics, Microsoft Clarity, Facebook Pixel) koje također mogu postaviti svoje kolačiće. Ovi kolačići nisu pod našom kontrolom, stoga predlažemo da pročitate politike privatnosti tih trećih strana kako biste saznali više o načinu na koji oni obrađuju podatke:
 
 * Google Analytics – Pravila o privatnosti
+* Microsoft Clarity – Pravila o privatnosti
 * Facebook – Pravila o privatnosti
 * Google Ads – Pravila o privatnosti
 

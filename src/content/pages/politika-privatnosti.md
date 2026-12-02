@@ -14,7 +14,7 @@ noindex: true
 Prilikom vašeg korištenja Stranice možemo prikupljati sljedeće vrste osobnih podataka:
 
 * Podaci koje nam sami ustupate: Kada nam se obratite putem kontakt obrasca ili e-maila, možemo prikupljati vaše ime, e-mail adresu te sadržaj poruke. Ako se prijavljujete na newsletter, prikupljamo vašu e-mail adresu i (opcionalno) ime.
-* Podaci koji se prikupljaju automatski: Pomoću kolačića (cookies) i sličnih tehnologija bilježimo podatke kao što su IP adresa, vrsta preglednika, vrijeme pristupa i analitički podaci (kroz alate poput Google Analyticsa).
+* Podaci koji se prikupljaju automatski: Pomoću kolačića (cookies) i sličnih tehnologija bilježimo podatke kao što su IP adresa, vrsta preglednika, vrijeme pristupa i analitički podaci (kroz alate poput Google Analyticsa i Microsoft Claritya, koji se uključuju samo uz vašu privolu).
 * Podaci iz drugih izvora: Ako koristimo alate za oglašavanje (npr. Google Ads, Facebook Pixel), ti servisi mogu prikupljati podatke sukladno svojim politikama.
 
 3. SVRHA I PRAVNA OSNOVA OBRADE PODATAKA 
@@ -54,7 +54,7 @@ Ne prodajemo i ne iznajmljujemo vaše osobne podatke. Podatke možemo podijeliti
 
 8. PRAVA KORISNIKA (ISPITANIKA)U skladu s GDPR-om imate pravo na pristup podacima, ispravak, brisanje (“pravo na zaborav”), ograničenje obrade, prenosivost podataka, prigovor te povlačenje privole u bilo kojem trenutku. Za ostvarivanje prava kontaktirajte nas na cultivias.info@gmail.com. Imate pravo podnijeti pritužbu Agenciji za zaštitu osobnih podataka (AZOP).
 
-9. PRIJENOS PODATAKA IZVAN EUROPSKOG GOSPODARSKOG PROSTORA (EEA)Pri korištenju alata (npr. Google Analytics, newsletter servisi), moguće je da se podaci prenose u zemlje izvan EEA (npr. SAD). Za takve prijenose oslanjamo se na standardne ugovorne klauzule ili druge mehanizme zaštite koje propisuje GDPR.
+9. PRIJENOS PODATAKA IZVAN EUROPSKOG GOSPODARSKOG PROSTORA (EEA)Pri korištenju alata (npr. Google Analytics, Microsoft Clarity), moguće je da se podaci prenose u zemlje izvan EEA (npr. SAD). Za takve prijenose oslanjamo se na standardne ugovorne klauzule ili druge mehanizme zaštite koje propisuje GDPR.
 
 10. AŽURIRANJE OVE POLITIKE Zadržavamo pravo ažuriranja ove Politike. Svaka izmjena bit će objavljena na Stranici.
 

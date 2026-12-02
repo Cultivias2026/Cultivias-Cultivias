@@ -62,7 +62,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           <input type="checkbox" id="analytics-toggle" class="mt-0.5 w-4 h-4 accent-[#5ea98a]" />
           <div>
             <span class="text-sm font-semibold block">Analitički kolačići</span>
-            <span class="text-xs text-white/50">Google Analytics – anonimna statistika posjeta</span>
+            <span class="text-xs text-white/50">Google Analytics, Microsoft Clarity – statistika posjeta i kretanja po stranici</span>
           </div>
         </label>
         <label class="flex items-start gap-3 p-3 rounded-lg bg-white/5 hover:bg-white/10 cursor-pointer transition-colors">
@@ -130,11 +130,14 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     if (data.marketing && typeof w.cvLoadMarketing === 'function') {
       w.cvLoadMarketing();
     }
+    if (data.analytics && typeof w.cvLoadAnalytics === 'function') {
+      w.cvLoadAnalytics(data.marketing);
+    }
 
     hideBanner();
 
     // Povlačenje marketinške privole – osvježi da se pixel više ne učitava
-    if (previous?.marketing && !data.marketing) {
+    if ((previous?.marketing && !data.marketing) || (previous?.analytics && !data.analytics)) {
       location.reload();
     }
   }
