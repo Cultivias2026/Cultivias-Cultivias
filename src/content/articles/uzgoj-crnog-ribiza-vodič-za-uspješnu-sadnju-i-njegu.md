@@ -7,9 +7,9 @@ perex: Crni ribiz (Ribes nigrum) je višegodišnji grm koji može biti produktiv
   do 15 godina i dosegnuti visinu od 1,5 do 2 metra. Ova biljka je izuzetno
   otporna na niske temperature, što je čini idealnom za kontinentalnu klimu.
   Bobice su bogate vitaminom C.
-readTime: 11
+readTime: 12
 publishedAt: 2025-07-09
-updatedAt: 2026-11-23
+updatedAt: 2026-12-02
 expert_reviewed: false
 featured: false
 editors_pick: false
@@ -17,6 +17,9 @@ tags:
   - crni-ribiz
   - uzgoj
 noindex: false
+sljedece:
+  slug: razmnozavanje-crnog-ribiza-reznicama
+  tekst: Kad već imate zdrav grm, od njega možete dobiti nove sadnice. Evo kako se jeseni uzimaju reznice.
 ukratko:
   naslov: Crni ribiz ukratko
   stavke:
@@ -55,6 +58,8 @@ kalendar:
       moguce: [6, 8]
       opis: sredinom ljeta, ovisno o sorti i vremenu
 related_articles:
+  - sorte-crnog-ribiza
+  - razmnozavanje-crnog-ribiza-reznicama
   - berba-crnog-ribiza-kako-i-kada
   - crni-ribiz-sve-što-trebate-znati-o-njemu
   - recepti-i-ideje-od-crnog-ribiza
@@ -63,6 +68,8 @@ related_articles:
 [Crni ribiz](https://www.cultivias.com/voce/crni-ribiz-sve-%C5%A1to-trebate-znati-o-njemu/) (*Ribes nigrum*) otporan je grm koji dobro podnosi hladne zime i uz malo njege rađa godinama. Najviše bobica daje na mladim granama, pa se njega uglavnom svodi na dobru pripremu tla, malč i redovitu zimsku rezidbu. U nastavku saznajte gdje i kako ga posaditi, kako ga gnojiti, zalijevati i orezivati te kako na vrijeme prepoznati najčešće bolesti i štetnike.
 
 ## Gdje i kako saditi crni ribiz?
+
+Prije kupnje sadnice odlučite koja vam sorta odgovara; pomaže [usporedba sorti crnog ribiza](https://www.cultivias.com/voce/sorte-crnog-ribiza/) prema prostoru i namjeni plodova.
 
 ### Izbor lokacije
 
@@ -192,6 +199,32 @@ Predugu stariju granu možete skratiti do snažnog mladog izdanka koji raste nis
 
 **Vrijeme rezidbe:** kasna zima ili rano proljeće (veljača–ožujak), dok biljka još miruje.
 
+### Rezidba nakon berbe: koje grane ukloniti, a koje ostaviti
+
+Ove upute vrijede za odrasli, ustaljeni grm. Nakon berbe ostavite snažne mlade izboje iz osnove i zdrave mlađe grane. Dio najstarijih, slabije rodnih grana možete ukloniti, ali ne sve koje su nosile plod. **Ljetni rez nije obvezan, a godišnja obnova grma uglavnom se obavlja zimi, dok grm miruje.** Ono što uklonite nakon berbe uračunajte u tu obnovu i zimi ne ponavljajte rez u istom opsegu.
+
+**Pratite granu od osnove prema vrhu.** Pregledajte grm sa svih strana i razmaknite grane. Svaku granu koju namjeravate rezati pratite od osnove prema vrhu, da vidite što bi s njom otišlo. Najstarije su grane obično deblje, tamnije i hrapavije, a mlado je drvo glađe i svjetlije smeđe. Boja nije dokaz točne starosti, pa usporedite i snagu rasta, oštećenja te koliko je grana rodila.
+
+Crni ribiz većinu plodova razvija na [jednogodišnjem i dvogodišnjem drvu](https://cropsandsoils.extension.wisc.edu/files/2023/07/2023-SI-BlackCurrant-GrowersGuide_ENGLISH_web.pdf). Zato prije reza razlikujte dva oblika mladog rasta:
+
+* **zamjenski izboj iz osnove** – narastao je ove sezone i do zime postaje jednogodišnje drvo za sljedeću sezonu; snažan, zdrav izboj uglavnom čuvate kao zamjenu za starije grane
+* **jednogodišnji prirast na starijoj grani** – njezin je novi produžetak ili bočni izboj, a ne zasebna mlada grana iz osnove; kad uklonite staru granu, s njom odlazi i prirast koji nosi
+
+Ne režite, dakle, svaki ovogodišnji vrh niti uklanjajte granu samo zato što ste s nje ubrali bobice.
+
+**Što napraviti nakon berbe**
+
+1. **Najprije završite berbu** – ne režite grane na kojima još ima plodova. Znakove zrelosti pronaći ćete u članku o [berbi crnog ribiza](https://www.cultivias.com/voce/berba-crnog-ribiza-kako-i-kada/).
+2. **Uklonite suhe, slomljene i oštećene dijelove** – zatim po želji odaberite najstarije, slabije rodne grane za zamjenu, ali samo ako uz njih ostaje dovoljno snažnih mladih izboja.
+3. **Staru granu odrežite nisko, pri osnovi**, bez dugog patrljka. Ako iz nje nisko izlazi snažan mladi bočni izboj koji želite sačuvati, grana se može [rezati neposredno iznad njega](https://plantura.garden/uk/fruits/currants/pruning-currants). Slaba grančica nije dobra zamjena samo zato što omogućuje da dio stare grane ostane.
+4. **Sačuvajte zdrave, snažne mlade izboje** raspoređene po grmu i zdrave mlađe grane. Uklonite slabe i polegle izboje te grane koje se međusobno taru. Vrhove ne poravnavajte kao živicu.
+
+**Zimska obnova.** Zimi grm pregledajte ponovno, dok miruje i prije kretanja novog rasta. Na ustaljenom grmu uobičajeno je godišnje [ukloniti do trećine najstarijih grana](https://www.rhs.org.uk/fruit/blackcurrants/grow-your-own). **Uklanjanje nakon berbe i zimsko uklanjanje dio su iste godišnje obnove, a ne dvije odvojene trećine.** Zapišite koje ste stare grane već uklonili pa zimi odlučite treba li rezati još. Trećina nije obvezna kvota: odluka ovisi i o stanju starog drva te o broju snažnih zamjenskih izboja.
+
+Izvori se u terminu malo razlikuju. Plantura, primjerice, glavni rez preporučuje nakon berbe ili u veljači prije listanja, dok ovaj vodič obnovu planira u mirovanju. Zato bilo koji raspored držite unutar jedne godišnje obnove, ne dvije.
+
+**Provjera nakon reza:** trebaju ostati snažni mladi izboji i zdrave mlađe grane. Ako su ostale samo debele stare grane, a novi je rast uklonjen, izbor je bio pogrešan. Ni samo skraćivanje vrhova ne zamjenjuje postupnu obnovu starog drva. Odrezane dijelove pokupite, a tijekom suše nakon ljetnog reza provjeravajte vlagu tla i zalijte prema potrebi.
+
 ## Kako zaštititi crni ribiz od bolesti i štetnika?
 
 ### Najčešće bolesti i štetnici
@@ -209,7 +242,7 @@ Lisne uši koje stvaraju mjehure na listovima, prema RHS-u, ne smanjuju urod. Sr
 
 Ribizova grinja pupova (*Cecidophyopsis ribis*) sićušna je grinja duga oko 0,25 mm, koja živi i hrani se unutar pupova. Opasna je i zato što prenosi virus reverzije crnog ribiza. Hrvatska agencija za poljoprivredu i hranu (HAPIH) tu bolest navodi kao najštetniju bolest crnog ribiza u svijetu, jer grm postaje nerodan, a cvjetovi neplodni.
 
-Zato kupujte certificirane sadnice (provjereno zdrav sadni materijal) i ne uzimajte reznice s grmova na kojima ste vidjeli nabubrene pupove. RHS ne savjetuje ni reznice sa starih grmova, jer mogu nositi viruse.
+Zato kupujte certificirane sadnice (provjereno zdrav sadni materijal) i ne uzimajte reznice s grmova na kojima ste vidjeli nabubrene pupove. RHS ne savjetuje ni reznice sa starih grmova, jer mogu nositi viruse. Kako se reznice uzimaju sa zdravog materijala i sade, opisuje članak o [razmnožavanju crnog ribiza reznicama](https://www.cultivias.com/voce/razmnozavanje-crnog-ribiza-reznicama/).
 
 ![Infografika: kako prepoznati najčešće probleme crnog ribiza – nabubrene pupove, mjehure na listovima, bijelu prevlaku i smeđe pjege – te što učiniti, uz upozorenje da se ne uzimaju reznice sa zaraženih grmova i ne prska sredstvima koja nisu registrirana za ribiz](/images/articles/infografika-crni-ribiz-zastita.webp)
 
@@ -287,6 +320,8 @@ Bobice možete jesti svježe, a od njih se rade džem, sok i drugi [recepti od c
 - Kraljevsko hortikulturno društvo (RHS) – [Crni ribiz 'Ben Connan', profil biljke (Ribes nigrum 'Ben Connan')](https://www.rhs.org.uk/plants/56451/ribes-nigrum-ben-connan-b/details)
 - Kraljevsko hortikulturno društvo (RHS) – [Ribizova grinja pupova (Blackcurrant big bud mite)](https://www.rhs.org.uk/advice/profile?pid=452)
 - Kraljevsko hortikulturno društvo (RHS) – [Ribizova mjehurasta lisna uš (Currant blister aphid)](https://www.rhs.org.uk/biodiversity/currant-blister-aphid)
+- Savjetodavna služba Sveučilišta Wisconsin (University of Wisconsin Extension) – [Priručnik za uzgajivače crnog ribiza (Black Currant Grower's Guide)](https://cropsandsoils.extension.wisc.edu/files/2023/07/2023-SI-BlackCurrant-GrowersGuide_ENGLISH_web.pdf)
+- Plantura Garden – [Rezidba ribiza (Pruning currants)](https://plantura.garden/uk/fruits/currants/pruning-currants)
 - Savjetodavna služba Sveučilišta Penn State (Penn State Extension) – [Ogrozd i ribiz u kućnom vrtu (Home Fruit Plantings: Gooseberries and Currants)](https://extension.psu.edu/home-fruit-plantings-gooseberries-and-currants)
 - Savjetodavna služba Sveučilišta Iowa State (Iowa State University Extension) – [Berba jagodičastog voća (Harvesting Small Fruits)](https://yardandgarden.extension.iastate.edu/article/1997/6-27-1997/smfruit.html), 1997.
 - Hrvatska agencija za poljoprivredu i hranu (HAPIH) – [Regulirani nekarantenski štetni organizmi na sadnom materijalu ribiza](https://www.hapih.hr/wp-content/uploads/2022/08/RNQPs-Sadni-materijal-ribiza_V2.pdf)

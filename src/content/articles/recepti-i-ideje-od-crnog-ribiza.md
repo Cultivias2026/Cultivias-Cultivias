@@ -9,9 +9,9 @@ perex: >-
 
 
   Ove tamne, aromatične bobice vrlo su svestrane u kuhinji.
-readTime: 4
+readTime: 7
 publishedAt: 2025-07-08
-updatedAt: 2026-11-23
+updatedAt: 2026-12-02
 expert_reviewed: false
 featured: false
 editors_pick: false
@@ -28,6 +28,7 @@ related_articles:
   - crni-ribiz-sve-što-trebate-znati-o-njemu
   - crni-ribiz-kalorije-prema-obliku-proizvoda
   - crni-ribiz-i-zdravlje
+  - berba-crnog-ribiza-kako-i-kada
 ---
 
 
@@ -78,7 +79,7 @@ U nastavku pronađite tradicionalne i moderne recepte s **crnim ribizom**, uz pr
 
 
 
-**Sok od crnog ribiza** pije se svjež ili se sprema za zimu. Sadrži **vitamin C**, iako se dio kuhanjem gubi. Što se zna o ljekovitim svojstvima, pročitajte u članku [ljekovitost i zdravstvene prednosti crnog ribiza](https://www.cultivias.com/voce/crni-ribiz-i-zdravlje/).
+**Sok od crnog ribiza** pije se svjež ili se sprema za zimu. Ovo je kuhani, zaslađeni napitak koji se razrjeđuje; ako želite čisti sok bez vode i šećera, pogledajte [sok kroz sokovnik](#čisti-sok-kroz-sokovnik) niže. Sadrži **vitamin C**, iako se dio kuhanjem gubi. Što se zna o ljekovitim svojstvima, pročitajte u članku [ljekovitost i zdravstvene prednosti crnog ribiza](https://www.cultivias.com/voce/crni-ribiz-i-zdravlje/).
 
 **Sastojci:**
 
@@ -100,6 +101,47 @@ U nastavku pronađite tradicionalne i moderne recepte s **crnim ribizom**, uz pr
 7. Kratko prokuhajte i ulijte u sterilizirane boce.
 
 
+
+### Čisti sok kroz sokovnik
+
+Čisti sok od crnog ribiza dobiva se odvajanjem tekućine od kožica i sjemenki, bez kuhanja bobica u vodi, bez vode i bez šećera. Dobiveni sok zatim treba **pasterizirati**, što znači kontrolirano ga zagrijati. Ovaj je postupak namijenjen **hladnjaku i zamrzivaču, ne čuvanju na polici**. Vodu i šećer dodajte tek pri posluživanju. Blender usitnjava cijele bobice i nije zamjena za sokovnik ili prešu.
+
+Pasterizacija je važna jer pranje bobica i držanje u hladnjaku [ne zamjenjuju zagrijavanje](https://www.healthlinkbc.ca/healthlinkbc-files/unpasteurized-fruitvegetable-juices-and-ciders-potential-health-risk): hladnoća samo usporava rast mikroorganizama. Sirovi sok zato ostaje međukorak prije zagrijavanja.
+
+**Za jednu turu**
+
+* 1 kg očišćenih bobica crnog ribiza (bez peteljki, lišća te trulih i pljesnivih bobica)
+* bez vode i bez šećera
+
+Količina soka ovisi o zrelosti bobica i uređaju, pa unaprijed ne računajte na određeni broj boca. Do rada bobice držite u hladnjaku. Ako tek planirate berbu, pogledajte [kako prepoznati pravi trenutak berbe](https://www.cultivias.com/voce/berba-crnog-ribiza-kako-i-kada/).
+
+**Oprema:** vaga, cjedilo, čista posuda za sok, lonac od nehrđajućeg čelika, žlica, kuhinjski termometar, mjerač vremena, velika posuda s hladnom vodom i ledom za brzo hlađenje te čiste posude s poklopcima. Za zamrzavanje koristite posude namijenjene zamrzavanju tekućina.
+
+Prije rada u uputama proizvođača sokovnika provjerite smije li se u njemu prerađivati bobičasto voće. Ako nije, upotrijebite ručnu prešu za bobičasto voće (vidi dolje) ili kuhani sok iz recepta iznad.
+
+**Priprema:**
+
+1. Operite ruke, radnu površinu i opremu. Bobice isperite pod hladnom tekućom pitkom vodom, ocijedite ih i odvažite.
+2. Sastavite sokovnik prema uputama modela. Ubacujte male količine bobica, bez vode, i pričekajte da uređaj obradi prethodnu količinu. Ako se sito začepi ili sok počne vraćati, isključite uređaj i očistite ga prema uputama. Bobice ne potiskujte silom. Sok s ostacima kožica i sjemenki dodatno procijedite kroz čisto fino cjedilo.
+3. Izmjerite dobiveni sok i zapišite volumen. Ne razrjeđujte ga i ne zaslađujte.
+4. Sok ulijte u lonac i zagrijavajte uz miješanje. Opća uputa za kućnu pasterizaciju soka iz [HealthLink BC](https://www.healthlinkbc.ca/healthlinkbc-files/unpasteurized-fruitvegetable-juices-and-ciders-potential-health-risk) jest **70 °C najmanje jednu minutu**. Temperaturu provjeravajte termometrom na više mjesta u soku, bez dodirivanja dna lonca. Minutu počnite mjeriti tek kad sok dosegne 70 °C. Ako temperatura padne, zagrijte ponovno i brojite od početka.
+5. Lonac odmah stavite u hladnu vodenu kupelj s ledom, pazeći da voda ne uđe u sok, i povremeno miješajte čistom žlicom. Ohlađeni sok rasporedite u čiste posude i poklopite. Brzo hlađenje sigurnije je od višesatnog stajanja lonca na pultu, a [FSIS](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety) hranu savjetuje staviti u hladnjak unutar dva sata.
+
+**Čuvanje i posluživanje**
+
+* **hladnjak na 4 °C ili niže, zamrzivač na −18 °C ili niže** – to su [preporučene temperature čuvanja hrane](https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely)
+* **unutar dva sata** – sok spremite u hladnjak najkasnije dva sata nakon zagrijavanja, a ako je prostor topliji od 32,2 °C, unutar jednog sata
+* **u hladnjaku samo količina za istoga dana** – višak nakon hlađenja zamrznite; opisana priprema nije osnova za višednevno čuvanje
+* **zamrzavanje u malim posudama** – primjerice po 100 ml; označite naziv, datum i volumen. Tekućina se pri zamrzavanju širi, pa ne prelazite oznaku punjenja. Ako koristite staklo, [obične staklene tegle lako pucaju](https://nchfp.uga.edu/how/freeze/freeze-general-information/containers-for-freezing/) na temperaturama zamrzivača; uzmite samo posude namijenjene zamrzavanju i ostavite prazan prostor pri vrhu
+* **odmrzavanje u hladnjaku**, ne na kuhinjskom pultu
+
+Za čašu od 2 dl pomiješajte **50 ml pasteriziranog soka i 150 ml pitke vode**. To je prijedlog omjera 1 : 3, ne dnevna doza ni provjerena formula za zimnicu. Po želji umiješajte 5 g šećera, kušajte i prilagodite sljedeću čašu. Razrjeđujte samo ono što ćete odmah popiti.
+
+**Najčešće pogreške:** vruće punjenje i zatvoren poklopac sami po sebi ne čine sok sigurnom zimnicom, a pasterizaciju ne pretvarajte u čuvanje na polici duljim zagrijavanjem ili okretanjem boca naopako. Ne dodajte vodu samo da biste dobili više "čistog" soka i ne pokušavajte preradom spasiti pljesnive bobice. Ako spremljeni sok dobije plijesan, neobičan miris ili počne stvarati plin, bacite ga bez kušanja.
+
+**Može li ručna preša?** Može, ako je namijenjena bobičastom voću i ima odgovarajuću filtarsku vreću. Bobice blago zgnječite, stavite u vreću i pritišćite polako prema uputama preše. Uspjeh ovisi o čvrstoći plodova i propusnosti vreće, a prinos nije zajamčen. Dobiveni sok zatim pasterizirajte kao gore.
+
+**Treba li šećer za zamrzavanje?** Ne. Ovu turu zamrzavate bez dodanog šećera, a slatkoću prilagođavate pri posluživanju.
 
 ### Tradicionalni sirup za zimu
 

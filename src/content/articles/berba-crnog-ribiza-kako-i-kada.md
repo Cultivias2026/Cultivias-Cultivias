@@ -19,6 +19,9 @@ tags:
   - uzgoj
 metaTitle: "Berba crnog ribiza: kako i kada"
 noindex: false
+sljedece:
+  slug: recepti-i-ideje-od-crnog-ribiza
+  tekst: Bobice su ubrane. Pogledajte što od njih napraviti, uključujući čisti sok kroz sokovnik.
 ukratko:
   naslov: Berba crnog ribiza ukratko
   stavke:
@@ -94,6 +97,6 @@ Ta je metoda korisna ako bobice namjeravate zamrznuti ili preraditi: grane se mo
 
 Bez obzira na način berbe, bobice prije spremanja moraju biti potpuno suhe, da ne pljesnive.
 
-Orezivanje grmova nakon berbe ili tijekom zime potiče bolji urod sljedeće godine, jer crni ribiz rađa na mladim granama. Slično se orezuje i srodni [ogrozd](https://www.cultivias.com/voce/orezivanje-ogrozda-kada-i-kako-pravilno-orezati-grm-za-ve%C4%87i-urod/).
+Orezivanje grmova nakon berbe ili tijekom zime potiče bolji urod sljedeće godine, jer crni ribiz rađa na mladim granama. Koje grane nakon berbe ukloniti, a koje ostaviti, opisuje odjeljak o [rezidbi crnog ribiza nakon berbe](https://www.cultivias.com/voce/uzgoj-crnog-ribiza-vodi%C4%8D-za-uspje%C5%A1nu-sadnju-i-njegu/#rezidba-nakon-berbe-koje-grane-ukloniti-a-koje-ostaviti). Dio grana jeseni možete iskoristiti i za [reznice](https://www.cultivias.com/voce/razmnozavanje-crnog-ribiza-reznicama/), ali samo ako grm znate kao zdrav. Slično se orezuje i srodni [ogrozd](https://www.cultivias.com/voce/orezivanje-ogrozda-kada-i-kako-pravilno-orezati-grm-za-ve%C4%87i-urod/).
 
 ![Infografika: sadnja crnog ribiza 5 cm dublje, razmak 1,2 do 1,5 m, zimska rezidba do četvrtine najstarijih grana, berba sredinom ljeta, uz upozorenje da se ne uklanjaju svi mladi izdanci](/images/articles/infografika-crni-ribiz-sadnja-rezidba.webp)
