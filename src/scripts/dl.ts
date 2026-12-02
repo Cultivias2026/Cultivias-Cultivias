@@ -9,7 +9,7 @@ const PARAMETRI = [
 export function dlPush(o: Record<string, unknown>) {
   const w = window as any;
   w.dataLayer = w.dataLayer || [];
-  const prazno: Record<string, null> = {};
-  for (const k of PARAMETRI) prazno[k] = null;
+  const prazno: Record<string, undefined> = {};
+  for (const k of PARAMETRI) prazno[k] = undefined;
   w.dataLayer.push({ ...prazno, page_path: location.pathname, ...o });
 }

@@ -39,7 +39,7 @@ kojeg elementa. Google ih ignorira pri indeksiranju jer je `canonical` uvijek č
 
 ## Kako je postavljeno u GTM-u i GA4
 Nazivi: varijable `DLV - <naziv parametra>`, okidač `CE - angazman (dijeljenje, kalkulator, anketa, klikovi)`, oznaka `GA4 - angazman (dijeljenje, kalkulator, anketa, klikovi)`. Oznaka `article_read_50` je ostala netaknuta.
-Svaki događaj iz koda (`src/scripts/dl.ts`) postavlja nekorištene parametre na `null`, da GTM ne prenese stare vrijednosti iz prethodnog događaja.
+Svaki događaj iz koda (`src/scripts/dl.ts`) postavlja nekorištene parametre na `undefined` (GTM tako briše staru vrijednost; `null` ne radi), da GTM ne prenese stare vrijednosti iz prethodnog događaja.
 
 Koraci (ako treba ponoviti):
 1. GTM → Variables → New → **Data Layer Variable**. Napravi po jednu za: `method`, `content_type`, `item_id`,
