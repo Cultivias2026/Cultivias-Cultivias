@@ -7,8 +7,7 @@
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro",
-    "new-post": "node scripts/new-post.mjs",
-    "admin": "node scripts/admin.mjs"
+    "new-post": "node scripts/new-post.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^2.0.2",
