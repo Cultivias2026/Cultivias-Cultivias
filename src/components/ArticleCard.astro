@@ -50,7 +50,7 @@ function formatDate(dateStr: string) {
 ---
 
 {variant === 'horizontal' ? (
-  <!-- Horizontal card (tabs widget) -->
+  /* Horizontal card (tabs widget) */
   <a href={articleUrl} class="flex gap-4 group items-center py-3 border-b border-bg-pale last:border-0 hover:bg-bg-mint rounded-lg px-2 -mx-2 transition-colors">
     <div class="w-20 h-16 flex-shrink-0 rounded-lg overflow-hidden bg-bg-pale">
       <img
@@ -70,7 +70,7 @@ function formatDate(dateStr: string) {
     </div>
   </a>
 ) : variant === 'mini' ? (
-  <!-- Mini card (sidebar) -->
+  /* Mini card (sidebar) */
   <a href={articleUrl} class="flex gap-3 group items-start">
     <div class="w-16 h-16 flex-shrink-0 rounded-lg overflow-hidden bg-bg-pale">
       <img
@@ -90,7 +90,7 @@ function formatDate(dateStr: string) {
     </div>
   </a>
 ) : (
-  <!-- Default card (grid) -->
+  /* Default card (grid) */
   <article class="article-card group flex flex-col h-full">
     <a href={articleUrl} class="block overflow-hidden aspect-[16/9] bg-bg-pale">
       <img

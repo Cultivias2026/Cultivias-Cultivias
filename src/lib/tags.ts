@@ -1,9 +1,9 @@
-import { getCollection } from 'astro:content';
+import { sviClanci } from './sadrzaj';
 import { TAGS, knownTags, minArticles } from '../data/tags';
 
 /** Indeksabilni članci (kao u sitemapu): bez noindexa i bez tuđeg canonicala. */
 export async function indexableArticles() {
-  const all = await getCollection('articles');
+  const all = await sviClanci();
   return all.filter(a => {
     if (a.data.noindex) return false;
     const own = `/${a.data.category}/${a.slug}/`;

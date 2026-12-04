@@ -1,3 +1,5 @@
+import { sveStranice } from '../lib/sadrzaj';
+import { sviClanci } from '../lib/sadrzaj';
 import { getCollection } from 'astro:content';
 import type { APIRoute } from 'astro';
 import { TAGS, knownTags, tagPath, minArticles } from '../data/tags';
@@ -52,8 +54,8 @@ function escapeXml(s: string): string {
 type Entry = { path: string; lastmod?: string };
 
 export const GET: APIRoute = async () => {
-  const articles = await getCollection('articles');
-  const pages = await getCollection('pages');
+  const articles = await sviClanci();
+  const pages = await sveStranice();
   const authors = await getCollection('authors');
 
   const indexable = articles.filter(a => {

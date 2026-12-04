@@ -1,4 +1,5 @@
 ---
+import { sviClanci } from '../../lib/sadrzaj';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
 import { getCollection } from 'astro:content';
@@ -10,7 +11,7 @@ export async function getStaticPaths() {
   const authors = await getCollection('authors');
   // Stranica autora gradi se samo ako autor ima barem jedan objavljen članak
   // (prazne arhive autora su tanak sadržaj; nalaz SEO audita, 24. 11. 2026.).
-  const articles = await getCollection('articles');
+  const articles = await sviClanci();
   const withArticles = authors.filter(a => articles.some(x => x.data.author === a.data.slug));
   return withArticles.map(author => ({
     params: { slug: author.data.slug },
@@ -21,7 +22,7 @@ export async function getStaticPaths() {
 const { author } = Astro.props;
 const authorData = author.data;
 
-const allArticles = (await getCollection('articles'))
+const allArticles = (await sviClanci())
   .filter(a => a.data.author === authorData.slug)
   .sort((a, b) => new Date(b.data.publishedAt).getTime() - new Date(a.data.publishedAt).getTime());
 

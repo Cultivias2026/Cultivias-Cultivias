@@ -1,6 +1,6 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
+import { unified } from '@astrojs/markdown-remark';
 import thumbs from './scripts/thumbs.mjs';
 import dijeliSlike from './scripts/dijeli-slike.mjs';
 import { rehypeBlokovi } from './src/lib/blokovi.mjs';
@@ -40,11 +40,12 @@ export default defineConfig({
   site: 'https://www.cultivias.com',
   base: '/',
   integrations: [
-    tailwind({ applyBaseStyles: false }),
     thumbs(),
     dijeliSlike(),
   ],
   output: 'static',
+  // Razmaci u HTML-u kao dosad (novi zadani način briše razmake između elemenata u istom retku).
+  compressHTML: true,
   // CSS se upisuje u HTML: preglednik ne čeka zasebnu datoteku prije prikaza.
   build: { inlineStylesheets: 'always' },
   // Preusmjeravanja sa starih URL-ova (naslovi promijenjeni u neutralnije, 23. 11. 2026.).
@@ -70,7 +71,7 @@ export default defineConfig({
   markdown: {
     // rehypeBlokovi: Ukratko, kalendar, Oprez i kalkulatori (src/lib/blokovi.mjs)
     // rehypePojmovnik: prvo spominjanje pojma -> /pojmovnik/#id (src/lib/pojmovnik-rehype.mjs)
-    rehypePlugins: [rehypeLinkTargets, rehypeBlokovi, rehypePojmovnik],
+    processor: unified({ rehypePlugins: [rehypeLinkTargets, rehypeBlokovi, rehypePojmovnik] }),
   },
   vite: {
     plugins: [
@@ -87,6 +88,8 @@ export default defineConfig({
       },
     ],
     build: {
+      // Isti alat za sažimanje CSS-a kao dosad: novi zadani zaokružuje decimale i pomiče tekst za 1 px.
+      cssMinify: 'esbuild',
       rollupOptions: {
         external: ['/pagefind/pagefind.js'],
       },

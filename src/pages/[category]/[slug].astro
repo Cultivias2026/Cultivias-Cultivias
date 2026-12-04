@@ -1,4 +1,5 @@
 ---
+import { sviClanci } from '../../lib/sadrzaj';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { pageTitle } from '../../lib/naslov';
 import { TAGS, minArticles, knownTags, tagPath, tagLabel } from '../../data/tags';
@@ -6,11 +7,11 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import { politika } from '../../lib/dijeljenje.mjs';
 import { MREZE, tekstZaDijeljenje, urlSOznakama } from '../../lib/mreze.mjs';
 import { thumb } from '../../lib/thumb';
-import { getCollection, getEntry } from 'astro:content';
+import { getEntry, render } from 'astro:content';
 import { buildGraph, webPageNode, breadcrumbNode, authorRef, abs, webPageId, ORG_ID, extractQuestions, faqQuestionNodes } from '../../lib/schema';
 
 export async function getStaticPaths() {
-  const articles = await getCollection('articles');
+  const articles = await sviClanci();
   return articles.map(article => ({
     params: {
       category: article.data.category,
@@ -25,7 +26,7 @@ const { article } = Astro.props;
 const articleSlug = article.slug; // e.g. "zdravstvene-prednosti-borovnice"
 
 // IZMJENA 1: Dodano 'headings' kako bi Astro unaprijed izvukao naslove za TOC
-const { Content, headings } = await article.render();
+const { Content, headings } = await render(article);
 const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
 // Load author
@@ -33,7 +34,7 @@ const authorEntry = await getEntry('authors', article.data.author);
 const author = authorEntry?.data;
 
 // Load related articles
-const allArticles = await getCollection('articles');
+const allArticles = await sviClanci();
 let relatedArticles: (typeof allArticles)[number][] = [];
 
 if (article.data.related_articles?.length > 0) {

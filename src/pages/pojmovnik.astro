@@ -1,5 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
+import { sviClanci } from '../lib/sadrzaj';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { buildGraph, webPageNode, breadcrumbNode, abs } from '../lib/schema';
 import { POJMOVI, SKUPINE, IZVORI, regexZa } from '../data/pojmovnik.mjs';
@@ -10,7 +10,7 @@ const NASLOV = 'Pojmovnik: biljke, vrt, pripravci i istraživanja';
 const OPIS = 'Objašnjenja pojmova iz članaka Cultiviasa uz stručne izvore: od trajnice, plodoreda i rezidbe do tinkture, polifenola, placeba i tradicionalnog biljnog lijeka.';
 
 // Članci u kojima se pojam spominje (bez vijesti; samo tekst prije odjeljka Izvori, bez URL-ova)
-const clanci = (await getCollection('articles'))
+const clanci = (await sviClanci())
   .filter((a) => ['voce', 'povrce', 'bilje'].includes(a.data.category) && !a.data.noindex)
   .map((a) => ({
     url: `${base}${a.data.category}/${a.slug}/`,

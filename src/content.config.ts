@@ -1,7 +1,9 @@
-import { defineCollection, z } from 'astro:content';
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
 
 const authorsCollection = defineCollection({
-  type: 'data',
+  loader: glob({ pattern: '**/*.json', base: './src/content/authors' }),
   schema: z.object({
     name: z.string(),
     slug: z.string(),
@@ -20,7 +22,7 @@ const authorsCollection = defineCollection({
 });
 
 const articlesCollection = defineCollection({
-  type: 'content',
+  loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string(),
     category: z.enum(['voce', 'povrce', 'bilje', 'vijesti']),
@@ -76,7 +78,7 @@ const articlesCollection = defineCollection({
 });
 
 const settingsCollection = defineCollection({
-  type: 'data',
+  loader: glob({ pattern: '**/*.json', base: './src/content/settings' }),
   schema: z.object({
     siteName: z.string(),
     tagline: z.string(),
@@ -103,7 +105,7 @@ const settingsCollection = defineCollection({
 });
 
 const pagesCollection = defineCollection({
-  type: 'content',
+  loader: glob({ pattern: '**/*.md', base: './src/content/pages' }),
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),

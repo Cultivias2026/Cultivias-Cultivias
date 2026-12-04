@@ -1,10 +1,11 @@
 ---
-import { getEntry, getCollection } from 'astro:content';
+import { sveStranice } from '../lib/sadrzaj';
+import { getEntry } from 'astro:content';
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const s = (await getEntry('settings', 'site'))!.data;
 
-const cmsPages = (await getCollection('pages'))
+const cmsPages = (await sveStranice())
   .filter(p => p.data.showInNav)
   .map(p => ({ href: `${base}${p.slug}/`, label: p.data.title }));
 

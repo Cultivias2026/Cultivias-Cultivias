@@ -1,7 +1,7 @@
 ---
+import { sviClanci } from '../../lib/sadrzaj';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
-import { getCollection } from 'astro:content';
 import { publishedTags, clanciLabel, buildFacets, itemAttrs } from '../../lib/tags';
 import FacetFilter from '../../components/FacetFilter.astro';
 import { buildGraph, webPageNode, breadcrumbNode, abs } from '../../lib/schema';
@@ -40,7 +40,7 @@ const categoryMeta: Record<string, { label: string; description: string; icon: s
 
 const meta = categoryMeta[category!] || { label: category, description: '', icon: '🌱' };
 
-const allArticles = (await getCollection('articles'))
+const allArticles = (await sviClanci())
   .filter(a => a.data.category === category)
   .sort((a, b) => new Date(b.data.publishedAt).getTime() - new Date(a.data.publishedAt).getTime());
 

@@ -1,6 +1,7 @@
 ---
+import { sviClanci } from '../lib/sadrzaj';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection, getEntry } from 'astro:content';
+import { getEntry } from 'astro:content';
 import { thumb } from '../lib/thumb';
 import { buildGraph, webPageNode, ORG_ID } from '../lib/schema';
 
@@ -8,7 +9,7 @@ const site = (await getEntry('settings', 'site'))!.data;
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
-const allArticles = (await getCollection('articles')).sort(
+const allArticles = (await sviClanci()).sort(
   (a, b) => new Date(b.data.publishedAt).getTime() - new Date(a.data.publishedAt).getTime()
 );
 

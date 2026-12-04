@@ -1,11 +1,13 @@
 ---
+import { render } from 'astro:content';
+import { sveStranice } from '../lib/sadrzaj';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
 import { buildGraph, webPageNode, breadcrumbNode } from '../lib/schema';
 
 export async function getStaticPaths() {
-  const pages = await getCollection('pages');
-  return pages.map(page => ({
+  const pages = await sveStranice();
+  // /o-nama/ ima vlastitu datoteku (o-nama.astro), pa se ovdje preskače.
+  return pages.filter(page => page.slug !== 'o-nama').map(page => ({
     params: { page: page.slug },
     props: { page },
   }));
@@ -13,7 +15,7 @@ export async function getStaticPaths() {
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const { page } = Astro.props;
-const { Content } = await page.render();
+const { Content } = await render(page);
 
 const pagePath = `/${page.slug}/`;
 const jsonLd = await buildGraph([
