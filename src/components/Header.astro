@@ -40,7 +40,7 @@ const pathname = Astro.url.pathname;
         ))}
       </nav>
 
-      <div class="hidden md:flex items-center gap-3">
+      <div class="flex items-center gap-3 ml-auto md:ml-0">
         <button
           id="search-btn"
           aria-label="Pretraži"
@@ -77,7 +77,7 @@ const pathname = Astro.url.pathname;
     aria-modal="true"
     aria-label="Pretraživanje"
   >
-    <div class="w-full max-w-2xl mx-4">
+    <div class="w-full min-w-0 max-w-2xl mx-4">
       <div class="bg-white rounded-2xl shadow-2xl p-6">
         <div class="flex items-center gap-3">
           <svg class="w-5 h-5 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -87,7 +87,7 @@ const pathname = Astro.url.pathname;
             type="search"
             id="search-input"
             placeholder="Pretražite članke, voće, povrće, bilje..."
-            class="flex-1 text-lg outline-none font-body text-dark placeholder-gray-400"
+            class="flex-1 min-w-0 text-lg outline-none font-body text-dark placeholder-gray-400"
             autocomplete="off"
           />
           <button id="search-close" class="text-gray-400 hover:text-dark" aria-label="Zatvori pretraživanje">

@@ -659,14 +659,23 @@ const articleTags = ownTags.map(key => {
       link.addEventListener('click', (e) => {
         e.preventDefault();
         dl({ event: 'toc_klik', toc_heading: (e.currentTarget as HTMLElement).textContent?.trim() || '' });
-        const target = document.querySelector((e.currentTarget as HTMLAnchorElement).getAttribute('href') || '');
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-        // Close mobile TOC
+        // getElementById radi i za naslove koji počinju brojem (querySelector tu javlja grešku)
+        const target = document.getElementById((e.currentTarget as HTMLAnchorElement).getAttribute('href')?.slice(1) || '');
+        // Prvo zatvori mobilni sadržaj, pa tek onda računaj kamo skrolati (inače se naslov preskoči)
         document.getElementById('toc-mobile')?.classList.add('hidden');
         document.getElementById('toc-chevron')?.classList.remove('rotate-180');
         document.getElementById('toc-toggle')?.setAttribute('aria-expanded', 'false');
+        if (!target) return;
+        const traka = document.getElementById('toc-toggle')?.closest<HTMLElement>('.sticky');
+        if (traka && traka.offsetParent) {
+          // Mobitel i tablet: naslov mora stati ispod zaglavlja i trake sa sadržajem
+          const trenutni = document.getElementById('toc-trenutni');
+          if (trenutni) trenutni.textContent = target.textContent?.trim() || '';
+          const odmak = (document.querySelector('header')?.offsetHeight || 0) + traka.offsetHeight + 12;
+          window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - odmak, behavior: 'smooth' });
+        } else {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
       });
     });
   });
