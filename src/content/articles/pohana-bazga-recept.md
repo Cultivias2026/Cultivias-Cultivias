@@ -15,6 +15,35 @@ tags:
 metaTitle: "Pohana bazga: recept za lagano tijesto i hrskave cvatove"
 metaDescription: "Pohana bazga korak po korak: sastojci za 5 cvatova, gustoća tijesta, dubina ulja, znakovi gotovosti i uklanjanje zelenih peteljki prije posluživanja."
 noindex: false
+ukratko:
+  naslov: Pohana bazga ukratko
+  stavke:
+    - k: Cvjetovi
+      v: "5 velikih cvatova crne bazge (*Sambucus nigra*)"
+    - k: Tijesto
+      v: "70 g glatkog brašna, 120 ml svijetlog lager piva i 1 jaje"
+    - k: Ulje
+      v: "Suncokretovo, sloj dubok oko 1,3 cm"
+    - k: Prženje
+      v: "Cvjetnom stranom prema dolje, po jedan cvat, do zlatne korice"
+    - k: Peteljke
+      v: "Služe samo kao drška, ne jedu se"
+    - k: Posluživanje
+      v: "Odmah, uz malo šećera u prahu"
+kalendar:
+  redovi:
+    - radnja: Berba cvjetova
+      vrsta: cvatnja
+      mjeseci: [5, 6]
+      opis: u svibnju i lipnju, ovisno o lokaciji, po suhom vremenu
+oprez:
+  stavke:
+    - "Cvatove prije prženja potpuno osušite: mokar cvat ne spuštajte u vruće ulje."
+    - "Hvataljkama držite peteljku i ne držite prste iznad vrućeg ulja."
+    - "Ne jedite zelenu peteljku zajedno s cvatom."
+    - "Upotrijebite samo pouzdano prepoznatu crnu bazgu."
+  vise: "#umočite-i-pržite-cvjetnom-stranom-prema-dolje"
+  viseTekst: Više o sigurnom prženju
 related_articles:
   - kada-se-bere-bazga
   - sirup-od-bazge
@@ -37,6 +66,8 @@ Omjer tijesta prati [recept za pohane cvatove u pivskom tijestu](https://www.lil
 - šećer u prahu za lagano posipanje, prema ukusu.
 
 Pripremite zdjelu, pjenjaču, vagu, mjernu posudu, kuhinjske škare, hvataljke, žlicu i tanjur s kuhinjskim papirom. Treba vam dublja tava ravnog dna, dovoljno široka da cvat možete položiti bez savijanja. Količinu ulja određuje širina tave, zato odmjerite njegovu dubinu, a ne proizvoljan broj mililitara.
+
+<div data-kalkulator="bazga-pohana"></div>
 
 ## Pripremite cvatove i tijesto
 

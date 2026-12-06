@@ -15,6 +15,34 @@ tags:
 metaTitle: "Sirup od bazge: recept, filtriranje i čuvanje"
 metaDescription: "Pripremite sirup od bazge uz točne količine, 24 sata namakanja i jasno filtriranje. Saznajte kako ga razrijediti, čuvati u hladnjaku ili zamrznuti."
 noindex: false
+ukratko:
+  naslov: Sirup od bazge ukratko
+  stavke:
+    - k: Cvjetovi
+      v: "20 svježih cvatova crne bazge (*Sambucus nigra*)"
+    - k: Sastojci
+      v: "2500 g šećera, 1500 ml vode, 2 limuna i 85 g limunske kiseline"
+    - k: Namakanje
+      v: "24 sata, poklopljeno, na hladnom mjestu"
+    - k: Razrjeđivanje
+      v: "20 ml sirupa na 180 ml vode (1 : 9)"
+    - k: Čuvanje
+      v: "Hladnjak na 4 °C ili niže do 6 tjedana; zamrzivač na -18 °C ili niže"
+    - k: Za policu?
+      v: "Ne, postupak nije namijenjen čuvanju na sobnoj temperaturi"
+kalendar:
+  redovi:
+    - radnja: Berba cvjetova
+      vrsta: cvatnja
+      mjeseci: [5, 6]
+      opis: u svibnju i lipnju, ovisno o lokaciji, po suhom vremenu
+oprez:
+  stavke:
+    - "Sirup pripremajte samo od pouzdano prepoznate crne bazge. Ako niste sigurni što ste ubrali, nemojte ga raditi."
+    - "Limunsku kiselinu odvažite, a šećer ne smanjujte po svom: mijenja se recept i rok čuvanja."
+    - "Sirup s plijesni, plinom ili mirisom vrenja odbacite bez kušanja."
+  vise: "#hladnjak-zamrzavanje-i-znakovi-kvarenja"
+  viseTekst: Više o čuvanju i znakovima kvarenja
 related_articles:
   - kada-se-bere-bazga
   - bazga-zova-sve-o-ovoj-poznatoj-biljci
@@ -43,6 +71,8 @@ Limun i limunska kiselina ovdje idu zajedno. Limun nije zamjena za odmjerenih 85
 Trebat će vam velik lonac s poklopcem, kuhinjska vaga, mjerna posuda, gulilica, nož, škare, kuhača, cjedilo, čista tanka kuhinjska krpa ili gusto tkana gaza, druga velika posuda, kutlača i lijevak. Lonac mora primiti otopinu, limune i cvatove te ostaviti mjesta za miješanje.
 
 Početnih **1500 ml odnosi se samo na vodu**, ne na količinu gotovog sirupa. Izvor navodi približno **4 l nakon pripreme**; stvarni filtrirani prinos izmjerite jer dio tekućine ostaje u cvjetovima, limunu i krpi. Pripremite dovoljno manjih boca, ali **nemojte dolijevati vodu do 4 l** ako dobijete manje.
+
+<div data-kalkulator="bazga-sirup"></div>
 
 ## Priprema i namakanje, korak po korak
 

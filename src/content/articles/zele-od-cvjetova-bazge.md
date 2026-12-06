@@ -15,6 +15,34 @@ tags:
 metaTitle: "Žele od bazge: recept od cvjetova i provjera želiranja"
 metaDescription: "Pripremite žele od cvjetova bazge s narančinim sokom: količine sastojaka, izbor Džemfixa, tri minute kuhanja, proba želiranja i hladno čuvanje."
 noindex: false
+ukratko:
+  naslov: Žele od bazge ukratko
+  stavke:
+    - k: Cvjetovi
+      v: "Oko 10 cvatova crne bazge (*Sambucus nigra*)"
+    - k: Sok
+      v: "800 ml svježe iscijeđenog soka slatkih naranči, bez koštica"
+    - k: Šećer
+      v: "250 g običnog šećera"
+    - k: Želirno sredstvo
+      v: "30 g Dr. Oetker Džemfixa Super Plus 4:1, odvagano"
+    - k: Kuhanje
+      v: "3 minute od snažnog vrenja"
+    - k: Čuvanje
+      v: "Hladnjak na 4 °C ili niže ili zamrzivač; ne za policu"
+kalendar:
+  redovi:
+    - radnja: Berba cvjetova
+      vrsta: cvatnja
+      mjeseci: [5, 6]
+      opis: u svibnju i lipnju, ovisno o lokaciji, po suhom vremenu
+oprez:
+  stavke:
+    - "Žele nije zimnica za policu: čuvajte ga u hladnjaku ili zamrzivaču."
+    - "Želirno sredstvo odvažite i ne mijenjajte drugim (želatina, čisti pektin ili Džemfix 2:1 odnosno 3:1)."
+    - "Pojavi li se plijesan ili znakovi fermentacije, bacite cijeli sadržaj staklenke."
+  vise: "#kako-čuvati-gotov-žele"
+  viseTekst: Više o čuvanju
 related_articles:
   - sirup-od-bazge
   - pohana-bazga-recept
@@ -38,6 +66,8 @@ Ovaj [recept za žele od naranče i bazge](https://www.oetker.hr/recepti/r/zele-
 **Odvažite 30 g proizvoda, nemojte automatski uzeti jednu vrećicu.** Pakiranja mogu imati drugu masu. [Džemfix Super Plus 4:1](https://oetker-shop.hr/proizvod/dzemfix-gelfix-super-plus-41/) sredstvo je na bazi pektina, a ne želirni šećer koji se dodaje u stotinama grama. Nije zamjenjiv jednakom količinom želatine, čistog pektina ili Džemfixa 2:1 odnosno 3:1.
 
 Pripremite veliki, viši lonac s dovoljno slobodnog prostora za vrenje, kuhaču, vagu, mjernu posudu, cjedilo, škare, mali tanjurić te nekoliko manjih staklenki s odgovarajućim neoštećenim poklopcima. Broj napunjenih staklenki ovisit će o njihovoj veličini i konačnoj količini namaza.
+
+<div data-kalkulator="bazga-zele"></div>
 
 ## Kako pripremiti cvjetove i sok
 

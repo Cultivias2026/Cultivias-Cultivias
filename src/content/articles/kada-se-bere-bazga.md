@@ -15,6 +15,34 @@ tags:
 metaTitle: "Kada se bere bazga: odabir i branje cvjetova"
 metaDescription: "Kada se bere bazga? Prepoznajte pravi cvat, odaberite suh dan i naučite kako rezati, prenijeti, očistiti i pripremiti cvjetove za uporabu."
 noindex: false
+ukratko:
+  naslov: Berba cvjetova bazge ukratko
+  stavke:
+    - k: Što se bere
+      v: "Cvjetovi crne bazge (*Sambucus nigra*), ne bobice"
+    - k: Kada
+      v: "Počnite tražiti u svibnju, pratite i lipanj; početak ovisi o lokaciji i vremenu"
+    - k: Pravi cvat
+      v: "Većina sitnih cvjetića otvorena, kremastobijela, ugodna mirisa"
+    - k: Vrijeme berbe
+      v: "Po suhom vremenu, kad se povuče rosa"
+    - k: Pribor
+      v: "Čiste škarice i košara ili papirnata vrećica, ne plastična"
+    - k: Nakon berbe
+      v: "Obradite isti dan; do tada rastresito u hladnjak"
+kalendar:
+  redovi:
+    - radnja: Berba cvjetova
+      vrsta: cvatnja
+      mjeseci: [5, 6]
+      opis: u svibnju i lipnju, ovisno o lokaciji, po suhom vremenu
+oprez:
+  stavke:
+    - "Beru se samo cvatovi pouzdano prepoznate crne bazge. Zeljastu biljku sličnog cvata ne smatrajte bazgom."
+    - "Ako biljku ne poznajete, nemojte je brati ni kušati radi provjere."
+    - "Ne berite uz prometne ceste, na prskanim ili onečišćenim površinama, ni na tuđem zemljištu bez dopuštenja."
+  vise: "#prije-branja-provjerite-biljku-i-mjesto"
+  viseTekst: Više o provjeri biljke i mjesta
 related_articles:
   - sirup-od-bazge
   - pohana-bazga-recept

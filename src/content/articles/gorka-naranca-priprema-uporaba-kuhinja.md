@@ -15,6 +15,28 @@ tags:
 metaTitle: "Gorka naranča: priprema korice, soka i preljeva"
 metaDescription: "Kako oprati i pripremiti gorku naranču, naribati koricu i procijediti sok? Jasan postupak i recept za preljev s medom, senfom i maslinovim uljem."
 noindex: false
+ukratko:
+  naslov: Gorka naranča ukratko
+  stavke:
+    - k: Što je
+      v: "Gorka ili seviljska naranča (*Citrus aurantium*), kiselog i gorkog soka"
+    - k: Kupnja
+      v: "Plodovi označeni kao gorka naranča namijenjena prehrani"
+    - k: Korica
+      v: "Naribajte samo tanki narančasti sloj, prije cijeđenja"
+    - k: Sok
+      v: "Procijedite od koštica i odmjerite"
+    - k: Preljev
+      v: "50 ml soka, 100 ml maslinova ulja, senf, med i sol"
+    - k: Čuvanje
+      v: "Preljev u hladnjaku do posluživanja, pripremite za obrok"
+oprez:
+  stavke:
+    - "Ne koristite koru označenu kao neprikladnu za konzumaciju. Ukrasni citrusi nisu nužno uzgojeni za prehranu."
+    - "Naziv „divlja naranča” označava drugu biljku (*Poncirus trifoliata*), ne seviljsku naranču."
+    - "Plod s truleži ili plijesni ne koristite."
+  vise: "#provjerite-plod-prije-pripreme"
+  viseTekst: Više o odabiru ploda
 related_articles:
   - naranca-nutritivna-vrijednost-vrste-i-uzgoj
   - naranca-vs-sok-od-narance-kalorije
@@ -50,6 +72,8 @@ Ovaj [recept za preljev od gorke naranče](https://americanfoodieabroad.wordpres
 - 1,25 ml dijonskog senfa, odnosno četvrtina mjerne žličice od 5 ml
 - 15 ml tekućeg meda, uz još najviše 15 ml prema ukusu
 - sol prema ukusu.
+
+<div data-kalkulator="naranca-preljev"></div>
 
 **Postupak:**
 

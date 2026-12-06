@@ -293,4 +293,81 @@ export const KALKULATORI = {
     napomena:
       'Račun je geometrijski i vrijedi za posudu ravnih stijenki. U posudu koja se prema dnu sužava stane manje, a dio prostora zauzet će i korijen sa zemljom iz lonca, pa će vam novog supstrata trebati manje od izračunatog.',
   },
+
+  'bazga-sirup': {
+    tip: 'recept',
+    naslov: 'Preračunajte sirup na svoj broj cvatova',
+    label: 'Broj svježih cvatova crne bazge',
+    jedinica: 'cvatova',
+    baza: 20,
+    min: 10,
+    max: 40,
+    korak: 5,
+    sastojci: [
+      { n: 'svježih cvatova crne bazge', k: 20, j: 'cvatova', z: 1 },
+      { n: 'bijelog šećera', k: 2500, j: 'g', z: 5 },
+      { n: 'vode', k: 1500, j: 'ml', z: 5 },
+      { n: 'limuna (nevoskanih)', k: 2, j: 'kom', z: 1 },
+      { n: 'limunske kiseline za hranu', k: 85, j: 'g', z: 1 },
+    ],
+    napomena:
+      'Omjer je isti kao u receptu: 20 cvatova na 2500 g šećera i 1500 ml vode. Kiselinu uvijek odvažite, ne dodajte je odoka. Za manje šećera ne vrijedi rok čuvanja iz članka.',
+  },
+
+  'bazga-pohana': {
+    tip: 'recept',
+    naslov: 'Preračunajte tijesto na svoj broj cvatova',
+    label: 'Broj svježih cvatova crne bazge',
+    jedinica: 'cvatova',
+    baza: 5,
+    min: 5,
+    max: 20,
+    korak: 5,
+    sastojci: [
+      { n: 'svježih cvatova crne bazge', k: 5, j: 'cvatova', z: 1 },
+      { n: 'glatkog pšeničnog brašna', k: 70, j: 'g', z: 5 },
+      { n: 'svijetlog lager piva', k: 120, j: 'ml', z: 5 },
+      { n: 'velikog jaja', k: 1, j: 'kom', z: 1 },
+    ],
+    napomena:
+      'Omjer je isti kao u receptu za 5 cvatova. Pržite po jedan cvat, ne više odjednom, a ulje neka bude oko 1,3 cm duboko. Pohana bazga najbolja je odmah nakon prženja.',
+  },
+
+  'bazga-zele': {
+    tip: 'recept',
+    naslov: 'Preračunajte žele na svoju količinu soka',
+    label: 'Količina soka od slatkih naranči',
+    jedinica: 'ml',
+    baza: 800,
+    min: 400,
+    max: 1600,
+    korak: 200,
+    sastojci: [
+      { n: 'soka od slatkih naranči, bez koštica', k: 800, j: 'ml', z: 5 },
+      { n: 'svježih cvatova crne bazge', k: 10, j: 'cvatova', z: 1 },
+      { n: 'običnog šećera', k: 250, j: 'g', z: 5 },
+      { n: 'Dr. Oetker Džemfixa Super Plus 4:1', k: 30, j: 'g', z: 1 },
+    ],
+    napomena:
+      'Omjer je isti kao u receptu: 800 ml soka, oko 10 cvatova, 250 g šećera i 30 g Džemfixa Super Plus 4:1. Sredstvo odvažite, jer pakiranja mogu imati drugu masu. I veća količina ostaje namaz za hladnjak ili zamrzivač, a ne zimnica za policu.',
+  },
+
+  'naranca-preljev': {
+    tip: 'recept',
+    naslov: 'Preračunajte preljev na svoju količinu soka',
+    label: 'Količina soka gorke naranče',
+    jedinica: 'ml',
+    baza: 50,
+    min: 50,
+    max: 250,
+    korak: 50,
+    sastojci: [
+      { n: 'svježe iscijeđenog, procijeđenog soka gorke naranče', k: 50, j: 'ml', z: 5 },
+      { n: 'maslinova ulja', k: 100, j: 'ml', z: 5 },
+      { n: 'dijonskog senfa', k: 1.25, j: 'ml', z: 0.25 },
+      { n: 'tekućeg meda na početku (po ukusu dodajte još najviše toliko)', k: 15, j: 'ml', z: 5 },
+    ],
+    napomena:
+      'Omjer je isti kao u receptu: 50 ml soka na 100 ml ulja. Sol dodajte po ukusu, a med prilagodite uz kušanje. Preljev pripremite za obrok i držite u hladnjaku do posluživanja.',
+  },
 };
