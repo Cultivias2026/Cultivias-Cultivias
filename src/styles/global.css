@@ -553,24 +553,26 @@
 .cv-glava--tamna h2 { color: #fff; }
 .cv-glava--tamna h2 span { color: #7fd0a9; }
 .cv-glava--tamna p { margin-top: 0.4rem; color: #a9bdb2; font-size: 0.95rem; }
-.cv-mjeseci { display: flex; gap: 0.35rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 0.25rem; margin-bottom: 1.25rem; }
-.cv-mjeseci::-webkit-scrollbar { display: none; }
-.cv-mjeseci button {
-  flex: 1 0 auto; padding: 0.6rem 0.8rem; border-radius: 999px; border: 1px solid #23392e; background: transparent;
-  color: #d3e2da; font: 600 0.85rem 'Inter', sans-serif; cursor: pointer; transition: background .2s, color .2s, border-color .2s;
+.cv-doba { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; margin-bottom: 1.25rem; }
+.cv-doba button {
+  display: flex; flex-direction: column; align-items: center; gap: 0.15rem; padding: 0.75rem 0.4rem; border-radius: 1.25rem 0.3rem;
+  border: 1px solid #23392e; background: transparent; color: #d3e2da; cursor: pointer; transition: background .2s, color .2s, border-color .2s;
 }
-.cv-mjeseci button:hover { border-color: #5cab88; color: #fff; }
-.cv-mjeseci button[aria-pressed="true"] { background: #5cab88; border-color: #5cab88; color: #06140C; }
+.cv-doba strong { font: 700 clamp(0.95rem, 0.8rem + 0.7vw, 1.25rem) 'Merriweather', Georgia, serif; }
+.cv-doba small { display: none; font: 500 0.78rem 'Inter', sans-serif; opacity: .75; }
+@media (min-width: 640px) { .cv-doba { gap: 0.75rem; } .cv-doba small { display: block; } }
+.cv-doba button:hover { border-color: #5cab88; color: #fff; }
+.cv-doba button[aria-pressed="true"] { background: #5cab88; border-color: #5cab88; color: #06140C; }
+.cv-radovi__kada { margin-top: auto; padding-top: 0.5rem; color: #7fd0a9; font-size: 0.78rem; }
+.cv-radovi__kada[hidden] { display: none; }
 .cv-radovi { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); max-height: 25rem; overflow-y: auto; }
 .cv-radovi li[hidden] { display: none; }
 .cv-radovi li { animation: cv-ulaz .4s var(--cv-ease) both; }
-.cv-radovi a, .cv-radovi button {
-  width: 100%; text-align: left; cursor: pointer;
+.cv-radovi a {
   display: flex; flex-direction: column; align-items: flex-start; gap: 0.2rem; height: 100%; padding: 1rem 1.1rem;
   background: #0f231a; border: 1px solid #1d3428; border-radius: 1.25rem 0.3rem; color: #fff; transition: background .2s, border-color .2s, transform .25s var(--cv-ease);
 }
-.cv-radovi__mirno button { border-style: dashed; }
-.cv-radovi a:hover, .cv-radovi button:hover { background: #142d21; border-color: #5cab88; color: #fff; transform: translateY(-3px); }
+.cv-radovi a:hover { background: #142d21; border-color: #5cab88; color: #fff; transform: translateY(-3px); }
 .cv-radovi strong { font: 700 1.05rem 'Merriweather', Georgia, serif; }
 .cv-radovi__posao { color: #a9bdb2; font-size: 0.875rem; }
 .cv-radovi__vrsta { font-size: 0.68rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #7fd0a9; margin-bottom: 0.35rem; }

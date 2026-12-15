@@ -5,8 +5,14 @@ import { TAGS } from '../data/tags';
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
-const MJESECI = ['Siječanj', 'Veljača', 'Ožujak', 'Travanj', 'Svibanj', 'Lipanj', 'Srpanj', 'Kolovoz', 'Rujan', 'Listopad', 'Studeni', 'Prosinac'];
-const U_MJESECU = ['siječnju', 'veljači', 'ožujku', 'travnju', 'svibnju', 'lipnju', 'srpnju', 'kolovozu', 'rujnu', 'listopadu', 'studenom', 'prosincu'];
+// Meteorološka godišnja doba: zima obuhvaća prosinac, siječanj i veljaču.
+const DOBA = [
+  { id: 'zima', naziv: 'Zima', kada: 'zimi', mjeseci: [12, 1, 2] },
+  { id: 'proljece', naziv: 'Proljeće', kada: 'u proljeće', mjeseci: [3, 4, 5] },
+  { id: 'ljeto', naziv: 'Ljeto', kada: 'ljeti', mjeseci: [6, 7, 8] },
+  { id: 'jesen', naziv: 'Jesen', kada: 'u jesen', mjeseci: [9, 10, 11] },
+];
+const IMENA = ['siječanj', 'veljača', 'ožujak', 'travanj', 'svibanj', 'lipanj', 'srpanj', 'kolovoz', 'rujan', 'listopad', 'studeni', 'prosinac'];
 const VRSTE: Record<string, string> = { sjetva: 'Sjetva', sadnja: 'Sadnja', cvatnja: 'Cvatnja', berba: 'Berba', rezidba: 'Rezidba', njega: 'Njega' };
 
 const radovi = (await sviClanci()).flatMap((a) => {
@@ -26,37 +32,45 @@ const radovi = (await sviClanci()).flatMap((a) => {
 const jedinstveni = [...new Map(radovi.map((r) => [`${r.biljka}|${r.radnja}`.toLowerCase(), r])).values()]
   .sort((a, b) => a.biljka.localeCompare(b.biljka, 'hr'));
 
-const sada = new Date().getMonth() + 1;
+// Mjeseci posla unutar jednog doba, npr. "prosinac, veljača".
+const kadaUDobu = (mjeseci: number[], doba: number[]) => doba.filter((m) => mjeseci.includes(m)).map((m) => IMENA[m - 1]).join(', ');
+
+const stavke = jedinstveni.map((r) => ({
+  ...r,
+  doba: DOBA.filter((d) => d.mjeseci.some((m) => r.mjeseci.includes(m))).map((d) => ({ id: d.id, kada: kadaUDobu(r.mjeseci, d.mjeseci) })),
+}));
+
+const dobaZa = (mjesec: number) => DOBA.find((d) => d.mjeseci.includes(mjesec))!;
+const sada = dobaZa(new Date().getMonth() + 1);
 ---
 
-<section class="cv-sezona" aria-labelledby="cv-sezona-naslov" data-sezona data-u={U_MJESECU.join(',')}>
+<section class="cv-sezona" aria-labelledby="cv-sezona-naslov" data-sezona>
   <div class="cv-wrap">
     <div class="cv-glava cv-glava--tamna">
-      <h2 id="cv-sezona-naslov">Što se radi u vrtu u <span data-sezona-mjesec>{U_MJESECU[sada - 1]}</span>?</h2>
-      <p>Odaberite mjesec i otvorite vodič za posao koji je na redu.</p>
+      <h2 id="cv-sezona-naslov">Što se radi u vrtu <span data-sezona-kada>{sada.kada}</span>?</h2>
+      <p>Odaberite godišnje doba i otvorite vodič za posao koji je na redu.</p>
     </div>
-    <div class="cv-mjeseci" role="group" aria-label="Odaberite mjesec">
-      {MJESECI.map((m, i) => (
-        <button type="button" data-mjesec={i + 1} aria-pressed={i + 1 === sada ? 'true' : 'false'}>{m}</button>
+    <div class="cv-doba" role="group" aria-label="Odaberite godišnje doba">
+      {DOBA.map((d) => (
+        <button type="button" data-doba={d.id} data-kada={d.kada} data-mjeseci={d.mjeseci.join(' ')} aria-pressed={d.id === sada.id ? 'true' : 'false'}>
+          <strong>{d.naziv}</strong>
+          <small>{d.mjeseci.map((m) => IMENA[m - 1]).join(' · ')}</small>
+        </button>
       ))}
     </div>
     <ul class="cv-radovi">
-      {jedinstveni.map((r) => (
-        <li data-mj={` ${r.mjeseci.join(' ')} `} hidden={!r.mjeseci.includes(sada)}>
+      {stavke.map((r) => (
+        <li data-u={r.doba.map((d) => d.id).join(' ')} hidden={!r.doba.some((d) => d.id === sada.id)}>
           <a href={r.url}>
             <span class={`cv-radovi__vrsta cv-radovi__vrsta--${r.vrsta}`}>{VRSTE[r.vrsta]}</span>
             <strong>{r.biljka}</strong>
             <span class="cv-radovi__posao">{r.radnja}</span>
+            {r.doba.map((d) => (
+              <span class="cv-radovi__kada" data-za={d.id} hidden={d.id !== sada.id}>{d.kada}</span>
+            ))}
           </a>
         </li>
       ))}
-      <li class="cv-radovi__mirno" data-mirno hidden>
-        <button type="button">
-          <span class="cv-radovi__vrsta">Mirniji mjesec</span>
-          <strong>Što je sljedeće?</strong>
-          <span class="cv-radovi__posao">Sljedeći bogatiji mjesec: <span data-mirno-mjesec></span> →</span>
-        </button>
-      </li>
     </ul>
   </div>
 </section>
@@ -64,28 +78,18 @@ const sada = new Date().getMonth() + 1;
 <script>
   const s = document.querySelector<HTMLElement>('[data-sezona]');
   if (s) {
-    const u = s.dataset.u!.split(',');
-    const gumbi = [...s.querySelectorAll<HTMLButtonElement>('[data-mjesec]')];
-    const stavke = [...s.querySelectorAll<HTMLElement>('[data-mj]')];
-    const naslov = s.querySelector('[data-sezona-mjesec]')!;
-    const mirno = s.querySelector<HTMLElement>('[data-mirno]')!;
-    const broj = (m: number) => stavke.filter((li) => li.dataset.mj!.includes(` ${m} `)).length;
-    let sljedeci = 1;
-    const odaberi = (m: number) => {
-      gumbi.forEach((g) => g.setAttribute('aria-pressed', String(Number(g.dataset.mjesec) === m)));
-      stavke.forEach((li) => (li.hidden = !li.dataset.mj!.includes(` ${m} `)));
-      naslov.textContent = u[m - 1];
-      // U mjesecima s malo posla ponudi prvi sljedeći u kojem ima više.
-      mirno.hidden = broj(m) >= 4;
-      sljedeci = m;
-      for (let i = 1; i < 12; i++) { sljedeci = (sljedeci % 12) + 1; if (broj(sljedeci) >= 4) break; }
-      mirno.querySelector('[data-mirno-mjesec]')!.textContent = gumbi[sljedeci - 1].textContent!.trim().toLowerCase();
-      // Odabrani mjesec ostaje vidljiv u vodoravnom popisu (bez pomicanja stranice).
-      const g = gumbi[m - 1], red = g.parentElement!;
-      red.scrollLeft = g.offsetLeft - red.offsetLeft - (red.clientWidth - g.clientWidth) / 2;
+    const gumbi = [...s.querySelectorAll<HTMLButtonElement>('[data-doba]')];
+    const odaberi = (g: HTMLButtonElement) => {
+      const id = g.dataset.doba!;
+      gumbi.forEach((x) => x.setAttribute('aria-pressed', String(x === g)));
+      s.querySelectorAll<HTMLElement>('[data-u]').forEach((li) => (li.hidden = !li.dataset.u!.split(' ').includes(id)));
+      s.querySelectorAll<HTMLElement>('[data-za]').forEach((el) => (el.hidden = el.dataset.za !== id));
+      s.querySelector('[data-sezona-kada]')!.textContent = g.dataset.kada!;
+      s.querySelector('.cv-radovi')!.scrollTop = 0;
     };
-    gumbi.forEach((g) => g.addEventListener('click', () => odaberi(Number(g.dataset.mjesec))));
-    mirno.querySelector('button')!.addEventListener('click', () => odaberi(sljedeci));
-    odaberi(new Date().getMonth() + 1);
+    gumbi.forEach((g) => g.addEventListener('click', () => odaberi(g)));
+    // Stranica je statična, pa se trenutno doba određuje u pregledniku.
+    const mjesec = String(new Date().getMonth() + 1);
+    odaberi(gumbi.find((g) => g.dataset.mjeseci!.split(' ').includes(mjesec))!);
   }
 </script>
