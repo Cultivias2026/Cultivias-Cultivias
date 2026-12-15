@@ -98,7 +98,7 @@ const jsonLd = await buildGraph([
   <section class="cv-wrap cv-hero">
     <h1 class="text-2xl sm:text-3xl font-bold text-primary font-heading mb-3">Voće, povrće i ljekovito bilje</h1>
     <nav class="cv-teme" aria-label="Biljke">
-      {teme.map(t => <a href={`${base}tema/${t.key}/`}>{TAGS[t.key].name}</a>)}
+      {teme.slice(0, 8).map(t => <a href={`${base}tema/${t.key}/`}>{TAGS[t.key].name}</a>)}
       <a href={`${base}tema/`} class="cv-teme__sve">Sve teme →</a>
     </nav>
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
@@ -123,7 +123,7 @@ const jsonLd = await buildGraph([
             <!-- Gradient overlay -->
             <div
               class="absolute inset-0 pointer-events-none"
-              style="background: linear-gradient(to top, rgba(6,20,12,0.93) 0%, rgba(6,20,12,0.55) 38%, rgba(6,20,12,0.08) 72%, transparent 100%);"
+              style="background: linear-gradient(to top, rgba(18,24,21,0.93) 0%, rgba(18,24,21,0.55) 38%, rgba(18,24,21,0.08) 72%, transparent 100%);"
             ></div>
           </a>
           <!-- Content overlay at bottom (above the link via z-index) -->

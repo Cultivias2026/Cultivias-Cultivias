@@ -5,13 +5,13 @@ export default {
     extend: {
       colors: {
         primary: '#5cab88',
-        'primary-dark': '#3d8a67',
-        'bg-mint': '#EDF6EE',
-        'bg-pale': '#D4F3D7',
-        dark: '#06140C',
+        'primary-dark': '#216b4d',
+        'bg-mint': '#ffffff',
+        'bg-pale': '#e7ebe8',
+        dark: '#121815',
         text: '#222222',
-        accent: '#C8873A',
-        'accent-dark': '#a86e2a',
+        accent: '#216b4d',
+        'accent-dark': '#185a3f',
       },
       fontFamily: {
         heading: ['Merriweather', 'Georgia', 'serif'],
