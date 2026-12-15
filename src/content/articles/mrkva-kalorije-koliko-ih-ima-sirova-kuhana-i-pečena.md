@@ -45,7 +45,7 @@ Japansko istraživanje objavljeno 2021. u časopisu Nutrients obuhvatilo je viš
 
 ## Broj kalorija kuhane mrkve
 
-Kuhana mrkva, ocijeđena i bez dodane soli, ima 35 kcal na 100 g. Na istu masu ima nešto manje kalorija od sirove, jer tijekom kuhanja upije vodu.
+Kuhana mrkva, ocijeđena i bez dodane soli, ima 35 kcal na 100 g. Na istu masu ima nešto manje kalorija od sirove, jer tijekom kuhanja upije vodu. Koliko traje kuhanje kolutića i cijele mrkve, provjerite u tablici [vremena kuhanja mrkve](https://www.cultivias.com/povrce/koliko-se-kuha-mrkva/).
 
 Kuhanjem se mijenja i nešto važnije od kalorija: tijelo iz kuhane mrkve lakše upija beta-karoten. Toplina razgrađuje čvrste stanične stijenke i oslobađa karotenoide. U kliničkom istraživanju objavljenom 1998. u časopisu The Journal of Nutrition zdrave su žene četiri tjedna jele mrkvu i špinat, sirove ili termički obrađene i pasirane. Razina beta-karotena u krvi porasla je u prosjeku tri puta više nakon obrađenog povrća nego nakon iste količine sirovog.
 

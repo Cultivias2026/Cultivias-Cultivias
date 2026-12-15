@@ -92,7 +92,7 @@ Alfa- i beta-karoten tijelo pretvara u vitamin A.
 
 ### Korištenje mrkve u kulinarstvu
 
-Mrkva se jede sirova kao grickalica, naribana u salati ili iscijeđena u sok. Kuhana je osnova juha, variva i umaka, a pečena postaje mekana i slađa. Zbog prirodne slatkoće dodaje se i u kolače, primjerice u poznati kolač od mrkve. Brojke za sirovu, kuhanu i pečenu mrkvu donosi članak o [kalorijama u mrkvi](https://www.cultivias.com/povrce/mrkva-kalorije-koliko-ih-ima-sirova-kuhana-i-pe%C4%8Dena/).
+Mrkva se jede sirova kao grickalica, naribana u salati ili iscijeđena u sok. Kuhana je osnova juha, variva i umaka, a pečena postaje mekana i slađa. Zbog prirodne slatkoće dodaje se i u kolače, primjerice u poznati kolač od mrkve. Brojke za sirovu, kuhanu i pečenu mrkvu donosi članak o [kalorijama u mrkvi](https://www.cultivias.com/povrce/mrkva-kalorije-koliko-ih-ima-sirova-kuhana-i-pe%C4%8Dena/). Vremena za kolutiće i cijelu mrkvu donosi članak [koliko se kuha mrkva u vodi i na pari](https://www.cultivias.com/povrce/koliko-se-kuha-mrkva/), a za kiseli dodatak sendvičima pogledajte [recept za ukiseljenu mrkvu u hladnjaku](https://www.cultivias.com/povrce/ukiseljena-mrkva-recept-za-hladnjak/).
 
 ## Vrste mrkve – boje, karakteristike i razlike
 
@@ -392,6 +392,8 @@ Sok ipak ima manje vlakana od cijele mrkve, a u čaši se popije šećer iz viš
 * **priprema** – za otprilike jednu čašu soka operite 4 do 5 srednjih mrkvi (oko 500 g), odrežite im krajeve i, ako niste sigurni kako su uzgojene, ogulite ih; narežite ih i iscijedite u sokovniku
 * **odmah popijte** – dio vitamina na zraku brzo oksidira, a sok koji ne popijete odmah držite u hladnjaku
 * **kap ulja** – dodajte nekoliko kapi lanenog ili maslinova ulja, jer masnoća pomaže upijanju beta-karotena
+
+Za napitke s jabukom, narančom ili ciklom pogledajte [kombinacije soka i smoothieja od mrkve](https://www.cultivias.com/povrce/sok-i-smoothie-od-mrkve/).
 
 ### Salata od ribane mrkve
 

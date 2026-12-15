@@ -115,6 +115,8 @@ Osim obične, slatke naranče, postoji nekoliko srodnih agruma koji se ističu s
 * **divlja naranča** – trolisna naranča (*Poncirus trifoliata*) nije sorta naranče, nego srodna vrsta; plodovi su joj vrlo gorki i kiseli, pa se ne jedu svježi, a biljka se koristi kao podloga za cijepljenje drugih agruma
 * **patuljasta naranča** – kumkvat nije naranča, nego srodni agrum sitnih, ovalnih plodova koji se jedu zajedno s korom; kora je slatkasta, a meso kiselkasto
 
+Za izbor plodova za kuhinju usporedite [sorte naranči za jelo i sok](https://www.cultivias.com/voce/sorte-naranci/).
+
 ## Naranča u trudnoći
 
 Naranča je u trudnoći dobra namirnica. Izvor je folata, vitamina skupine B važnog za razvoj djeteta, a vitamin C pomaže tijelu iskoristiti željezo iz biljne hrane.
@@ -144,6 +146,8 @@ Sušenje je dobar način da se naranča sačuva. Kriške se suše u pećnici na 
 Sušenje pojačava okus i aromu, a kriške se dodaju čajevima, kuhanom vinu i koktelima ili služe kao jestivi ukras za kolače i torte.
 
 Možete ih i samljeti u prah i koristiti kao začin. Sušene kriške naranče lijep su i mirisan ukras, osobito za blagdane, kada se koriste za adventske vijence i druge aranžmane.
+
+Za jestive trakice kuhane u sirupu pogledajte [postupak za kandiranu koricu naranče](https://www.cultivias.com/voce/kandirana-korica-narance/).
 
 Pročitajte i: [zablude o narančama](https://www.cultivias.com/vijesti/zablude-o-naran%C4%8Dama-za%C5%A1to-boja-kore-ne-jam%C4%8Di-zrelost-ploda/).
 
