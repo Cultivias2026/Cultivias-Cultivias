@@ -1,0 +1,91 @@
+---
+// Vrtni kalendar na naslovnici. Podaci dolaze iz polja `kalendar` u frontmatteru članaka.
+import { sviClanci } from '../lib/sadrzaj';
+import { TAGS } from '../data/tags';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+const MJESECI = ['Siječanj', 'Veljača', 'Ožujak', 'Travanj', 'Svibanj', 'Lipanj', 'Srpanj', 'Kolovoz', 'Rujan', 'Listopad', 'Studeni', 'Prosinac'];
+const U_MJESECU = ['siječnju', 'veljači', 'ožujku', 'travnju', 'svibnju', 'lipnju', 'srpnju', 'kolovozu', 'rujnu', 'listopadu', 'studenom', 'prosincu'];
+const VRSTE: Record<string, string> = { sjetva: 'Sjetva', sadnja: 'Sadnja', cvatnja: 'Cvatnja', berba: 'Berba', rezidba: 'Rezidba', njega: 'Njega' };
+
+const radovi = (await sviClanci()).flatMap((a) => {
+  const k = (a.data as any).kalendar;
+  if (!k?.redovi) return [];
+  const biljka = (a.data.tags || []).find((t: string) => TAGS[t]?.group === 'biljka');
+  return k.redovi.map((r: any) => ({
+    biljka: biljka ? TAGS[biljka].name : a.data.title,
+    radnja: r.radnja as string,
+    vrsta: VRSTE[r.vrsta] ? (r.vrsta as string) : 'njega',
+    mjeseci: (r.mjeseci || []) as number[],
+    url: `${base}${a.data.category}/${a.slug}/#kalendar`,
+  }));
+});
+
+// Ista biljka i isti posao iz dva članka prikazuju se jednom.
+const jedinstveni = [...new Map(radovi.map((r) => [`${r.biljka}|${r.radnja}`.toLowerCase(), r])).values()]
+  .sort((a, b) => a.biljka.localeCompare(b.biljka, 'hr'));
+
+const sada = new Date().getMonth() + 1;
+---
+
+<section class="cv-sezona" aria-labelledby="cv-sezona-naslov" data-sezona data-u={U_MJESECU.join(',')}>
+  <div class="cv-wrap">
+    <div class="cv-glava cv-glava--tamna">
+      <h2 id="cv-sezona-naslov">Što se radi u vrtu u <span data-sezona-mjesec>{U_MJESECU[sada - 1]}</span>?</h2>
+      <p>Odaberite mjesec i otvorite vodič za posao koji je na redu.</p>
+    </div>
+    <div class="cv-mjeseci" role="group" aria-label="Odaberite mjesec">
+      {MJESECI.map((m, i) => (
+        <button type="button" data-mjesec={i + 1} aria-pressed={i + 1 === sada ? 'true' : 'false'}>{m}</button>
+      ))}
+    </div>
+    <ul class="cv-radovi">
+      {jedinstveni.map((r) => (
+        <li data-mj={` ${r.mjeseci.join(' ')} `} hidden={!r.mjeseci.includes(sada)}>
+          <a href={r.url}>
+            <span class={`cv-radovi__vrsta cv-radovi__vrsta--${r.vrsta}`}>{VRSTE[r.vrsta]}</span>
+            <strong>{r.biljka}</strong>
+            <span class="cv-radovi__posao">{r.radnja}</span>
+          </a>
+        </li>
+      ))}
+      <li class="cv-radovi__mirno" data-mirno hidden>
+        <button type="button">
+          <span class="cv-radovi__vrsta">Mirniji mjesec</span>
+          <strong>Što je sljedeće?</strong>
+          <span class="cv-radovi__posao">Sljedeći bogatiji mjesec: <span data-mirno-mjesec></span> →</span>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<script>
+  const s = document.querySelector<HTMLElement>('[data-sezona]');
+  if (s) {
+    const u = s.dataset.u!.split(',');
+    const gumbi = [...s.querySelectorAll<HTMLButtonElement>('[data-mjesec]')];
+    const stavke = [...s.querySelectorAll<HTMLElement>('[data-mj]')];
+    const naslov = s.querySelector('[data-sezona-mjesec]')!;
+    const mirno = s.querySelector<HTMLElement>('[data-mirno]')!;
+    const broj = (m: number) => stavke.filter((li) => li.dataset.mj!.includes(` ${m} `)).length;
+    let sljedeci = 1;
+    const odaberi = (m: number) => {
+      gumbi.forEach((g) => g.setAttribute('aria-pressed', String(Number(g.dataset.mjesec) === m)));
+      stavke.forEach((li) => (li.hidden = !li.dataset.mj!.includes(` ${m} `)));
+      naslov.textContent = u[m - 1];
+      // U mjesecima s malo posla ponudi prvi sljedeći u kojem ima više.
+      mirno.hidden = broj(m) >= 4;
+      sljedeci = m;
+      for (let i = 1; i < 12; i++) { sljedeci = (sljedeci % 12) + 1; if (broj(sljedeci) >= 4) break; }
+      mirno.querySelector('[data-mirno-mjesec]')!.textContent = gumbi[sljedeci - 1].textContent!.trim().toLowerCase();
+      // Odabrani mjesec ostaje vidljiv u vodoravnom popisu (bez pomicanja stranice).
+      const g = gumbi[m - 1], red = g.parentElement!;
+      red.scrollLeft = g.offsetLeft - red.offsetLeft - (red.clientWidth - g.clientWidth) / 2;
+    };
+    gumbi.forEach((g) => g.addEventListener('click', () => odaberi(Number(g.dataset.mjesec))));
+    mirno.querySelector('button')!.addEventListener('click', () => odaberi(sljedeci));
+    odaberi(new Date().getMonth() + 1);
+  }
+</script>

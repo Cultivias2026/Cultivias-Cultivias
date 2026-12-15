@@ -100,7 +100,6 @@ const jsonLd = await buildGraph([
       </nav>
 
       <div class="flex items-start sm:items-center gap-3 sm:gap-4">
-        <span class="text-4xl sm:text-5xl leading-none" aria-hidden="true">{meta.icon}</span>
         <div>
           <h1 class="text-2xl sm:text-4xl font-bold text-dark font-heading">{meta.label}</h1>
           <p class="text-gray-500 mt-1 max-w-2xl font-body text-[15px] sm:text-base">{meta.description}</p>
@@ -126,7 +125,7 @@ const jsonLd = await buildGraph([
     ) : (
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {allArticles.map(article => (
-          <div class="h-full" {...itemAttrs(article)}><ArticleCard
+          <div class="h-full cv-reveal" {...itemAttrs(article)}><ArticleCard
             title={article.data.title}
             slug={article.slug}
             category={article.data.category}
