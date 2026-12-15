@@ -370,4 +370,22 @@ export const KALKULATORI = {
     napomena:
       'Omjer je isti kao u receptu: 50 ml soka na 100 ml ulja. Sol dodajte po ukusu, a med prilagodite uz kušanje. Preljev pripremite za obrok i držite u hladnjaku do posluživanja.',
   },
+
+  'naranca-kandirana-korica': {
+    tip: 'recept',
+    naslov: 'Preračunajte sirup na svoju količinu korice',
+    label: 'Količina očišćene korice naranče (s bijelim slojem)',
+    jedinica: 'g',
+    baza: 300,
+    min: 150,
+    max: 900,
+    korak: 50,
+    sastojci: [
+      { n: 'očišćene korice naranče, izvagane prije blanširanja', k: 300, j: 'g', z: 10 },
+      { n: 'bijelog kristalnog šećera za sirup', k: 400, j: 'g', z: 10 },
+      { n: 'vode za sirup', k: 400, j: 'ml', z: 10 },
+    ],
+    napomena:
+      'Omjer je isti kao u receptu: 400 g šećera i 400 ml vode na 300 g korice. Broj blanširanja ostaje četiri, a lončić odaberite tako da sirup prekrije trakice. Kuhanje pratite po izgledu korice, a ne samo po satu. Kandiranu koricu čuvajte u hladnjaku 3 do 4 dana.',
+  },
 };
