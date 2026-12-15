@@ -101,6 +101,8 @@ const settingsCollection = defineCollection({
     newsletterHeading: z.string(),
     newsletterSubtext: z.string(),
     newsletterNote: z.string(),
+    // slug članka koji stoji na vrhu naslovnice (neobavezno)
+    naslovnicaGlavniClanak: z.string().optional(),
   }),
 });
 

@@ -19,7 +19,9 @@ const allArticles = (await sviClanci()).sort(
 );
 
 const featuredArticles = allArticles.filter(a => a.data.featured);
-const heroArticle = featuredArticles[0] || allArticles[0];
+// Ručno odabran glavni članak (settings/site.json); ako ga nema, najnoviji istaknuti.
+const heroArticle = allArticles.find(a => a.slug.normalize() === site.naslovnicaGlavniClanak?.normalize())
+  || featuredArticles[0] || allArticles[0];
 
 // Deduplikacija: isti članak ne prikazuje se dvaput u vidljivim blokovima naslovnice
 // (hero → bočne kartice → Najnovije → po kategorijama → mreža članaka).
