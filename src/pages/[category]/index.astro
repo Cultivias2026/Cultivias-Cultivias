@@ -125,7 +125,7 @@ const jsonLd = await buildGraph([
     ) : (
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {allArticles.map(article => (
-          <div class="h-full cv-reveal" {...itemAttrs(article)}><ArticleCard
+          <div class="h-full cv-reveal" {...itemAttrs(article)}><ArticleCard naslov="h2"
             title={article.data.title}
             slug={article.slug}
             category={article.data.category}

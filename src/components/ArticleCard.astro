@@ -11,6 +11,7 @@ interface Props {
   perex?: string;
   publishedAt: string;
   variant?: 'default' | 'horizontal' | 'mini';
+  naslov?: 'h2' | 'h3';
 }
 
 const {
@@ -23,6 +24,7 @@ const {
   perex,
   publishedAt,
   variant = 'default',
+  naslov: Naslov = 'h3',
 } = Astro.props;
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
@@ -63,9 +65,9 @@ function formatDate(dateStr: string) {
     </div>
     <div class="flex-1 min-w-0">
       <span class="badge-category text-xs mb-1">{categoryLabel}</span>
-      <h3 class="text-sm font-semibold text-dark group-hover:text-primary transition-colors line-clamp-2 leading-snug mt-1 font-heading">
+      <Naslov class="text-sm font-semibold text-dark group-hover:text-primary transition-colors line-clamp-2 leading-snug mt-1 font-heading">
         {title}
-      </h3>
+      </Naslov>
       <span class="text-xs text-gray-400 mt-1 block">{readTime} min čitanja</span>
     </div>
   </a>
@@ -83,9 +85,9 @@ function formatDate(dateStr: string) {
     </div>
     <div class="flex-1 min-w-0">
       <span class="badge-category text-xs mb-1">{categoryLabel}</span>
-      <h3 class="text-sm font-semibold text-dark group-hover:text-primary transition-colors line-clamp-2 leading-snug mt-0.5 font-heading">
+      <Naslov class="text-sm font-semibold text-dark group-hover:text-primary transition-colors line-clamp-2 leading-snug mt-0.5 font-heading">
         {title}
-      </h3>
+      </Naslov>
       <span class="text-xs text-gray-400">{readTime} min</span>
     </div>
   </a>
@@ -104,9 +106,9 @@ function formatDate(dateStr: string) {
     <div class="p-5 flex flex-col flex-1">
       <span class="badge-category mb-2">{categoryLabel}</span>
       <a href={articleUrl} class="no-underline">
-        <h3 class="text-lg font-bold text-dark group-hover:text-primary transition-colors leading-snug mb-2 font-heading line-clamp-3">
+        <Naslov class="text-lg font-bold text-dark group-hover:text-primary transition-colors leading-snug mb-2 font-heading line-clamp-3">
           {title}
-        </h3>
+        </Naslov>
       </a>
       {perex && (
         <p class="text-sm text-gray-500 leading-relaxed flex-1 line-clamp-3 mb-4 font-body">

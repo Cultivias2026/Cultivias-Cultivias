@@ -115,7 +115,7 @@ const jsonLd = await buildGraph([
           >
             <img
               src={heroArticle.data.image}
-              alt=""
+              alt={heroArticle.data.title}
               class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               data-vt
               loading="eager"
@@ -182,9 +182,9 @@ const jsonLd = await buildGraph([
             </div>
             <div class="pt-3 flex flex-col relative z-10 pointer-events-none">
               <span class="badge-category text-xs mb-1.5 inline-block">{categoryLabels[article.data.category]}</span>
-              <h3 class="text-base font-bold text-dark group-hover:text-primary transition-colors leading-snug line-clamp-2 font-heading">
+              <h2 class="text-base font-bold text-dark group-hover:text-primary transition-colors leading-snug line-clamp-2 font-heading">
                 {article.data.title}
-              </h3>
+              </h2>
               <div class="flex items-center gap-1.5 mt-auto pt-2 text-xs text-gray-400 font-body">
                 <svg class="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>

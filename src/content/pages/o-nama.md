@@ -16,7 +16,7 @@ Kada nisam za tipkovnicom, vjerojatno me možete pronaći s rukama u zemlji.
 
 A sve je počelo s prvim sadnicama rajčice, koje su ekstremno rodile!!
 
-![](/images/articles/ja-i-divovska-rajcica.webp)
+![Visoke stabljike rajčica u vrtu, među njima čovjek u plavoj majici](/images/articles/ja-i-divovska-rajcica.webp)
 
 Dalje se nastavilo odvijati samo od sebe… Ponosni sam vlasnik i njegovatelj vlastitog eko vrta u srcu Zagorja (Mihovljan). Tu, okružen zelenilom, uzgajam i brinem se za brojne biljke i proizvode o kojima čitate na ovom portalu.
 
@@ -24,7 +24,7 @@ Moja filozofija uzgoja temelji se na dubokom poštovanju prema prirodi i održiv
 
 I tako se to s godinama polako nadograđivalo!
 
-![](/images/articles/mali-eko-vrt-u-nastajanju.webp)
+![Mali eko vrt u nastajanju: terase na padini sa stepenicama](/images/articles/mali-eko-vrt-u-nastajanju.webp)
 
 S obzirom na moj posao, bilo je logično to pretočiti u neki online format, i tako se ustvari rodio portal Cultivias. Ideja je bila stvoriti prostor gdje mogu podijeliti svoje testirane savjete, uspjehe i informacije o tome kako nam biljke mogu biti od velike pomoći – bilo kao hrana ili svojim skrivenim sastojcima za opće zdravlje!
 

@@ -49,7 +49,7 @@ Europska agencija za lijekove (EMA) priznaje [tradicionalnu upotrebu cvijeta baz
 
 Za druge učinke koji se pripisuju cvijetu bazge nema pouzdanih istraživanja na ljudima. Dosadašnji rezultati potječu uglavnom iz laboratorija i pokusa na životinjama, a američki zdravstveni portal WebMD u [bazi prirodnih lijekova](https://www.webmd.com/vitamins/ai/ingredientmono-708/elderflower) navodi da su tvrdnje o bazgi još predmet istraživanja. Bazga nije zamjena za lijekove, osobito ne za terapiju šećerne bolesti.
 
-![](/images/articles/drvo-bazge-u-punom-cvatu.webp)
+![Grm bazge u punom cvatu](/images/articles/drvo-bazge-u-punom-cvatu.webp)
 
 ## Kemijski sastav cvijeta bazge
 
@@ -102,7 +102,7 @@ Ako cvjetovi tijekom sušenja **potamne ili posmeđe**, treba ih baciti, jer su 
 5. Po želji zasladite **medom** i dodajte nekoliko kapi svježe iscijeđenog limuna.
 
 Pije se **2 do 3 šalice dnevno**. Europska agencija za lijekove za čaj navodi 2 do 5 g osušenog cvijeta tri puta dnevno, pa ga ne pijte češće, ni kod jače prehlade. Ako simptomi traju dulje od tjedan dana ili se pogoršaju, javite se liječniku.
-![](/images/articles/sušeni-cvjetovi-bazge-spremni-za-čaj.webp)
+![Osušeni cvjetovi bazge na žlici i u papirnatoj vrećici](/images/articles/sušeni-cvjetovi-bazge-spremni-za-čaj.webp)
 
 ### Recept: Čaj od bazge i đumbira
 

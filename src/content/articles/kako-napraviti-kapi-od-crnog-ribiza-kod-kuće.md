@@ -32,7 +32,7 @@ related_articles:
 
 Domaće kapi od crnog ribiza zapravo su tinktura, alkoholni izvadak (ekstrakt) zrelih bobica. Pripremaju se jednostavno, ali u alkoholu moraju odstajati najmanje četiri tjedna. U nastavku saznajte što vam treba, kako ih napraviti korak po korak, kako se razlikuju od kapi od pupoljaka iz ljekarne i tko ih ne smije uzimati.
 
-### Sastojci i oprema
+## Sastojci i oprema
 
 * **svježe bobice crnog ribiza** – oko 500 g zrelih, neoštećenih bobica
 * **alkohol** – 1 litra votke ili druge žestice jakosti 40–50 %
@@ -46,47 +46,47 @@ Domaće kapi od crnog ribiza zapravo su tinktura, alkoholni izvadak (ekstrakt) z
 
 <div data-kalkulator="ribiz-kapi"></div>
 
-### Postupak
+## Postupak
 
-#### 1. Priprema bobica
+### 1. Priprema bobica
 
 Bobice operite pod hladnom vodom i uklonite peteljke, lišće i nečistoće. Osušite ih papirnatim ručnikom ili ih ostavite da se osuše na zraku.
 
-#### 2. Drobljenje bobica
+### 2. Drobljenje bobica
 
 Stavite bobice u steriliziranu staklenku i lagano ih zgnječite drvenom ili plastičnom žlicom, da puste sok.
 
 Izbjegavajte posuđe i pribor od aluminija i bakra, jer kiselo voće s njima reagira. Staklo i nehrđajući čelik su u redu.
 
-#### 3. Dodavanje alkohola
+### 3. Dodavanje alkohola
 
 Prelijte zgnječene bobice alkoholom tako da ih potpuno prekrije. Omjer je otprilike **1 : 2 u korist alkohola**, odnosno **500 g bobica na 1 litru alkohola**.
 
 Promiješajte smjesu da se bobice i alkohol dobro povežu.
 
-#### 4. Maceracija
+### 4. Maceracija
 
 Maceracija je namakanje biljnog materijala u tekućini, pri čemu tekućina iz njega izvlači boju, aromu i druge sastojke.
 
 Staklenku čvrsto zatvorite i stavite na tamno i hladno mjesto. Smjesa neka odstoji najmanje **4 tjedna, a po mogućnosti 6–8 tjedana**. Svakih nekoliko dana **protresite staklenku ili promiješajte smjesu**.
 
-#### 5. Filtriranje
+### 5. Filtriranje
 
 Nakon maceracije procijedite smjesu kroz fino sito ili gazu, da odvojite tekućinu od ostataka bobica.
 
 Ostatke zatim stisnite kroz gazu, da izvučete što više tekućine.
 
-#### 6. Pohrana
+### 6. Pohrana
 
 Lijevkom ulijte procijeđenu tekućinu u **tamne staklene bočice s kapaljkom**. Čvrsto ih zatvorite i označite datumom i sadržajem.
 
 Bočice čuvajte na tamnom i hladnom mjestu, izvan dohvata djece, jer kapi sadrže alkohol.
 
-#### 7. Upotreba
+### 7. Upotreba
 
 Za tinkturu od bobica [crnog ribiza](https://www.cultivias.com/voce/crni-ribiz-sve-%C5%A1to-trebate-znati-o-njemu/) nema istraživanja ni provjerene doze, pa je ne smatrajte lijekom i ne uzimajte je kao lijek. Bobice same po sebi sadrže mnogo vitamina C, a o tome što se o njihovu djelovanju zna, piše u članku o [ljekovitosti crnog ribiza](https://www.cultivias.com/voce/crni-ribiz-i-zdravlje/).
 
-### Tko ne smije uzimati kapi s alkoholom
+## Tko ne smije uzimati kapi s alkoholom
 
 * **djeca** – tinktura sadrži alkohol, pa nije namijenjena djeci
 * **trudnice i dojilje** – u trudnoći nijedna količina alkohola nije sigurna za dijete, upozorava UNICEF
@@ -96,7 +96,7 @@ Za tinkturu od bobica [crnog ribiza](https://www.cultivias.com/voce/crni-ribiz-s
 
 Američki nacionalni institut za zlouporabu alkohola i alkoholizam (NIAAA) savjetuje da se o mogućem djelovanju alkohola uz lijek koji uzimate posavjetujete s ljekarnikom. Ako želite pripravak od ribiza bez alkohola, birajte sok ili sirup iz [recepata od crnog ribiza](https://www.cultivias.com/voce/recepti-i-ideje-od-crnog-ribiza/).
 
-### Kapi od bobica i kapi od pupoljaka
+## Kapi od bobica i kapi od pupoljaka
 
 U ljekarnama i biljnim ljekarnama pod sličnim se imenom često prodaju kapi od pupoljaka crnog ribiza. To su gemmoterapijski pripravci. Gemmoterapija je grana biljne medicine koja koristi pupove i mlade izdanke biljaka.
 
