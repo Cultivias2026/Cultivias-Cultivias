@@ -169,14 +169,20 @@ const jsonLd = await buildGraph([
       </section>
     </div>
   </div>
+  <div class="cv-pj-plutajuce">
+    <button type="button" data-pj-natrag hidden><span aria-hidden="true">←</span> <span>Natrag</span></button>
+    <button type="button" data-pj-vrh hidden><span aria-hidden="true">↑</span> Na početak</button>
+  </div>
 </BaseLayout>
 
 <script>
   // Nakon učitavanja fontova tekst se preslaže, pa ponovno skrolaj na traženi pojam
+  // Pri povratku na stranicu preglednik sam vraća mjesto čitanja, pa ga tada ne diramo.
+  const noviDolazak = (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type !== 'back_forward';
   const naPojam = () => {
-    if (!location.hash) return;
+    if (!location.hash || !noviDolazak) return;
     const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (el) el.scrollIntoView({ block: 'start' });
+    if (el) el.scrollIntoView({ block: 'start', behavior: 'instant' });
   };
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(naPojam);
   window.addEventListener('load', naPojam);
@@ -195,7 +201,79 @@ const jsonLd = await buildGraph([
       });
       unosi.forEach((u) => (u.hidden = s !== 'sve' && u.dataset.skupina !== s));
       sekcije.forEach((sec) => (sec.hidden = ![...sec.querySelectorAll<HTMLElement>('.cv-pj-unos')].some((u) => !u.hidden)));
-      if (slova) slova.hidden = s !== 'sve';
+      // U traci ostaju samo slova koja u toj skupini imaju pojam.
+      slova?.querySelectorAll('a').forEach((a) => (a.hidden = !!document.getElementById(a.hash.slice(1))?.hidden));
+      oznaci();
     }),
   );
+
+  // Traka slova stoji ispod zaglavlja; "Natrag" vraća na mjesto s kojeg se skočilo.
+  const zaglavlje = document.querySelector<HTMLElement>('body > header');
+  const natrag = document.querySelector<HTMLButtonElement>('[data-pj-natrag]')!;
+  const vrh = document.querySelector<HTMLButtonElement>('[data-pj-vrh]')!;
+  const mirno = () => (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth') as ScrollBehavior;
+  const saClanka = (() => {
+    if (!document.referrer || history.length < 2) return false;
+    const r = new URL(document.referrer);
+    return r.origin === location.origin && /\/(voce|povrce|bilje)\/[^/]+\/$/.test(r.pathname);
+  })();
+  // Preko cijelog rječnika animacija bi trajala predugo, pa se daleki skokovi rade odmah.
+  const nacin = (y: number) => (Math.abs(y - scrollY) > innerHeight * 3 ? 'instant' : mirno()) as ScrollBehavior;
+  const idi = (y: number) => window.scrollTo({ top: y, behavior: nacin(y) });
+  const skokova = (): number => history.state?.pjSkok ?? 0;
+
+  function gumbNatrag() {
+    natrag.hidden = !(skokova() > 0 || saClanka);
+    natrag.lastElementChild!.textContent = skokova() > 0 ? 'Natrag' : 'Natrag na članak';
+  }
+
+  function oznaci() {
+    const rub = (zaglavlje?.offsetHeight ?? 0) + (slova?.offsetHeight ?? 0) + 40;
+    let tu = '';
+    sekcije.forEach((s) => { if (!s.hidden && s.getBoundingClientRect().top <= rub) tu = s.id; });
+    slova?.querySelectorAll('a').forEach((a) => {
+      const on = a.hash === `#${tu}`;
+      if (on && !a.classList.contains('is-on')) slova.scrollTo({ left: a.offsetLeft - slova.clientWidth / 2 });
+      a.classList.toggle('is-on', on);
+    });
+    vrh.hidden = scrollY < 500;
+  }
+
+  function naMjeru() {
+    document.documentElement.style.setProperty('--pj-zaglavlje', `${zaglavlje?.offsetHeight ?? 0}px`);
+    document.documentElement.style.setProperty('--pj-slova', `${slova?.offsetHeight ?? 0}px`);
+  }
+
+  document.addEventListener('click', (e) => {
+    const a = (e.target as Element).closest<HTMLAnchorElement>('.cv-pj-slova a, .cv-pj-unos a[href^="#"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const cilj = document.getElementById(a.hash.slice(1));
+    if (!cilj) return;
+    e.preventDefault();
+    history.replaceState({ ...history.state, pjY: scrollY }, '');
+    history.pushState({ pjSkok: skokova() + 1 }, '', a.hash);
+    cilj.hidden = false;
+    cilj.scrollIntoView({ block: 'start', behavior: nacin(scrollY + cilj.getBoundingClientRect().top) });
+    document.querySelector('.cv-pj-meta-cilj')?.classList.remove('cv-pj-meta-cilj');
+    if (cilj.classList.contains('cv-pj-unos')) cilj.classList.add('cv-pj-meta-cilj');
+    gumbNatrag();
+  });
+
+  window.addEventListener('popstate', () => {
+    const y = history.state?.pjY;
+    document.querySelector('.cv-pj-meta-cilj')?.classList.remove('cv-pj-meta-cilj');
+    if (typeof y === 'number') setTimeout(() => idi(y), 0);
+    gumbNatrag();
+  });
+
+  natrag.addEventListener('click', () => history.back());
+  vrh.addEventListener('click', () => idi(0));
+  // Dok je otvorena obavijest o kolačićima, gumbi stoje iznad nje.
+  const kolacici = document.getElementById('cookie-banner');
+  if (kolacici) new ResizeObserver(() => document.documentElement.style.setProperty('--pj-kolacici', `${kolacici.offsetHeight}px`)).observe(kolacici);
+  window.addEventListener('scroll', oznaci, { passive: true });
+  window.addEventListener('resize', naMjeru);
+  naMjeru();
+  gumbNatrag();
+  oznaci();
 </script>

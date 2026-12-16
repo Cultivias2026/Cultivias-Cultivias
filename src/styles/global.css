@@ -383,16 +383,16 @@
 }
 .cv-pj-chip:hover { border-color: #5cab88; }
 .cv-pj-chip.is-on { background: #216b4d; border-color: #216b4d; color: #fff; }
-.cv-pj-slova { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 2rem; padding: 0.75rem 0; border-top: 1px solid #e7ebe8; border-bottom: 1px solid #e7ebe8; }
+.cv-pj-slova { position: sticky; top: var(--pj-zaglavlje, 4rem); z-index: 30; background: #fff; display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0 0 2rem; padding: 0.6rem 0; border-top: 1px solid #e7ebe8; border-bottom: 1px solid #e7ebe8; }
 .cv-pj-slova a {
   display: inline-flex; align-items: center; justify-content: center; min-width: 2rem; height: 2rem;
   border-radius: 0.5rem; background: #e7ebe8; color: #121815; font-weight: 600; font-size: 0.9rem; text-decoration: none;
 }
 .cv-pj-slova a:hover { background: #5cab88; color: #fff; }
-.cv-pj-slovo { scroll-margin-top: 5.5rem; margin-bottom: 1.5rem; }
+.cv-pj-slovo { scroll-margin-top: calc(var(--pj-zaglavlje, 4rem) + var(--pj-slova, 3.5rem) + 0.5rem); margin-bottom: 1.5rem; }
 .cv-pj-slovo-h { font-size: 1.5rem; font-weight: 700; color: #216b4d; border-bottom: 2px solid #e7ebe8; padding-bottom: 0.25rem; margin-bottom: 0.75rem; }
-.cv-pj-unos { scroll-margin-top: 5.5rem; padding: 0.9rem 0; border-bottom: 1px solid #e7ebe8; }
-.cv-pj-unos:target { background: #e7ebe8; border-radius: 0.75rem; padding-left: 0.75rem; padding-right: 0.75rem; }
+.cv-pj-unos { scroll-margin-top: calc(var(--pj-zaglavlje, 4rem) + var(--pj-slova, 3.5rem) + 0.5rem); padding: 0.9rem 0; border-bottom: 1px solid #e7ebe8; }
+.cv-pj-unos:target, .cv-pj-unos.cv-pj-meta-cilj { background: #e7ebe8; border-radius: 0.75rem; padding-left: 0.75rem; padding-right: 0.75rem; }
 .cv-pj-unos dt { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem; margin-bottom: 0.3rem; }
 .cv-pj-pojam { font-size: 1.125rem; font-weight: 700; color: #121815; }
 .cv-pj-oznaka { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em; text-transform: uppercase; color: #216b4d; background: #e7ebe8; border-radius: 999px; padding: 0.1rem 0.55rem; }
@@ -406,6 +406,14 @@
 .cv-pj-izvori ul { list-style: disc; padding-left: 1.25rem; margin-top: 0.5rem; }
 .cv-pj-izvori li { margin-bottom: 0.3rem; }
 .cv-pj-unos[hidden], .cv-pj-slovo[hidden], .cv-pj-slova[hidden] { display: none !important; }
+.cv-pj-slova a.is-on { background: #216b4d; color: #fff; }
+.cv-pj-slova a[hidden] { display: none; }
+/* na uskom zaslonu slova su u jednom retku koji se povlači prstom */
+@media (max-width: 767px) { .cv-pj-slova { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .cv-pj-slova a { flex: none; min-width: 2.25rem; height: 2.25rem; } }
+.cv-pj-plutajuce { position: fixed; z-index: 40; right: 1rem; bottom: calc(1rem + var(--pj-kolacici, 0px) + env(safe-area-inset-bottom)); display: flex; gap: 0.5rem; }
+.cv-pj-plutajuce button { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px; border: 1px solid #216b4d; background: #fff; color: #216b4d; font-weight: 600; font-size: 0.9rem; box-shadow: 0 6px 18px rgb(18 24 21 / 0.18); cursor: pointer; }
+.cv-pj-plutajuce button[data-pj-natrag] { background: #216b4d; color: #fff; }
+.cv-pj-plutajuce button[hidden] { display: none; }
 .cv-pj-unos dd .cv-pj-def { color: #121815; }
 .cv-pj-unos dd .cv-pj-opis { margin-bottom: 0.5rem; }
 .cv-pj-izvori-pojma ul { list-style: disc; padding-left: 1.1rem; margin: 0.15rem 0 0.4rem; }
