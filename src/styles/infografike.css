@@ -1,0 +1,157 @@
+/* Infografike (src/lib/infografike.mjs). Stil "mjerna traka": bijelo, tanke linije, serifni naslovi.
+   Prilagođavaju se širini stupca (container queries), ne širini prozora. */
+.ig {
+  --ig-ink: #121815; --ig-muted: #56615a; --ig-line: #e3e8e5; --ig-boja: #216b4d; --ig-ne: #b3261e;
+  container-type: inline-size; margin: 2rem 0; padding: 1.75rem 1.75rem 1.25rem; background: #fff; color: var(--ig-ink);
+  border: 1px solid var(--ig-line); border-radius: 0.75rem; font-family: 'Inter', sans-serif; line-height: 1.45;
+}
+.ig--mrkva { --ig-boja: #e0701b; }
+.ig p, .ig ul, .ig ol, .ig li, .ig figcaption { margin: 0; padding: 0; }
+.ig ul, .ig ol { list-style: none; }
+.ig li::before, .ig li::marker { content: none; }
+.ig svg { display: block; width: 100%; height: auto; }
+.ig b, .ig strong { font-weight: 700; color: inherit; }
+
+.ig .ig-glava { margin-bottom: 1.25rem; }
+.ig .ig-naslov { font-family: 'Merriweather', Georgia, serif; font-weight: 900; font-size: 1.85rem; line-height: 1.18; text-wrap: balance; }
+.ig .ig-podnaslov { margin-top: 0.4rem; font-size: 1rem; color: var(--ig-muted); }
+.ig .ig-naslov-popisa { font-weight: 800; font-size: 1.02rem; margin-bottom: 0.5rem; }
+.ig .ig-naziv-v { font-family: 'Merriweather', Georgia, serif; font-weight: 700; font-size: 1.05rem; line-height: 1.3; }
+.ig .ig-oznaka { font-weight: 700; font-size: 0.85rem; margin-bottom: 0.25rem; }
+.ig .ig-latin { font-size: 0.85rem; color: var(--ig-muted); }
+.ig .ig-mali { font-size: 0.88rem; color: var(--ig-muted); margin-top: 0.25rem; }
+.ig .ig-v { font-family: 'Merriweather', Georgia, serif; font-weight: 900; font-size: 1.75rem; line-height: 1.2; }
+.ig .ig-v--dug { font-size: 1.25rem; margin-top: 0.15rem; }
+.ig .ig-naziv b { display: block; font-size: 0.98rem; }
+.ig .ig-naziv span { display: block; font-size: 0.86rem; color: var(--ig-muted); }
+.ig .ig-naziv span strong { color: var(--ig-ink); }
+.ig .ig-jedinica { font-size: 0.78rem; color: var(--ig-muted); text-align: right; }
+.ig .ig-jedinica--gore { text-align: left; margin-bottom: 0.4rem; }
+.ig .ig-sredina { text-align: center; }
+
+/* velike brojke, odvojene tankim linijama */
+.ig .ig-brojke { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--ig-line); }
+.ig .ig-brojke.ig-n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ig .ig-brojke li { padding: 1rem 1rem 1.1rem; border-left: 1px solid var(--ig-line); }
+.ig .ig-brojke li:first-child { border-left: 0; padding-left: 0; }
+.ig .ig-brojke li:last-child { padding-right: 0; }
+.ig .ig-brojke li.ig-ne, .ig .ig-brojke li.ig-ne:first-child, .ig .ig-brojke li.ig-ne:last-child { background: #fdf1f0; padding-inline: 0.9rem; }
+.ig li.ig-ne .ig-oznaka, .ig li.ig-ne .ig-v, .ig li.ig-ne .ig-naziv-v { color: var(--ig-ne); }
+
+.ig .ig-popisi + .ig-brojke { margin-top: 1.5rem; }
+
+/* koraci */
+.ig .ig-koraci { counter-reset: k; }
+.ig .ig-koraci li { counter-increment: k; display: grid; grid-template-columns: 2.1rem minmax(0, 1fr) auto; gap: 0 0.9rem; align-items: center; border-top: 1px solid var(--ig-line); padding: 0.75rem 0; }
+.ig .ig-koraci li:last-child { border-bottom: 1px solid var(--ig-line); }
+.ig .ig-koraci li::before { content: counter(k); width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 2px solid var(--ig-boja); display: grid; place-items: center; font-weight: 800; font-size: 0.95rem; }
+.ig .ig-koraci .ig-v { font-size: 1.3rem; text-align: right; white-space: nowrap; }
+
+/* popisi Kako / Nemojte */
+.ig .ig-popisi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; margin-top: 1.5rem; }
+.ig .ig-popisi--jedan { grid-template-columns: minmax(0, 1fr); }
+.ig .ig-popis { border-top: 3px solid #216b4d; padding-top: 0.8rem; }
+.ig .ig-popis.ig-ne { border-color: var(--ig-ne); }
+.ig .ig-popis.ig-ne .ig-naslov-popisa { color: var(--ig-ne); }
+.ig .ig-popis li { font-size: 0.93rem; padding: 0.3rem 0; }
+
+/* kartice (sorte, biljke, recepti) */
+.ig .ig-kartice { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 1.5rem; }
+.ig .ig-kartice.ig-k2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ig .ig-kartice.ig-k1 { grid-template-columns: minmax(0, 1fr); }
+.ig .ig-kartice li { border-top: 1px solid var(--ig-ink); padding: 0.8rem 0 1.1rem; }
+.ig .ig-kartice li.ig-ne { border-top: 3px solid var(--ig-ne); }
+.ig .ig-kartice.ig-k1 li { border-color: var(--ig-line); padding: 0.7rem 0; display: grid; grid-template-columns: 11rem 9rem minmax(0, 1fr); gap: 0 1rem; align-items: baseline; }
+.ig .ig-kartice.ig-k1 li > * { margin: 0; }
+.ig .ig-kartice.ig-k1 li > .ig-mali:last-child { grid-column: 3; grid-row: 1; }
+.ig .ig-kartice li li { border: 0; padding: 0.2rem 0 0.2rem 0.9rem; position: relative; font-size: 0.88rem; }
+.ig .ig-kartice li li::before { content: ''; position: absolute; left: 0; top: 0.72em; width: 0.35rem; height: 0.35rem; border-radius: 50%; background: var(--ig-boja); }
+.ig .ig-kartice li.ig-ne li::before { background: var(--ig-ne); }
+.ig .ig-kartice li ul { margin-top: 0.4rem; }
+
+/* stupci (kalorije) */
+.ig .ig-stupci li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 0.4rem 1rem; align-items: center; border-top: 1px solid var(--ig-line); padding: 0.7rem 0; }
+.ig .ig-stupci li:last-child { border-bottom: 1px solid var(--ig-ink); }
+.ig .ig-traka { position: relative; height: 1.35rem; margin-right: 6.5rem !important; border-left: 1px solid var(--ig-ink); }
+.ig .ig-traka i { position: absolute; inset-block: 0; left: 0; border-radius: 0 4px 4px 0; background: var(--ig-boja); }
+.ig .ig-traka u { position: absolute; inset-block: 0; border-radius: 0 4px 4px 0; background: repeating-linear-gradient(135deg, var(--ig-boja) 0 3px, #fbd5ae 3px 7px); }
+.ig .ig-traka em { position: absolute; top: 50%; transform: translateY(-50%); padding-left: 0.5rem; white-space: nowrap; font-style: normal; font-family: 'Merriweather', Georgia, serif; font-weight: 900; font-size: 1.05rem; line-height: 1; }
+.ig .ig-traka small { font-family: 'Inter', sans-serif; font-weight: 400; font-size: 0.72rem; color: var(--ig-muted); }
+
+/* vrijeme kuhanja */
+.ig .ig-vrijeme li { display: grid; grid-template-columns: 3.6rem 11.5rem minmax(0, 1fr); gap: 0.4rem 1rem; align-items: center; border-top: 1px solid var(--ig-line); padding: 0.75rem 0; }
+.ig .ig-os { position: relative; height: 1.9rem; border-right: 1px solid var(--ig-line); background: repeating-linear-gradient(90deg, var(--ig-line) 0 1px, transparent 1px 25%); }
+.ig .ig-os i { position: absolute; top: 0.32rem; height: 1.25rem; border-radius: 1rem; background: var(--ig-boja); }
+.ig .ig-os em { position: absolute; top: 0.2rem; padding: 0 0.55rem; background: #fff; white-space: nowrap; font-style: normal; font-family: 'Merriweather', Georgia, serif; font-weight: 900; font-size: 1.05rem; }
+.ig .ig-mjerilo { border-top: 1px solid var(--ig-ink); padding: 0.35rem 0 0 17.1rem; }
+.ig .ig-mjerilo p { position: relative; height: 1.1rem; }
+.ig .ig-mjerilo span { position: absolute; transform: translateX(-50%); font-size: 0.75rem; color: var(--ig-muted); }
+
+.ig .ig-poruka { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--ig-ink); font-size: 0.98rem; line-height: 1.55; }
+.ig .ig-stupci + .ig-poruka { border-top: 0; padding-top: 0; }
+.ig .ig-poruka.ig-ne { border: 0; border-left: 3px solid var(--ig-ne); background: #fdf1f0; padding: 0.8rem 1rem; }
+
+/* usporedna tablica */
+.ig table.ig-usporedba { width: 100%; margin: 0; border-collapse: collapse; font-size: 0.93rem; table-layout: fixed; }
+.ig .ig-usporedba th, .ig .ig-usporedba td { text-align: left; vertical-align: top; padding: 0.7rem 0.6rem 0.7rem 0; border-top: 1px solid var(--ig-line); border-bottom: 0; color: var(--ig-ink); }
+.ig .ig-usporedba thead th, .ig .ig-usporedba thead td { border: 0; border-bottom: 2px solid var(--ig-ink); font-family: 'Merriweather', Georgia, serif; font-size: 1.02rem; }
+.ig .ig-usporedba thead th span { display: block; font-family: 'Inter', sans-serif; font-weight: 400; font-size: 0.82rem; color: var(--ig-muted); }
+.ig .ig-usporedba thead td, .ig .ig-usporedba tbody th { width: 7.5rem; }
+.ig .ig-usporedba tbody th { font-weight: 700; }
+
+/* tok i pojmovi */
+.ig .ig-tok { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; margin-bottom: 1.5rem; }
+.ig .ig-tok li { position: relative; border-top: 3px solid var(--ig-boja); padding-top: 0.7rem; }
+.ig .ig-tok li:not(:last-child)::after { content: ''; position: absolute; right: -1.2rem; top: 1.4rem; border-left: 0.6rem solid var(--ig-boja); border-block: 0.45rem solid transparent; }
+.ig .ig-cipovi { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.ig .ig-cipovi li { border: 1px solid var(--ig-line); border-radius: 999px; padding: 0.35rem 0.8rem; font-size: 0.88rem; }
+
+/* crteži */
+.ig .ig-dvoje { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; margin-bottom: 1.25rem; text-align: center; }
+.ig .ig-dvoje svg { max-width: 17rem; margin: 0.5rem auto; }
+.ig .ig-radnja { font-family: 'Merriweather', Georgia, serif; font-weight: 900; font-size: 1.4rem; color: #216b4d; }
+.ig .ig-crtez { text-align: center; margin-bottom: 1rem; }
+.ig .ig-crtez svg { max-width: 30rem; margin: 0.5rem auto 0; }
+.ig .ig-crtez--uzak svg { max-width: 17rem; }
+.ig .ig-faze { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0.8rem 0 0.6rem; text-align: center; }
+.ig .ig-faze svg { max-width: 8rem; margin: 0 auto 0.4rem; }
+.ig .ig-faze p { font-weight: 700; font-size: 0.9rem; }
+
+.ig .ig-podnozje { display: flex; justify-content: space-between; align-items: flex-end; gap: 0.3rem 1rem; margin-top: 1.4rem; font-size: 0.75rem; color: var(--ig-muted); }
+.ig .ig-podnozje .ig-marka { margin-left: auto; font-weight: 800; color: #216b4d; white-space: nowrap; }
+
+@container (max-width: 34rem) {
+  .ig .ig-naslov { font-size: 1.45rem; }
+  .ig .ig-brojke, .ig .ig-brojke.ig-n2, .ig .ig-kartice, .ig .ig-kartice.ig-k2, .ig .ig-popisi, .ig .ig-tok { grid-template-columns: minmax(0, 1fr); }
+  .ig .ig-brojke li, .ig .ig-brojke li:first-child, .ig .ig-brojke li:last-child { border-left: 0; border-top: 1px solid var(--ig-line); padding: 0.8rem 0; }
+  .ig .ig-brojke li:first-child { border-top: 0; }
+  .ig .ig-brojke li.ig-ne, .ig .ig-brojke li.ig-ne:first-child, .ig .ig-brojke li.ig-ne:last-child { padding-inline: 0.8rem; }
+  .ig .ig-popisi { gap: 1.1rem; }
+  .ig .ig-koraci li { grid-template-columns: 2.1rem minmax(0, 1fr); }
+  .ig .ig-koraci .ig-v { grid-column: 2; text-align: left; font-size: 1.2rem; }
+  .ig .ig-kartice.ig-k1 li { grid-template-columns: minmax(0, 1fr) auto; }
+  .ig .ig-kartice.ig-k1 li > .ig-oznaka { grid-column: 1 / -1; }
+  .ig .ig-kartice.ig-k1 li > .ig-mali:last-child { grid-column: 1 / -1; grid-row: auto; }
+  .ig .ig-stupci li { grid-template-columns: minmax(0, 1fr); }
+  .ig .ig-traka { margin-right: 5.5rem !important; }
+  .ig .ig-traka small { display: block; margin-top: 0.15rem; font-size: 0.65rem; }
+  .ig .ig-vrijeme li { grid-template-columns: 3.2rem minmax(0, 1fr); }
+  .ig .ig-os { grid-column: 1 / -1; }
+  .ig .ig-mjerilo { padding-left: 0; }
+  .ig .ig-tok { gap: 1rem; }
+  .ig .ig-tok li::after { display: none; }
+  .ig .ig-dvoje { gap: 0.8rem; }
+  .ig .ig-radnja { font-size: 1.15rem; }
+  .ig .ig-faze { gap: 0.5rem; }
+  .ig .ig-faze p { font-size: 0.8rem; }
+  .ig table.ig-usporedba, .ig .ig-usporedba tbody, .ig .ig-usporedba tr, .ig .ig-usporedba td, .ig .ig-usporedba tbody th { display: block; width: auto; }
+  .ig .ig-usporedba thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ig .ig-usporedba tbody th { border-top: 2px solid var(--ig-ink); padding-bottom: 0; font-family: 'Merriweather', Georgia, serif; }
+  .ig .ig-usporedba td { border: 0; padding: 0.4rem 0; }
+  .ig .ig-usporedba td::before { content: attr(data-stupac); display: block; font-weight: 700; font-size: 0.8rem; color: #216b4d; }
+  .ig .ig-podnozje { flex-direction: column; align-items: flex-start; }
+  .ig .ig-podnozje .ig-marka { margin-left: 0; }
+}
+@container (max-width: 22rem) { .ig .ig-dvoje { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .ig { padding: 1.1rem 0.9rem 0.9rem; } }
+@media print { .ig { break-inside: avoid; border: 0; padding: 0; } .ig * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }

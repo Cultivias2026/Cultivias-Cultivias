@@ -128,6 +128,7 @@ Zato vrijedi sljedeće:
 * **alergija na pelud** – ako dijete ima peludnu alergiju, posavjetujte se s pedijatrom
 
 Visoka temperatura kod male djece, osip ili kašalj koji ne prolazi traže pregled liječnika, a čaj nije zamjena za liječenje.
+
 ![Infografika: što je kod bazge sigurno, a što nije; brati zrele bobice i kuhati ih, a ne jesti sirove i nezrele bobice, listove, koru ni peteljke, te ne davati pripravke od cvijeta djeci mlađoj od 12 godina](/images/articles/infografika-bazga-sigurna-upotreba.webp)
 
 ## Čaj od bazge u trudnoći i dojenju

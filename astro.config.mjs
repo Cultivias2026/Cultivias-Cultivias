@@ -4,6 +4,14 @@ import { unified } from '@astrojs/markdown-remark';
 import thumbs from './scripts/thumbs.mjs';
 import dijeliSlike from './scripts/dijeli-slike.mjs';
 import { rehypeBlokovi } from './src/lib/blokovi.mjs';
+import { rehypeInfografike } from './src/lib/infografike.mjs';
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+
+// Astro pamti izrađeni HTML članaka; otisak ovih datoteka u postavkama poništava ga kad se infografike promijene.
+const verzijaInfografika = ['./src/data/infografike.mjs', './src/lib/infografike.mjs']
+  .reduce((h, f) => h.update(readFileSync(new URL(f, import.meta.url))), createHash('sha1'))
+  .digest('hex');
 import { rehypePojmovnik } from './src/lib/pojmovnik-rehype.mjs';
 
 // Vanjski linkovi u sadržaju (markdown) otvaraju se u novom tabu, interni u istom.
@@ -70,8 +78,9 @@ export default defineConfig({
   },
   markdown: {
     // rehypeBlokovi: Ukratko, kalendar, Oprez i kalkulatori (src/lib/blokovi.mjs)
+    // rehypeInfografike: slika infografike -> tekstualna infografika (src/data/infografike.mjs)
     // rehypePojmovnik: prvo spominjanje pojma -> /pojmovnik/#id (src/lib/pojmovnik-rehype.mjs)
-    processor: unified({ rehypePlugins: [rehypeLinkTargets, rehypeBlokovi, rehypePojmovnik] }),
+    processor: unified({ rehypePlugins: [rehypeLinkTargets, rehypeBlokovi, [rehypeInfografike, { verzija: verzijaInfografika }], rehypePojmovnik] }),
   },
   vite: {
     plugins: [
