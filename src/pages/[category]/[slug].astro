@@ -827,6 +827,72 @@ import '../../styles/infografike.css';
   }, { passive: true });
   napredak();
 
+  // ===== Objašnjenje pojma (oblačić iznad točkasto podcrtane riječi) =====
+  // Miš i tipkovnica: prelazak ili fokus. Dodir: dodir na riječ otvara objašnjenje, a poveznica u njemu vodi u pojmovnik.
+  const pojmovi = document.querySelectorAll<HTMLAnchorElement>('#article-body a.cv-pojam');
+  if (pojmovi.length) {
+    const oblacic = document.createElement('div');
+    oblacic.id = 'cv-oblacic';
+    oblacic.className = 'cv-oblacic';
+    oblacic.setAttribute('role', 'tooltip');
+    oblacic.hidden = true;
+    const opis = document.createElement('span');
+    const vise = document.createElement('a');
+    vise.textContent = 'Više u pojmovniku →';
+    oblacic.append(opis, vise);
+    document.body.append(oblacic);
+
+    let aktivni: HTMLAnchorElement | null = null;
+    let dodir = false;
+    const zatvori = () => {
+      oblacic.hidden = true;
+      aktivni?.removeAttribute('aria-describedby');
+      aktivni = null;
+    };
+    const otvori = (a: HTMLAnchorElement, saPoveznicom: boolean) => {
+      zatvori();
+      aktivni = a;
+      opis.textContent = a.dataset.def || '';
+      vise.href = a.href;
+      vise.hidden = !saPoveznicom;
+      oblacic.classList.toggle('cv-oblacic--dodir', saPoveznicom);
+      oblacic.style.left = oblacic.style.top = '0px';
+      oblacic.hidden = false;
+      a.setAttribute('aria-describedby', oblacic.id);
+      const r = a.getClientRects()[0] || a.getBoundingClientRect();
+      const najdesnije = document.documentElement.clientWidth - oblacic.offsetWidth - 8;
+      const x = Math.max(8, Math.min(r.left + r.width / 2 - oblacic.offsetWidth / 2, najdesnije));
+      const glava = Math.max(0, document.querySelector('body > header')?.getBoundingClientRect().bottom || 0);
+      const iznad = r.top - oblacic.offsetHeight - 10;
+      const y = iznad >= glava + 4 ? iznad : r.bottom + 10;
+      oblacic.style.left = `${x + window.scrollX}px`;
+      oblacic.style.top = `${y + window.scrollY}px`;
+    };
+
+    pojmovi.forEach(a => {
+      a.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') otvori(a, false); });
+      a.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') zatvori(); });
+      a.addEventListener('pointerdown', e => { dodir = e.pointerType !== 'mouse'; });
+      a.addEventListener('pointercancel', () => { dodir = false; });
+      a.addEventListener('keydown', () => { dodir = false; });
+      a.addEventListener('focus', () => { if (!dodir && a.matches(':focus-visible')) otvori(a, false); });
+      a.addEventListener('blur', () => { if (!dodir && !oblacic.classList.contains('cv-oblacic--dodir')) zatvori(); });
+      a.addEventListener('click', e => {
+        if (!dodir) return;
+        e.preventDefault();
+        if (aktivni === a) zatvori();
+        else otvori(a, true);
+        dodir = false;
+      });
+    });
+    document.addEventListener('pointerdown', e => {
+      const cilj = e.target as Node;
+      if (aktivni && !aktivni.contains(cilj) && !oblacic.contains(cilj)) zatvori();
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') zatvori(); });
+    window.addEventListener('resize', zatvori);
+  }
+
   // Klikovi na poveznice: "Nastavi čitati", "Pročitajte sljedeće" i interni linkovi u tekstu
   document.addEventListener('click', (e) => {
     const a = (e.target as HTMLElement | null)?.closest?.('a') as HTMLAnchorElement | null;
