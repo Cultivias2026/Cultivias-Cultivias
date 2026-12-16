@@ -151,11 +151,13 @@ export const kljucInfografike = (src = '') => src.split('/').pop().replace(/\.[a
 /** Unutarnji HTML infografike (sadržaj <figure class="ig">). */
 export function renderInfografika(kljuc) {
   const d = INFOGRAFIKE[kljuc];
+  const izvori = d.izvori ? `${d.izvori.includes(',') ? 'Izvori' : 'Izvor'}: ${t(d.izvori)}` : '';
+  const dno = [d.napomena && t(d.napomena), izvori].filter(Boolean).join(' ');
   const blokovi = d.b.map(([vrsta, ...arg]) => BLOKOVI[vrsta](...arg)).join('');
   return (
     `<figcaption class="ig-glava"><p class="ig-naslov">${t(d.t)}</p>${p('ig-podnaslov', d.s)}</figcaption>` +
     blokovi +
-    `<div class="ig-podnozje"><p>${d.napomena ? `${t(d.napomena)} ` : ''}${d.izvori ? `${d.izvori.includes(',') ? 'Izvori' : 'Izvor'}: ${t(d.izvori)}` : ''}</p><p class="ig-marka">cultivias.com</p></div>`
+    `<div class="ig-podnozje">${dno ? `<p>${dno}</p>` : ''}<p class="ig-marka">cultivias.com</p></div>`
   );
 }
 
