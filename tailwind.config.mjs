@@ -14,8 +14,9 @@ export default {
         'accent-dark': '#185a3f',
       },
       fontFamily: {
-        heading: ['Merriweather', 'Georgia', 'serif'],
-        body: ['Inter', 'system-ui', 'sans-serif'],
+        heading: ['"Figtree Variable"', 'system-ui', 'sans-serif'],
+        body: ['"Figtree Variable"', 'system-ui', 'sans-serif'],
+        sans: ['"Figtree Variable"', 'system-ui', 'sans-serif'],
       },
       typography: (theme) => ({
         cultivias: {

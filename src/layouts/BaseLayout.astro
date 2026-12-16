@@ -1,4 +1,9 @@
 ---
+// Figtree je na našem serveru (bez Google Fonts); latin-ext nosi č, ć, đ, š, ž.
+import '@fontsource-variable/figtree/wght.css';
+import '@fontsource-variable/figtree/wght-italic.css';
+import figtreeLatin from '@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2?url';
+import figtreeLatinExt from '@fontsource-variable/figtree/files/figtree-latin-ext-wght-normal.woff2?url';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -117,6 +122,8 @@ const jsonLdData = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [defau
   <!-- ChatGPT Pixel – učitava se samo uz marketinšku privolu (vidi Consent Mode skriptu iznad) -->
   
   <meta charset="UTF-8" />
+  <link rel="preload" href={figtreeLatin} as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href={figtreeLatinExt} as="font" type="font/woff2" crossorigin />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
@@ -175,7 +182,7 @@ const jsonLdData = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [defau
       --color-bg-pale:${s.colorBgPale};
       --color-text:#222222;
     }
-    html,body{background-color:${s.colorBgMint};font-family:'Inter',system-ui,sans-serif;color:#222222}
+    html,body{background-color:${s.colorBgMint};font-family:'Figtree Variable',system-ui,sans-serif;color:#222222}
   `}></style>
 
   {preloadImage && <link rel="preload" as="image" href={preloadImage} fetchpriority="high" />}
