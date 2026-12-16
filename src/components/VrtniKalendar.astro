@@ -13,7 +13,8 @@ const DOBA = [
   { id: 'jesen', naziv: 'Jesen', kada: 'u jesen', mjeseci: [9, 10, 11] },
 ];
 const IMENA = ['siječanj', 'veljača', 'ožujak', 'travanj', 'svibanj', 'lipanj', 'srpanj', 'kolovoz', 'rujan', 'listopad', 'studeni', 'prosinac'];
-const VRSTE: Record<string, string> = { sjetva: 'Sjetva', sadnja: 'Sadnja', cvatnja: 'Cvatnja', berba: 'Berba', rezidba: 'Rezidba', njega: 'Njega' };
+// Redoslijed skupina na naslovnici.
+const VRSTE: Record<string, string> = { rezidba: 'Rezidba', sadnja: 'Sadnja', sjetva: 'Sjetva', njega: 'Njega', cvatnja: 'Cvatnja', berba: 'Berba' };
 
 const radovi = (await sviClanci()).flatMap((a) => {
   const k = (a.data as any).kalendar;
@@ -28,16 +29,29 @@ const radovi = (await sviClanci()).flatMap((a) => {
   }));
 });
 
-// Ista biljka i isti posao iz dva članka prikazuju se jednom.
-const jedinstveni = [...new Map(radovi.map((r) => [`${r.biljka}|${r.radnja}`.toLowerCase(), r])).values()]
-  .sort((a, b) => a.biljka.localeCompare(b.biljka, 'hr'));
+// "lipanj–kolovoz" za tri mjeseca zaredom, inače "prosinac, siječanj".
+const kadaUDobu = (mjeseci: number[]) => mjeseci.length > 2 ? `${IMENA[mjeseci[0] - 1]}–${IMENA[mjeseci.at(-1)! - 1]}` : mjeseci.map((m) => IMENA[m - 1]).join(', ');
 
-// Mjeseci posla unutar jednog doba, npr. "prosinac, veljača".
-const kadaUDobu = (mjeseci: number[], doba: number[]) => doba.filter((m) => mjeseci.includes(m)).map((m) => IMENA[m - 1]).join(', ');
-
-const stavke = jedinstveni.map((r) => ({
-  ...r,
-  doba: DOBA.filter((d) => d.mjeseci.some((m) => r.mjeseci.includes(m))).map((d) => ({ id: d.id, kada: kadaUDobu(r.mjeseci, d.mjeseci) })),
+// Za svako doba: skupine po vrsti posla, u svakoj svaka biljka jednom sa svim svojim poslovima.
+const plan = DOBA.map((d) => ({
+  id: d.id,
+  skupine: Object.entries(VRSTE).map(([vrsta, naziv]) => {
+    const uSkupini = radovi.filter((r) => r.vrsta === vrsta && d.mjeseci.some((m) => r.mjeseci.includes(m)));
+    const biljke = [...new Set(uSkupini.map((r) => r.biljka))].sort((a, b) => a.localeCompare(b, 'hr')).map((biljka) => {
+      const njezini = uSkupini.filter((r) => r.biljka === biljka);
+      // Isti posao iz dva članka prikazuje se jednom.
+      const poslovi = [...new Map(njezini.map((r) => [r.radnja.toLowerCase(), r])).values()];
+      return {
+        biljka,
+        kada: kadaUDobu(d.mjeseci.filter((m) => njezini.some((r) => r.mjeseci.includes(m)))),
+        poslovi,
+        jedanUrl: new Set(poslovi.map((r) => r.url)).size === 1 ? poslovi[0].url : '',
+        // Naziv posla ne ponavlja se ako je isti kao naslov skupine.
+        opis: poslovi.map((r) => r.radnja).filter((x) => x !== naziv).join(', '),
+      };
+    });
+    return { vrsta, naziv, biljke };
+  }).filter((s) => s.biljke.length),
 }));
 
 const dobaZa = (mjesec: number) => DOBA.find((d) => d.mjeseci.includes(mjesec))!;
@@ -48,7 +62,7 @@ const sada = dobaZa(new Date().getMonth() + 1);
   <div class="cv-wrap">
     <div class="cv-glava cv-glava--tamna">
       <h2 id="cv-sezona-naslov">Što se radi u vrtu <span data-sezona-kada>{sada.kada}</span>?</h2>
-      <p>Odaberite godišnje doba i otvorite vodič za posao koji je na redu.</p>
+      <p>Po poslovima: što je na redu i za koje biljke. Dodirnite biljku za vodič.</p>
     </div>
     <div class="cv-doba" role="group" aria-label="Odaberite godišnje doba">
       {DOBA.map((d) => (
@@ -58,20 +72,34 @@ const sada = dobaZa(new Date().getMonth() + 1);
         </button>
       ))}
     </div>
-    <ul class="cv-radovi">
-      {stavke.map((r) => (
-        <li data-u={r.doba.map((d) => d.id).join(' ')} hidden={!r.doba.some((d) => d.id === sada.id)}>
-          <a href={r.url}>
-            <span class={`cv-radovi__vrsta cv-radovi__vrsta--${r.vrsta}`}>{VRSTE[r.vrsta]}</span>
-            <strong>{r.biljka}</strong>
-            <span class="cv-radovi__posao">{r.radnja}</span>
-            {r.doba.map((d) => (
-              <span class="cv-radovi__kada" data-za={d.id} hidden={d.id !== sada.id}>{d.kada}</span>
-            ))}
-          </a>
-        </li>
-      ))}
-    </ul>
+    {plan.map((d) => (
+      <div class="cv-plan" data-plan={d.id} hidden={d.id !== sada.id}>
+        {d.skupine.map((s) => (
+          <div class={`cv-grupa cv-grupa--${s.vrsta}`}>
+            <h3>{s.naziv}</h3>
+            <ul>
+              {s.biljke.map((b) => (
+                <li>
+                  {b.jedanUrl ? (
+                    <a class="cv-grupa__red" href={b.jedanUrl}>
+                      <strong>{b.biljka}</strong>
+                      <span class="cv-grupa__kada">{b.kada}</span>
+                      {b.opis && <span class="cv-grupa__posao">{b.opis}</span>}
+                    </a>
+                  ) : (
+                    <div class="cv-grupa__red">
+                      <strong>{b.biljka}</strong>
+                      <span class="cv-grupa__kada">{b.kada}</span>
+                      <span class="cv-grupa__posao">{b.poslovi.map((r) => <a href={r.url}>{r.radnja}</a>)}</span>
+                    </div>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    ))}
   </div>
 </section>
 
@@ -82,10 +110,8 @@ const sada = dobaZa(new Date().getMonth() + 1);
     const odaberi = (g: HTMLButtonElement) => {
       const id = g.dataset.doba!;
       gumbi.forEach((x) => x.setAttribute('aria-pressed', String(x === g)));
-      s.querySelectorAll<HTMLElement>('[data-u]').forEach((li) => (li.hidden = !li.dataset.u!.split(' ').includes(id)));
-      s.querySelectorAll<HTMLElement>('[data-za]').forEach((el) => (el.hidden = el.dataset.za !== id));
+      s.querySelectorAll<HTMLElement>('[data-plan]').forEach((el) => (el.hidden = el.dataset.plan !== id));
       s.querySelector('[data-sezona-kada]')!.textContent = g.dataset.kada!;
-      s.querySelector('.cv-radovi')!.scrollTop = 0;
     };
     gumbi.forEach((g) => g.addEventListener('click', () => odaberi(g)));
     // Stranica je statična, pa se trenutno doba određuje u pregledniku.

@@ -97,12 +97,24 @@ const shown = facets.filter(f => f.options.length > 1);
       }
     }
 
+    // Na mobitelu su članci ispod ruba zaslona, pa se nakon odabira lagano pomakne do njih.
+    function pokaziRezultate() {
+      const prvi = items.find(el => !el.hidden);
+      if (!statusEl || !prvi || prvi.getBoundingClientRect().top < innerHeight * 0.55) return;
+      const zaglavlje = document.querySelector<HTMLElement>('body > header')?.offsetHeight ?? 0;
+      const redak = statusEl.parentElement!.getBoundingClientRect().top;
+      const mirno = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: window.scrollY + redak - zaglavlje - 12, behavior: mirno ? 'auto' : 'smooth' });
+    }
+
     for (const c of chips) {
       c.addEventListener('click', e => {
         e.preventDefault();
         const f = c.dataset.facet!, v = c.dataset.value!;
+        const prije = state[f];
         state[f] = state[f] === v ? '' : v;
         render(true);
+        if (state[f] !== prije) pokaziRezultate();
       });
     }
     resetEl?.addEventListener('click', e => {
