@@ -53,7 +53,9 @@
 .ig .ig-popis { border-top: 3px solid #216b4d; padding-top: 0.8rem; }
 .ig .ig-popis.ig-ne { border-color: var(--ig-ne); }
 .ig .ig-popis.ig-ne .ig-naslov-popisa { color: var(--ig-ne); }
-.ig .ig-popis li { font-size: 0.93rem; padding: 0.3rem 0; }
+.ig .ig-popis li { position: relative; font-size: 0.93rem; padding: 0.3rem 0 0.3rem 1.15rem; }
+.ig .ig-popis li::before { content: ''; position: absolute; left: 0.1rem; top: calc(0.3rem + 0.5em); width: 0.45rem; height: 0.45rem; border-radius: 50%; background: #216b4d; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.ig .ig-popis.ig-ne li::before { background: var(--ig-ne); }
 
 /* kartice (sorte, biljke, recepti) */
 .ig .ig-kartice { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 1.5rem; }
