@@ -107,6 +107,44 @@ export const INFOGRAFIKE = {
       ['poruka', 'Nemojte:', 'Ne jedite sirove ni nezrele bobice. Zamrzavanje i sušenje ne zamjenjuju kuhanje.', 'ne'],
     ],
   },
+  'caj-od-koprive-susenje': {
+    t: 'Sušenje koprive za čaj', s: 'Tanak sloj, niska temperatura, krhko lišće', izvori: 'Oregon State University, PFAF',
+    b: [
+      ['koraci', [
+        ['Berite', '', 'u rukavicama, mlado lišće, prije cvatnje'],
+        ['Operite', '', 'isperite lišće i ocijedite ga'],
+        ['Rasporedite', '', 'u jednom sloju na rešetku'],
+        ['Sušite', '35–46 °C', 'dok lišće ne postane krhko'],
+        ['Spremite', '', 'zdrobljeno u hermetički zatvorenu staklenku'],
+      ]],
+      ['brojke', [
+        ['Staklenka', 'do 6 mj.', 'u hermetički zatvorenoj posudi'],
+        ['Zamrzivač', 'do 1 god.', 'suho lišće u zatvorenoj posudi'],
+      ]],
+      ['popisi', [
+        ['Radite', 'da', ['berite listove široke do oko 7,6 cm', 'režite škarama malo iznad čvora', 'uzmite samo koliko trebate']],
+        ['Nemojte', 'ne', ['ne čupajte biljku iz korijena', 'ne berite u plastičnu vrećicu', 'ne dirajte svježu koprivu golim rukama']],
+      ]],
+    ],
+  },
+  'gnojivo-od-koprive': {
+    t: 'Gnojivo od koprive u pet koraka', s: 'Svježa kopriva, bez vode, u zatvorenoj posudi', izvori: 'RHS',
+    b: [
+      ['crtez', 'gnojivo'],
+      ['koraci', [
+        ['Nabijte', '', 'rezanu svježu koprivu čvrsto u posudu, bez dodane vode'],
+        ['Poklopite', '', 'i ostavite podalje od kuće jer miris može biti jak'],
+        ['Provjeravajte', '', 'jednom tjedno; gotovo je kad je tekućina tamna i mutna'],
+        ['Procijedite', '', 'tekućinu ispustite ili procijedite kroz sito, ostatak na kompost'],
+        ['Razrijedite', '1 : 20', 'i zalijte uz korijen, ne po listu'],
+      ]],
+      ['brojke', [
+        ['Svježa kopriva', '1 : 20', 'tekućina : voda'],
+        ['Suha kopriva', '1 : 10', 'tekućina : voda'],
+        ['Čuvanje', '3 mj.', 'ili do godinu dana, hladno i tamno'],
+      ]],
+    ],
+  },
   'crni-ribiz-kalorije': {
     t: 'Crni ribiz: kalorije prema obliku', s: K,
     napomena: 'Sok: Oleofarm. Džem: Bonne Maman.',

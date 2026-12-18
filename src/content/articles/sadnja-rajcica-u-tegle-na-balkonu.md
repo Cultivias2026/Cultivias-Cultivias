@@ -63,7 +63,7 @@ Zemlja treba biti stalno vlažna, ali ne blatna. Gurnite prst u zemlju: ako je g
 
 Vodu lijevajte uz zemlju, a ne po lišću, osobito ne predvečer. Neujednačeno zalijevanje potiče pucanje plodova i [vršnu trulež](https://www.cultivias.com/povrce/zasto-rajcica-trune-odozdo-vrsna-trulez/), tamnu, suhu mrlju na donjem kraju ploda. Podložak ispod tegle redovito praznite. Koliko često i kako zalijevati, opisuje članak o [zalijevanju rajčica](https://www.cultivias.com/povrce/zalijevanje-rajcica-koliko-cesto-i-kako/).
 
-Ako u zemlji već ima gnojiva sporog djelovanja, koje se otapa postupno kroz više tjedana, s gnojenjem pričekajte i slijedite upute na pakiranju. Inače se tekuće gnojivo za plodovito povrće obično dodaje kad se biljka ukorijeni, najčešće jednom u jedan do dva tjedna, ali uvijek prema uputi proizvođača. Više gnojiva ne znači raniju berbu.
+Ako u zemlji već ima gnojiva sporog djelovanja, koje se otapa postupno kroz više tjedana, s gnojenjem pričekajte i slijedite upute na pakiranju. Inače se tekuće gnojivo za plodovito povrće obično dodaje kad se biljka ukorijeni, najčešće jednom u jedan do dva tjedna, ali uvijek prema uputi proizvođača. Više gnojiva ne znači raniju berbu. Kao domaću opciju RHS za rajčice u posudama navodi razrijeđeno gnojivo od koprive, a kako se priprema i razrjeđuje, opisuje članak o [gnojivu od koprive](https://www.cultivias.com/bilje/gnojivo-od-koprive-priprema-i-primjena/).
 
 ## Koje su najčešće pogreške na balkonu?
 

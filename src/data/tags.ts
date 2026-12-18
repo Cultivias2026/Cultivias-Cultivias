@@ -63,6 +63,18 @@ export const TAGS: Record<string, TagDef> = {
     metaDescription: 'Svi članci o menti: uzgoj u tegli, berba i sušenje, čaj od mente i njegovo djelovanje, sok od mente te kada je potreban oprez.',
     intro: 'Menta brzo raste u tegli i u vrtu, a od njezinih listova priprema se čaj i osvježavajući sok. Na ovoj stranici su naši članci o uzgoju, berbi i sušenju mente, čaju od mente i tome kada s njim treba biti oprezan.',
   },
+  sipak: {
+    hash: 'šipak', name: 'Šipak', group: 'biljka',
+    metaTitle: 'Šipak: divlji šipak, čaj, berba i razlika od nara',
+    metaDescription: 'Članci o šipku: kako prepoznati divlji šipak (pasju ružu), kada ga brati, kako očistiti i osušiti plodove, napraviti domaći čaj i po čemu se šipak razlikuje od nara.',
+    intro: 'Šipak je u hrvatskom jeziku naziv za dvije različite biljke: divlju pasju ružu i nar. Ovdje su naši članci o prepoznavanju i berbi divljeg šipka, sušenju plodova i domaćem čaju te o razlici između šipka i nara.',
+  },
+  kopriva: {
+    hash: 'kopriva', name: 'Kopriva', group: 'biljka',
+    metaTitle: 'Kopriva: čaj, gnojivo, mrtva i ukrasna kopriva',
+    metaDescription: 'Članci o koprivi: berba, sušenje i čaj od koprive, domaće gnojivo od koprive te razlika između prave koprive, mrtve koprive i ukrasne koprive (koleusa).',
+    intro: 'Kopriva žari, ali je korisna u kuhinji i vrtu. Ovdje su naši članci o berbi i čaju od koprive, gnojivu od koprive te o tome kako razlikovati pravu koprivu od mrtve i ukrasne koprive.',
+  },
   bazga: {
     hash: 'bazga', name: 'Bazga', group: 'biljka',
     metaTitle: 'Bazga (zova): cvijet, bobice, čaj i kalorije',

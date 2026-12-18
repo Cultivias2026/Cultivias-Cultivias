@@ -108,6 +108,8 @@ Za ublažavanje probavnih tegoba EMA odraslima navodi 1,5 do 3 g suhog lista pap
 
 Kupujte čaj provjerenog podrijetla, a ako mentu berete sami, pazite da je riječ o paprenoj ili klasastoj metvici.
 
+Ako želite probati još jedan biljni čaj koji se može i sušiti kod kuće, pogledajte [čaj od koprive](https://www.cultivias.com/bilje/caj-od-koprive-berba-susenje-i-priprema/).
+
 ## Izvori
 
 - Pilot-istraživanje, časopis Journal of Pharmacy & Pharmacognosy Research – [Učinak paprene metvice na mentalno zdravlje studenata (The effect of Mentha piperita L. on the mental health issues of university students: A pilot study)](https://jppres.com/jppres/pdf/vol9/jppres20.932_9.1.49.pdf), 2021.

@@ -82,7 +82,7 @@ Cvjetovi se ne smiju preklapati, jer se tada sporije suše i lakše pljesnive.
 
 Sušenje na zraku obično traje jedan do dva tjedna, a u toplom i suhom prostoru i kraće, ovisno o vlazi zraka i temperaturi. Cvjetovi su suhi kad su **krhki na dodir** i lako se mrve među prstima. Trebaju zadržati boju i jak miris. Ako su još vlažni ili gumasti, sušite ih dalje.
 
-Na isti način suše se i [listovi mente](https://www.cultivias.com/bilje/vodi%C4%8D-za-berbu-i-su%C5%A1enje-mente-od-svje%C5%BEeg-lista-do-%C4%8Daja/) te cvjetovi bazge za [čaj od bazge](https://www.cultivias.com/bilje/%C4%8Daj-od-bazge-ljekovitost-pravilna-priprema-i-mogu%C4%87e-nuspojave/).
+Na isti način suše se i [listovi mente](https://www.cultivias.com/bilje/vodi%C4%8D-za-berbu-i-su%C5%A1enje-mente-od-svje%C5%BEeg-lista-do-%C4%8Daja/) te cvjetovi bazge za [čaj od bazge](https://www.cultivias.com/bilje/%C4%8Daj-od-bazge-ljekovitost-pravilna-priprema-i-mogu%C4%87e-nuspojave/). Sušenje lišća za čaj u tankom sloju i na niskoj temperaturi opisuje i [članak o čaju od koprive](https://www.cultivias.com/bilje/caj-od-koprive-berba-susenje-i-priprema/).
 
 ## **Skladištenje sušene kamilice**
 

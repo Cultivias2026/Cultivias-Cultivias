@@ -157,3 +157,29 @@
 @container (max-width: 22rem) { .ig .ig-dvoje { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .ig { padding: 1.1rem 0.9rem 0.9rem; } }
 @media print { .ig { break-inside: avoid; border: 0; padding: 0; } .ig * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+
+/* Animirana uputa (crtez 'gnojivo'): 5 prizora po 4 s u petlji od 20 s */
+.ig .gn-s { opacity: 0; animation: gn-sc 20s infinite; }
+.ig .gn-s2 { animation-delay: 4s; }
+.ig .gn-s3 { animation-delay: 8s; }
+.ig .gn-s4 { animation-delay: 12s; }
+.ig .gn-s5 { animation-delay: 16s; }
+.ig .gn-m { animation-duration: 20s; animation-iteration-count: infinite; animation-fill-mode: both; }
+.ig .gn-s2 .gn-m { animation-delay: 4s; }
+.ig .gn-s1 .gn-fall { animation-name: gn-fall; }
+.ig .gn-s2 .gn-lid { animation-name: gn-lid; }
+.ig .gn-s3 .gn-bub { animation-name: gn-bub; animation-duration: 1.6s; }
+.ig .gn-s4 .gn-str { animation-name: gn-str; animation-duration: 0.7s; }
+.ig .gn-s4 .gn-lvl { animation-name: gn-lvl; animation-delay: 12s; transform-box: fill-box; transform-origin: 50% 100%; }
+.ig .gn-s5 .gn-drop { animation-name: gn-drop; animation-duration: 1s; }
+.ig .gn-prog { animation: gn-prog 20s linear infinite; transform-box: fill-box; transform-origin: 0 50%; }
+@keyframes gn-sc { 0% { opacity: 0; } 2% { opacity: 1; } 18% { opacity: 1; } 20%, 100% { opacity: 0; } }
+@keyframes gn-fall { 0% { transform: translateY(-70px); opacity: 0; } 3% { opacity: 1; } 11% { transform: translateY(0); } 100% { transform: translateY(0); opacity: 1; } }
+@keyframes gn-lid { 0% { transform: translateY(-70px); } 4% { transform: translateY(-70px); } 12% { transform: translateY(0); } 100% { transform: translateY(0); } }
+@keyframes gn-bub { 0% { transform: translateY(0); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(-26px); opacity: 0; } }
+@keyframes gn-str { to { stroke-dashoffset: -24; } }
+@keyframes gn-lvl { 0% { transform: scaleY(0.05); } 15% { transform: scaleY(1); } 100% { transform: scaleY(1); } }
+@keyframes gn-drop { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(24px); opacity: 0; } }
+@keyframes gn-prog { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .ig .ig-anim { display: none; } }
+@media print { .ig .ig-anim { display: none; } }
