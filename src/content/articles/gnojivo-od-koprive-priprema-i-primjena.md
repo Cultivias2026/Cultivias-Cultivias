@@ -53,17 +53,26 @@ related_articles:
 ---
 Gnojivo od koprive pravi se tako da se **svježa kopriva čvrsto nabije u posudu s poklopcem** i ostavi da se raspadne, što traje od nekoliko dana do nekoliko tjedana. Dobivena tamna tekućina **nikad se ne lijeva čista**: miješa se s vodom, na primjer **1 dl tekućine na 2 l vode**, i lijeva uz korijen biljaka, a ne prska po listu.
 
-## Što je i što nije gnojivo od koprive
+## Što je gnojivo od koprive
 
-Riječ je o domaćem tekućem gnojivu. [Kraljevsko hortikulturno društvo (RHS)](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers) opisuje takva gnojiva kao tekućine dobivene raspadanjem biljnog materijala u vodi, koje se razrjeđuju i zalijevaju kao dodatna prihrana. Sadržaj hranjiva jako varira ovisno o sirovini i uvjetima, a domaća su gnojiva slabija od kupovnih pa se primjenjuju češće.
+Riječ je o domaćem tekućem gnojivu. [Kraljevsko hortikulturno društvo (RHS)](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers) opisuje takva gnojiva kao tekućine dobivene raspadanjem biljnog materijala, koje se razrjeđuju i zalijevaju kao dodatna prihrana. Domaća su gnojiva slabija od kupovnih i hranjivima variraju, pa se primjenjuju češće i u manjim količinama.
 
-[Moulton College](https://www.moulton.ac.uk/about/latest-news/how-to-make-nettle-tea-fertiliser) navodi da kopriva daje klorofil, dušik, željezo i kalij te da gnojivo najbolje odgovara lisnatim biljkama i onima koje jako troše hranjiva. To nije zamjena za dobro tlo i kompost, nego dopuna.
+[Moulton College](https://www.moulton.ac.uk/about/latest-news/how-to-make-nettle-tea-fertiliser) navodi da kopriva daje klorofil, dušik, željezo i kalij te da gnojivo najbolje odgovara lisnatim biljkama i onima koje jako troše hranjiva. To je dopuna dobrom tlu i kompostu, a ne njihova zamjena.
 
-## Kada brati koprivu za gnojivo
+## Što vam treba
 
-RHS savjetuje sakupljanje zelenog materijala [od sredine ljeta do rane jeseni](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers), kada je sadržaj hranjiva najviši. Mlade proljetne koprive, koje se inače beru za jelo i čaj, također se mogu iskoristiti. Pri berbi nosite rukavice jer kopriva žari, a izvan svog posjeda tražite dopuštenje vlasnika zemljišta.
+- **Posuda s poklopcem:** kanta, bačva ili slična posuda. [Sikana](https://www.sikana.tv/en/nature/how-to-make-nettle-fertilizer) savjetuje da ne bude metalna.
+- **Svježa kopriva:** [RHS savjetuje](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers) sakupljanje zelenog materijala od sredine ljeta do rane jeseni, kada je sadržaj hranjiva najviši. Mlade proljetne koprive također se mogu iskoristiti.
+- **Rukavice i škare ili srp:** kopriva žari.
+- **Kamen ili cigla za pritisak:** nije obavezno, ali pomaže ako ste odabrali način B (s vodom), da kopriva ne pluta.
+- **Sito ili cjedilo, lijevak i boce:** za procjeđivanje i spremanje gotove tekućine.
+- **Kanta za zalijevanje i mjerna posuda:** za miješanje s vodom prije zalijevanja.
 
-Berite zdrave biljke bez znakova bolesti i plijesni. Ako želite koprivu i za jelo, mlade vrhove za napitak opisuje [članak o čaju od koprive](https://www.cultivias.com/bilje/caj-od-koprive-berba-susenje-i-priprema/).
+## Berba koprive za gnojivo
+
+<figure class="cv-slika"><img src="/images/articles/kopriva-berba-za-gnojivo.webp" alt="Košara sa svježom koprivom, radne rukavice i škare za berbu" width="430" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Za berbu vam trebaju rukavice, škare i košara</figcaption></figure>
+
+Nosite **rukavice i dugi rukav**. Režite zelene, zdrave dijelove biljke, bez plijesni i znakova bolesti, a izvan svog posjeda tražite dopuštenje vlasnika zemljišta. Što je biljka mlađa, to je u njoj više hranjiva: prema jednom britanskom edukacijskom materijalu najviše dušika imaju koprive rezane u proljeće. Ako koprivu berete i za čaj, mlade vrhove opisuje [članak o čaju od koprive](https://www.cultivias.com/bilje/caj-od-koprive-berba-susenje-i-priprema/).
 
 ## Kako napraviti gnojivo od koprive, od početka do zalijevanja
 
@@ -75,21 +84,19 @@ Postupak ima tri dijela: **1. kopriva u posudi, 2. čekanje, 3. miješanje s vod
 
 ### 1. Kopriva u posudi
 
-Trebaju vam kanta, bačva ili druga posuda s poklopcem, rukavice i škare.
-
-1. **Narežite koprivu.** Uzmite zdrave zelene dijelove, bez znakova bolesti i plijesni.
-2. **Nabijte je u posudu.** [RHS](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers) savjetuje da se svježi materijal čvrsto utisne kako bi stalo što više.
+1. **Narežite koprivu** na komade, da stane više.
+2. **Nabijte je u posudu.** [RHS](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers) savjetuje da se materijal čvrsto utisne kako bi stalo što više. Posudu ne punite do vrha: [Gardening Know How](https://www.gardeningknowhow.com/edible/herbs/nettle/nettle-as-fertilizer.htm) savjetuje da se napuni do tri četvrtine jer se pri vrenju stvara pjena.
 3. **Odlučite o vodi.** Imate dvije mogućnosti:
    - **Način A, bez vode.** Svježa zelena masa sadrži oko 90 % vode, pa prema RHS-u dodatna voda nije potrebna. Tekućina nastaje raspadanjem same biljke.
-   - **Način B, s vodom.** Nalijte vode tek toliko da kopriva bude prekrivena. Tako rade i mnogi drugi recepti, primjerice [Grow Veg](https://www.growveg.co.uk/guides/better-than-miraclegro-make-fertilizer-from-nettles/), a za **osušenu koprivu** to je jedini način.
+   - **Način B, s vodom.** Nalijte vode tek toliko da kopriva bude prekrivena. Tako rade i mnogi drugi recepti, primjerice [Grow Veg](https://www.growveg.co.uk/guides/better-than-miraclegro-make-fertilizer-from-nettles/), a za **osušenu koprivu** to je jedini način. Za orijentaciju, francuski [Promesse de Fleurs](https://www.promessedefleurs.ie/gardening-tips/advicesheet/how-to-make-nettle-fertiliser-tutorial) navodi omjer **1 kg svježe koprive na 10 l vode**, a Sikana isto. Bez vage: kopriva nabijena otprilike do polovice kante (naša procjena).
 
-   Zapišite na posudu koji ste način izabrali, jer o tome ovisi omjer pri zalijevanju.
-4. **Poklopite i ostavite podalje od kuće.** Miris može biti jak.
+   Zapišite na posudu koji ste način izabrali, jer o tome ovisi omjer pri zalijevanju. Kod načina B koprivu pritisnite kamenom ili ciglom da ostane pod vodom.
+4. **Poklopite i ostavite podalje od kuće.** Miris je jak, pa je [Thrive](https://www.thrive.org.uk/get-gardening/making-natural-feeds) savjetuje držati posudu vani.
 
 ### 2. Čekanje i procjeđivanje
 
 - **Jednom tjedno** provjerite posudu.
-- Raspadanje traje [od nekoliko dana do nekoliko tjedana](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers), ovisno o temperaturi. [Moulton College](https://www.moulton.ac.uk/about/latest-news/how-to-make-nettle-tea-fertiliser) navodi tri do četiri tjedna.
+- Raspadanje traje [od nekoliko dana do nekoliko tjedana](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers), ovisno o temperaturi. [Moulton College](https://www.moulton.ac.uk/about/latest-news/how-to-make-nettle-tea-fertiliser) navodi tri do četiri tjedna, a isto spominju i drugi izvori za način B.
 - **Gotovo je** kada se lišće raspalo, a tekućina je **tamna i mutna**.
 - Ako se posuda napuhne, poklopac polako odvijte da izađe plin, pa je ponovno zatvorite.
 - Tekućinu **procijedite** kroz sito ili ispustite na slavinu posude, ulijte u bocu i označite je, na primjer „koncentrat, ne zalijevati čisto“. Ostatak biljne mase stavite na kompost.
@@ -103,9 +110,17 @@ Trebaju vam kanta, bačva ili druga posuda s poklopcem, rukavice i škare.
 
 „Dio“ može biti bilo koja mjera, čaša, decilitar ili litra, samo tekućinu i vodu mjerite istom mjerom. Omjere navodi RHS, a primjeri u decilitrima i litrama naš su izračun. Gotova mješavina treba izgledati poput **slabog čaja**.
 
-Zalijevajte **uz korijen**, kantom za zalijevanje. Prema RHS-u to je prikladno za jednogodišnje cvijeće, biljke u posudama i povrće poput rajčice, a [rajčice u teglama na balkonu](https://www.cultivias.com/povrce/sadnja-rajcica-u-tegle-na-balkonu/) pripadaju upravo toj skupini. Grow Veg savjetuje zalijevanje razrijeđenom tekućinom svakih 1 do 2 tjedna. Starim stablima, grmovima i trajnicama redovita prihrana nije potrebna.
+Zalijevajte **uz korijen**, kantom za zalijevanje. Prema RHS-u to je prikladno za jednogodišnje cvijeće, biljke u posudama i povrće poput rajčice, a [rajčice u teglama na balkonu](https://www.cultivias.com/povrce/sadnja-rajcica-u-tegle-na-balkonu/) pripadaju upravo toj skupini. Grow Veg savjetuje zalijevanje razrijeđenom tekućinom svakih 1 do 2 tjedna. Starim stablima, grmovima i trajnicama redovita prihrana nije potrebna. Thrive upozorava da je bolje dati premalo nego previše gnojiva.
 
 **Ne prskajte gnojivo po listu.** Pitanje je li kopriva dobra za prskanje voća i povrća često se postavlja, ali RHS izričito savjetuje da se domaća gnojiva ne nanose raspršivačem, kako se ne bi udisali mikroorganizmi. Zato koristite kantu za zalijevanje.
+
+## Najčešća pitanja početnika
+
+- **Smrdi li?** Da, i to je normalno. Držite posudu poklopljenu i podalje od kuće.
+- **Zašto se diže pjena?** To je dio vrenja. Zato posudu ne punite do vrha.
+- **Ne događa se ništa, što sad?** Raspadanje traje od nekoliko dana do nekoliko tjedana, a u hladnijem vremenu vjerojatno dulje (naša procjena). Provjeravajte jednom tjedno.
+- **Smijem li zaliti čistom tekućinom?** Ne. Uvijek je razrijedite vodom prema omjeru gore.
+- **Koliko često zalijevati?** Grow Veg savjetuje razrijeđenu tekućinu svakih 1 do 2 tjedna za biljke koje jako troše hranjiva.
 
 ## Čuvanje i miris
 

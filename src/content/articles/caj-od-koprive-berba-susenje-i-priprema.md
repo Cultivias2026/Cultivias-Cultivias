@@ -28,7 +28,7 @@ ukratko:
     - k: Sušenje
       v: "Jedan sloj, 35 do 46 °C, dok ne postanu krhki"
     - k: Doza prema EMA-i (Europskoj agenciji za lijekove)
-      v: "2 do 4 g suhe biljke po jednoj dozi, ukupno 8 do 12 g na dan"
+      v: "2 do 4 žličice grubo usitnjenog suhog lišća ili 2 žličice samljevenog lišća po šalici (otprilike EMA-inih 2 do 4 g)"
     - k: Čuvanje
       v: "Suho lišće u zatvorenoj posudi do 6 mjeseci, u zamrzivaču do godinu dana"
 kalendar:
@@ -66,6 +66,8 @@ Berite na čistom mjestu, daleko od prometnica, prskanih površina i mjesta gdje
 
 ## Kada i kako brati
 
+<figure class="cv-slika"><img src="/images/articles/kopriva-berba-za-caj.webp" alt="Košara s mladim listovima koprive i rukavice za berbu" width="600" height="330" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Mlade listove beremo u rukavicama i stavljamo u košaru</figcaption></figure>
+
 Sveučilište Oregon State u svojem priručniku za divlje jestive biljke savjetuje [berbu rano u proljeće, ujutro, prije cvatnje](https://extension.oregonstate.edu/catalog/em-9373-wild-edibles-stinging-nettle). Nakon cvatnje lišće postaje žilavo i manje ukusno. Za manje gorčine biraju se listovi široki najviše oko 7,6 cm, s biljaka visokih do oko 90 cm.
 
 Praktično:
@@ -84,24 +86,46 @@ Ako se ipak opečete, [RHS savjetuje](https://www.rhs.org.uk/advice/profile?PID=
 
 Osušeno lišće se mrvi i drži u staklenoj posudi. Prema istom priručniku suha se kopriva čuva **do 6 mjeseci** u hermetički zatvorenoj posudi ili **do godinu dana u zamrzivaču**. Isti princip, tanak sloj i niska temperatura, vrijedi kao za [sušenje kamilice](https://www.cultivias.com/bilje/kako-pravilno-osu%C5%A1iti-kamilicu-za-savr%C5%A1en-%C4%8Daj/).
 
+**Naš kućni trik:** potpuno suho lišće možete izblendati u blenderu u fini prah. Koliko ga staviti u šalicu od 2 dl, vidi u dijelu [Kako skuhati čaj](#kućni-trik-samljeveno-lišće): kratka verzija je **2 žličice praha**, a ne jedna mala.
+
 Sušenje je ujedno i način da se riješite žarenja: [PFAF (Plants For A Future, baza podataka o korisnom bilju)](https://pfaf.org/plants/edible-weeds-urtica-dioica-stinging-nettle/) navodi da kuhanje ili temeljito sušenje uklanja žarenje listova, a savjetuje korištenje samo mladog lišća jer starije može djelovati laksativno.
 
 ![Infografika: sušenje koprive za čaj. Lišće se opere, rasporedi u jednom sloju i suši na 35 do 46 °C dok ne postane krhko, a zatim čuva do 6 mjeseci u zatvorenoj staklenci ili do godinu dana u zamrzivaču](/images/articles/infografika-caj-od-koprive-susenje.webp)
 
 ## Kako skuhati čaj
 
-[EMA za koprivin list](https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf) kao biljni čaj navodi **2 do 4 g suhe biljke po jednoj dozi**. Količinu vode ne navodi, pa je ovdje naša polazna točka, ne propis:
+[EMA za koprivin list](https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf) kao biljni čaj navodi **2 do 4 g suhe biljke po jednoj dozi**, što je u kuhinji otprilike 2 do 4 žličice grubo usitnjenog suhog lišća. Količinu vode ne navodi, pa je ovdje naša polazna točka, ne propis:
 
-1. **Odvažite 2 do 4 g** suhog usitnjenog lišća na šalicu.
+1. **Stavite lišće u šalicu.** Ovisno o tome kako je usitnjeno:
+   - **grubo usitnjeno (zdrobljeno rukom) suho lišće:** 2 do 4 žličice, jer je lagano i zauzima puno mjesta;
+   - **samljeveno lišće (naš kućni trik, vidi dolje):** 2 žličice;
+   - **filter vrećica:** jedna do dvije vrećice, prema uputi na kutiji.
+   Mjere su naša okvirna kućna procjena za EMA-inih 2 do 4 g. Ako imate kuhinjsku vagu, jednom odvažite pa zapamtite koliko je to žličica.
 2. **Prelijte s oko 2,5 dl kipuće vode.**
 3. **Poklopite i ostavite oko 10 minuta.** Jačinu podesite prema okusu.
 4. **Procijedite** i pijte toplo ili ohlađeno.
+
+### Naš kućni trik: samljeveno lišće
+
+Potpuno suho lišće možete izblendati u blenderu u fini prah i čuvati ga u zatvorenoj staklenci. Pitanje je koliko ga staviti u šalicu od oko 2 dl. Službenog podatka za domaći prah nema, pa smo usporedili **deklaracije proizvođača praha koprive**:
+
+- Eclectic Institute navodi da [1 žličica praha iznosi 1,5 g](https://hilifevitamins.com/products/eclectic-institute-023363376131).
+- Njemački Greenic navodi da je [1,5 žličice praha 5 g](https://www.violey.com/en/greenic-organic-nettle-drinking-powder_p_43457.html), odnosno oko 3,3 g po žličici.
+- Solful Roots (podrijetlo biljke: Hrvatska) navodi da [1 unca (oko 28 g) čini oko 29,5 žličica](https://reach.dog/shop/solful-roots/products/nettle-leaf-powder), odnosno oko 1 g po žličici.
+
+Raspon je dakle **otprilike 1 do 3 g po ravnoj žličici**, a najčešće oko 1,5 g. Računica (naša, ne propis):
+
+- **1 mala žlica čaja praha** je obično oko 1 do 2 g, što je **ispod EMA-ine donje granice od 2 g**. Za slabiji čaj može poslužiti, ali nije doza kakvu EMA navodi.
+- **2 žličice praha** su otprilike 2 do 4 g (najčešće oko 3 g), pa **spadaju u EMA-in raspon od 2 do 4 g po šalici**. To preporučujemo.
+- **1 velika (jušna) žlica** drži otprilike tri žličice, dakle oko 3 do 6 g, a najčešće oko 4,5 g. To je **na gornjoj granici ili iznad nje**, pa je ne preporučujemo.
+
+Prah se ne slegne u potpunosti pa će čaj biti mutniji i gušći. Ostavite ga da odstoji nekoliko minuta ili ga procijedite kroz fino sito. Jednom odvažite svoj prah na vagi jer težina ovisi o tome koliko je fino samljeven.
 
 Za svježe vrhove izvori ne daju provjeren omjer. Svježe vrhove ne dirajte golim rukama dok ih ne prelijete kipućom vodom ili skuhate: kuhanje, prema PFAF-u, uklanja žarenje.
 
 ## Koliko čaja od koprive je razumno
 
-Pitanje koliko se čaja od koprive smije piti ima donekle službeni odgovor. EMA za tradicionalne biljne pripravke navodi **3 do 6 doza na dan**, odnosno ukupno **8 do 12 g suhe biljke dnevno**. To je raspon za registrirane biljne pripravke, a za domaći čaj nema posebnog službenog ograničenja. Mi predlažemo početi s jednom šalicom dnevno.
+Pitanje koliko se čaja od koprive smije piti ima donekle službeni odgovor. EMA za tradicionalne biljne pripravke navodi **3 do 6 doza na dan**, odnosno **3 do 6 šalica čaja** (ukupno 8 do 12 g suhe biljke dnevno). To je raspon za registrirane biljne pripravke, a za domaći čaj nema posebnog službenog ograničenja. Mi predlažemo početi s jednom šalicom dnevno.
 
 Prema istom dokumentu:
 

@@ -58,6 +58,8 @@ Naziv **kopriva** nosi tri potpuno različite biljke: **pravu koprivu (*Urtica*)
 
 ## Prava kopriva: biljka koja žari
 
+<figure class="cv-slika"><img src="/images/articles/kopriva-vrsta-velika.webp" alt="Velika kopriva (Urtica dioica) u tegli: nazubljeni, šiljasti listovi u nasuprotnim parovima" width="365" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Prava (velika) kopriva, <i>Urtica dioica</i>: nazubljeni listovi, žari</figcaption></figure>
+
 Velika kopriva, *Urtica dioica*, višegodišnja je biljka. Prema [Kraljevskom hortikulturnom društvu (RHS)](https://www.rhs.org.uk/advice/profile?PID=714) ima puzave stabljike i rašireno korijenje, uspravne izdanke koji u plodnom tlu dosežu oko 2 m, ovalne listove sa šiljatim vrhom i nazubljenim rubom, duge oko 8 cm, u nasuprotnim parovima. Cvjetovi su viseći, poput rese, a pojavljuju se od kasnog proljeća do rane jeseni. Mala kopriva (*Urtica urens*) je jednogodišnja, obično niža od 60 cm, s listovima oko 4 cm.
 
 Žarenje potječe od sitnih dlačica. [Oregon State](https://extension.oregonstate.edu/catalog/em-9373-wild-edibles-stinging-nettle) navodi da mogu izazvati žarenje koje traje satima ili mjehuriće, a da se kopriva prije jela mora osušiti ili blanširati.
@@ -70,6 +72,8 @@ Ako vam raste u vrtu, od nje možete napraviti [čaj od koprive](https://www.cul
 
 ## Mrtva kopriva: nalikuje, ali ne žari
 
+<figure class="cv-slika"><img src="/images/articles/kopriva-vrsta-mrtva.webp" alt="Crvena mrtva kopriva (Lamium purpureum) s ljubičastim cvjetovima u tegli" width="330" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Mrtva kopriva, <i>Lamium purpureum</i>: ljubičasti cvjetovi, ne žari</figcaption></figure>
+
 Mrtva kopriva je rod *Lamium* u porodici usnatica (*Lamiaceae*), u kojoj su i menta i kadulja. Prema [savjetodavnoj službi Sveučilišta Sjeverne Karoline (NC State Extension)](https://plants.ces.ncsu.edu/plants/lamium-purpureum) naziv „mrtva“ odnosi se na sličnost lista s listom koprive, uz razliku da nema žarećih dlačica pa je „mrtva“. Raste uz ceste, na livadama, u vrtovima i na travnjacima.
 
 - **Crvena ili ljubičasta mrtva kopriva** (*Lamium purpureum*) opisuje se kao korovna zimska jednogodišnja biljka, često se miješa s vrstom *Lamium amplexicaule*.
@@ -80,6 +84,8 @@ Prema [priručniku Njujorškog botaničkog vrta (NYBG)](https://www.nybg.org/con
 Mrtvu koprivu nemojte miješati s pravom kad pripremate čaj ili gnojivo. Naši članci o tome odnose se samo na rod *Urtica*.
 
 ## Ukrasna kopriva: koleus u tegli i na balkonu
+
+<figure class="cv-slika"><img src="/images/articles/kopriva-vrsta-ukrasna.webp" alt="Koleus, ukrasna kopriva, s crveno-zelenim šarenim listovima u tegli" width="340" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Ukrasna kopriva, koleus: šareno lišće, za teglu i balkon</figcaption></figure>
 
 Ukrasna kopriva je **koleus**. [RHS](https://www.rhs.org.uk/plants/132520/wd/details) ga vodi kao *Coleus scutellarioides* i navodi „painted nettle“, odnosno „oslikana kopriva“, kao uobičajeni naziv. Latinsko ime nekoliko se puta mijenjalo, pa ga u rasadnicima nalazite i kao *Plectranthus scutellarioides* ili *Solenostemon scutellarioides*. Naraste 0,5 do 1 m.
 
