@@ -58,7 +58,7 @@ Naziv **kopriva** nosi tri potpuno različite biljke: **pravu koprivu (*Urtica*)
 
 ## Prava kopriva: biljka koja žari
 
-<figure class="cv-slika"><img src="/images/articles/kopriva-vrsta-velika.webp" alt="Velika kopriva (Urtica dioica) u tegli: nazubljeni, šiljasti listovi u nasuprotnim parovima" width="365" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Prava (velika) kopriva, <i>Urtica dioica</i>: nazubljeni listovi, žari</figcaption></figure>
+<figure class="cv-slika"><img src="/images/articles/kopriva-zivo-prava-izbliza.webp" alt="Prava kopriva izbliza: nazubljeni listovi i žarne dlačice na stabljici" width="640" height="480" loading="lazy" decoding="async"><figcaption>Prava kopriva, <i>Urtica dioica</i>: nazubljeni listovi i žarne dlačice</figcaption></figure>
 
 Velika kopriva, *Urtica dioica*, višegodišnja je biljka. Prema [Kraljevskom hortikulturnom društvu (RHS)](https://www.rhs.org.uk/advice/profile?PID=714) ima puzave stabljike i rašireno korijenje, uspravne izdanke koji u plodnom tlu dosežu oko 2 m, ovalne listove sa šiljatim vrhom i nazubljenim rubom, duge oko 8 cm, u nasuprotnim parovima. Cvjetovi su viseći, poput rese, a pojavljuju se od kasnog proljeća do rane jeseni. Mala kopriva (*Urtica urens*) je jednogodišnja, obično niža od 60 cm, s listovima oko 4 cm.
 

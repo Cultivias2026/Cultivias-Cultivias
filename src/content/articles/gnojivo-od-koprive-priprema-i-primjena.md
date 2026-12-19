@@ -70,7 +70,7 @@ Riječ je o domaćem tekućem gnojivu. [Kraljevsko hortikulturno društvo (RHS)]
 
 ## Berba koprive za gnojivo
 
-<figure class="cv-slika"><img src="/images/articles/kopriva-berba-za-gnojivo.webp" alt="Košara sa svježom koprivom, radne rukavice i škare za berbu" width="430" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Za berbu vam trebaju rukavice, škare i košara</figcaption></figure>
+<figure class="cv-slika"><img src="/images/articles/kopriva-zivo-mlada.webp" alt="Mlada kopriva u prirodi, gust sastoj koji se reže za gnojivo" width="640" height="480" loading="lazy" decoding="async"><figcaption>Koprivu za gnojivo režemo u rukavicama, dok je zelena i zdrava</figcaption></figure>
 
 Nosite **rukavice i dugi rukav**. Režite zelene, zdrave dijelove biljke, bez plijesni i znakova bolesti, a izvan svog posjeda tražite dopuštenje vlasnika zemljišta. Što je biljka mlađa, to je u njoj više hranjiva: prema jednom britanskom edukacijskom materijalu najviše dušika imaju koprive rezane u proljeće. Ako koprivu berete i za čaj, mlade vrhove opisuje [članak o čaju od koprive](https://www.cultivias.com/bilje/caj-od-koprive-berba-susenje-i-priprema/).
 

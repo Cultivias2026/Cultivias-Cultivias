@@ -66,7 +66,7 @@ Berite na čistom mjestu, daleko od prometnica, prskanih površina i mjesta gdje
 
 ## Kada i kako brati
 
-<figure class="cv-slika"><img src="/images/articles/kopriva-berba-za-caj.webp" alt="Košara s mladim listovima koprive i rukavice za berbu" width="600" height="330" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Mlade listove beremo u rukavicama i stavljamo u košaru</figcaption></figure>
+<figure class="cv-slika"><img src="/images/articles/kopriva-zivo-berba-listovi.webp" alt="Mladi listovi koprive u gustom sastoju, spremni za berbu" width="640" height="480" loading="lazy" decoding="async"><figcaption>Mlade, svježe listove beremo u rukavicama</figcaption></figure>
 
 Sveučilište Oregon State u svojem priručniku za divlje jestive biljke savjetuje [berbu rano u proljeće, ujutro, prije cvatnje](https://extension.oregonstate.edu/catalog/em-9373-wild-edibles-stinging-nettle). Nakon cvatnje lišće postaje žilavo i manje ukusno. Za manje gorčine biraju se listovi široki najviše oko 7,6 cm, s biljaka visokih do oko 90 cm.
 
