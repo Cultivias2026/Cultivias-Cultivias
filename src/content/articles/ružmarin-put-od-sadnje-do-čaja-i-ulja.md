@@ -9,7 +9,7 @@ perex: >-
   Ova mediteranska biljka, poznata po svom intenzivnom mirisu i igličastim listovima, ima bogatu povijest koja seže tisućama godina unatrag.
 readTime: 10
 publishedAt: 2026-01-17
-updatedAt: 2026-11-23
+updatedAt: 2026-12-19
 expert_reviewed: false
 featured: true
 editors_pick: true
@@ -169,6 +169,20 @@ Presađuje se u proljeće. Biljku pažljivo izvadite iz stare tegle, lagano otre
 
 ![Infografika: ružmarin u vrtu i tegli – 6 do 8 sati izravnog sunca, rijetko zalijevanje tek kad se zemlja osuši, orezivanje najviše trećine grma nakon cvatnje, reznice od 10 do 15 cm u kasno proljeće ili rano ljeto i poludrvenaste u kasno ljeto, uz upozorenje da se ne sadi u tlo koje zadržava vodu, ne reže u staro drvo i ne orezuje jače 6 do 8 tjedana prije mraza](/images/articles/infografika-ruzmarin-uzgoj.webp)
 
+### Ružmarin u tegli: posuda, zemlja i zimovanje
+
+Ružmarin je u tegli često i sretniji nego u vrtu, jer u njoj sami određujete koliko će zemlja biti propusna. Uvjeti su jednostavni:
+
+- **Veličina posude:** Kraljevsko hortikulturno društvo (Royal Horticultural Society, RHS) savjetuje teglu široku i duboku najmanje 30 cm, s mnogo otvora za odvod vode na dnu. Tegla nikad ne smije stajati u vodi, pa podložak ispraznite odmah nakon zalijevanja.
+- **Zemlja:** RHS preporučuje kompost na bazi zemlje (ne samo treset) s dodatkom do 25 % vrtnog šljunka ili krupnog pijeska radi odvodnje, na sunčanom mjestu. Takva smjesa brže se suši, što ružmarinu odgovara.
+- **Zalijevanje:** RHS upozorava da se kompost u posudama za vrućih i sunčanih dana brzo suši, ali da nikad ne smije biti natopljen. Sveučilište Wisconsin navodi da je prekomjerno zalijevanje najčešći uzrok propadanja ružmarina u posudi, uz truljenje korijena i plijesan (botritis). Zato prije svakog zalijevanja prstom provjerite je li zemlja suha na dodir.
+- **Hranjenje:** Biljci koja je u istoj posudi dulje od godinu dana RHS savjetuje malo gnojiva u granulama u kasno proljeće ili rano ljeto. Wisconsin dodaje da previše gnojiva smanjuje cvatnju i miris.
+- **Malo tijesna tegla:** prema Sveučilištu Wisconsin, blago stisnuti korijen potiče cvatnju, pa ružmarin ne treba presađivati prečesto. Mlade biljke pinciranjem (štipanjem) vršaka držite zbijenima.
+
+**Zimi** je tegla ranjivija od biljke u zemlji. RHS navodi da kod dugotrajne hladnoće u posudi mogu zamrznuti i kompost i korijen. Preporučuje grupirati tegle uz zid kuće, omotati ih dekom ili plastičnom folijom s mjehurićima ili ih premjestiti u stakleni vrt, trijem ili zaklonjeni kut. Za jake hladnoće biljku prekrijte flisom, jutom ili starim plahtom. Ako su zime kišne, tegle sklonite pod strehu, jer hladan i mokar kompost uzrokuje truljenje korijena.
+
+U područjima gdje ružmarin ne preživi zimu na otvorenom, Sveučilište Wisconsin savjetuje da ga prije prvog jesenskog mraza unesete u kuću. Na prozoru izabranom za zimovanje potrebna mu je što jača svjetlost i malo zalijevanja. Koliko vaš kraj to traži, ovisi o lokalnoj klimi: hladniji kontinentalni krajevi Hrvatske vjerojatno traže unošenje tegle (naša procjena), dok se uz more tegle obično mogu ostaviti vani uz zaštitu od kiše.
+
 ## Razmnožavanje ružmarina od ružmarina
 
 Jedan od najlakših i najbržih načina razmnožavanja ružmarina su reznice, odnosno odrezani vršci grančica. Tako od jedne biljke dobivate više novih sadnica, za sebe ili za poklon.
@@ -234,4 +248,5 @@ U vrtu ružmarin privlači pčele i druge kukce oprašivače. Dobro podnosi suš
 - Američki Centar za kontrolu i prevenciju bolesti (CDC) – [Sprječavanje uboda komaraca (Preventing Mosquito Bites)](https://www.cdc.gov/mosquitoes/prevention/index.html)
 - Kanadsko Ministarstvo zdravstva (Health Canada) – [Savjeti za sigurnost hrane: povrće i bilje u ulju (Food safety tips for vegetables and herbs in oil)](https://www.canada.ca/en/health-canada/services/food-safety-fruits-vegetables/food-safety-tips-vegetables-herbs-oil.html)
 - Kraljevsko hortikulturno društvo (RHS) – [Kako uzgojiti ružmarin (How to Grow Rosemary)](https://www.rhs.org.uk/herbs/rosemary/grow-your-own)
+- Sveučilište Wisconsin, Odjel za hortikulturu – [Ružmarin (Rosemary, Rosmarinus officinalis)](https://hort.extension.wisc.edu/articles/rosemary-rosemarinus-officinalis/)
 - Američko društvo za zaštitu životinja (ASPCA) – [Ružmarin: neotrovan za pse, mačke i konje (Rosemary)](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/rosemary)
