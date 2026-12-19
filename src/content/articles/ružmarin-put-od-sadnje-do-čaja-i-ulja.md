@@ -138,12 +138,9 @@ Eterično ulje nikad ne nanosite nerazrijeđeno na kožu, nego ga uvijek pomije�
 
 ## Može li ružmarin pomoći kosi?
 
-Ulje ružmarina posljednjih je godina popularno kao sredstvo protiv ispadanja kose. Pretpostavlja se da poboljšava prokrvljenost vlasišta, pa do korijena dlaka (folikula) dolazi više kisika i hranjivih tvari, no taj mehanizam nije dokazan.
+Ulje ružmarina posljednjih je godina popularno kao sredstvo protiv ispadanja kose. Pretpostavlja se da poboljšava prokrvljenost vlasišta, no taj mehanizam nije dokazan. Najčešće se navodi [iransko ispitivanje](https://pubmed.ncbi.nlm.nih.gov/25842469/) iz 2015. na 100 osoba, u kojem se nakon šest mjeseci broj dlaka povećao i uz ulje ružmarina i uz minoksidil od 2 %, bez razlike među njima. Riječ je o jednom ispitivanju bez skupine s placebom.
 
-Najčešće se navodi [iransko ispitivanje](https://pubmed.ncbi.nlm.nih.gov/25842469/) iz 2015. godine na 100 osoba s androgenom alopecijom, nasljednim ispadanjem kose. Polovica je šest mjeseci koristila ulje ružmarina, a polovica minoksidil od 2 %, lijek protiv ispadanja kose. Nakon tri mjeseca broj dlaka nije se promijenio ni u jednoj skupini, a nakon šest mjeseci povećao se u obje, bez razlike među njima. Svrbež vlasišta bio je češći uz minoksidil.
-
-Riječ je o jednom ispitivanju bez skupine koja je dobivala placebo, pa se ne zna koliko bi se kosa oporavila i bez terapije. Ako vam kosa naglo ili pojačano ispada, javite se dermatologu, jer uzrok može biti i bolest ili manjak željeza.
-
+Cijeli pregled istraživanja, uključujući noviji pregled i kritike, pročitajte u članku [ružmarin za kosu: što kažu istraživanja](https://www.cultivias.com/bilje/ruzmarin-za-kosu-sto-kazu-istrazivanja/). Ako vam kosa naglo ili pojačano ispada, javite se dermatologu, jer uzrok može biti i bolest ili manjak željeza.
 
 ## Mjere opreza
 
@@ -225,7 +222,7 @@ Drugi mogući uzrok je nedostatak hranjivih tvari, osobito željeza, koji se obi
 
 Puzajući ružmarin (*Salvia rosmarinus* Prostratus Group, ranije *Rosmarinus officinalis* 'Prostratus') skupina je sorti čije grane ne rastu uspravno, nego se šire vodoravno i stvaraju gust, mirisan pokrivač. Poznat je i kao viseći ružmarin.
 
-Zbog grana koje se spuštaju dobar je izbor za viseće tegle, za pokrivanje tla na padinama i za prelijevanje preko rubova zidova i velikih posuda, slično kao puzava [majčina dušica](https://www.cultivias.com/bilje/majcina-dusica-sastav-uzgoj-i-upotreba/). Uvjeti uzgoja isti su kao kod uspravnih sorti: puno sunca i dobra drenaža.
+Zbog grana koje se spuštaju dobar je izbor za viseće tegle, za pokrivanje tla na padinama i za prelijevanje preko rubova zidova i velikih posuda, slično kao puzava [majčina dušica](https://www.cultivias.com/bilje/majcina-dusica-sastav-uzgoj-i-upotreba/). Uvjeti uzgoja isti su kao kod uspravnih sorti: puno sunca i dobra drenaža. Sorte, razmake i zimovanje opisujemo u članku [puzajući ružmarin: sorte, sadnja i njega](https://www.cultivias.com/bilje/puzajuci-ruzmarin-sadnja-njega-i-zimovanje/).
 
 Listovi i cvjetovi puzajućeg ružmarina također su jestivi. Zbog otpornosti i malo potrebnog održavanja sve se češće sadi u uređenju vrtova i javnih površina.
 

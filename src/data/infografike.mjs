@@ -107,6 +107,20 @@ export const INFOGRAFIKE = {
       ['poruka', 'Nemojte:', 'Ne jedite sirove ni nezrele bobice. Zamrzavanje i sušenje ne zamjenjuju kuhanje.', 'ne'],
     ],
   },
+  'bosiljak-uzgoj': {
+    t: 'Bosiljak: uzgoj i zalijevanje', s: 'Toplina, dovoljno velika posuda i zalijevanje ujutro', izvori: 'RHS, Sveučilište Maryland, UF/IFAS',
+    b: [
+      ['brojke', [
+        ['Toplina', 'iznad 10 °C', 'noću; ispod toga lišće tamni i vene'],
+        ['Posuda', '20 cm', 'najmanje široka i duboka, biljke 10 cm razmaka'],
+        ['Zalijevanje', 'ujutro', 'uz zemlju, bez kvašenja listova'],
+      ]],
+      ['popisi', [
+        ['Njega', 'da', ['štipati vršne izdanke da biljka bude gusta', 'cvjetne stabljike ukloniti čim se pojave', 'zemlju držati ravnomjerno vlažnom', 'supermarketski bosiljak razdvojiti i presaditi']],
+        ['Ne', 'ne', ['ne držati ga na hladnom i propuhu', 'ne ostavljati mokar korijen preko noći', 'ne gnojiti gnojivom za rajčice, potiče cvatnju', 'oboljele biljke ne ostavljati u zemlji']],
+      ]],
+    ],
+  },
   'caj-od-koprive-susenje': {
     t: 'Sušenje koprive za čaj', s: 'Tanak sloj, niska temperatura, krhko lišće', izvori: 'Oregon State University, PFAF (Plants For A Future)',
     b: [
@@ -427,6 +441,20 @@ export const INFOGRAFIKE = {
         ['Džem od kupina', '20 g namaza', '50 kcal', 250, '≈ 250'],
       ]],
       ['poruka', '10 g liofiliziranih kupina ima polovicu kalorija 150 g svježih.', 'Džem i liofilizirane kupine: primjeri proizvoda, ne svako pakiranje.'],
+    ],
+  },
+  'lavanda-sadnja': {
+    t: 'Lavanda: sadnja i njega', s: 'Sunce, propusno tlo i orezivanje jednom godišnje', izvori: 'RHS, Gardens Illustrated, ASPCA',
+    b: [
+      ['brojke', [
+        ['Sadnja', 'travanj–svibanj', 'nikad zimi; na teškoj zemlji humak visok 20 do 30 cm'],
+        ['Razmak', '30–90 cm', '90 cm u skupini, 30 do 45 cm kao živica'],
+        ['Tegla', '30–40 cm', 'promjera, s velikim otvorima na dnu'],
+      ]],
+      ['popisi', [
+        ['Njega', 'da', ['puno sunca i propusno, siromašno tlo', 'prve sezone redovito zalijevati, uz podnožje', 'orezati jednom godišnje u kasno ljeto, odmah nakon cvatnje', 'tegle zimi zaštititi od kiše']],
+        ['Ne', 'ne', ['ne saditi zimi', 'ne gnojiti i ne držati mokar korijen', 'ne rezati u staro drvo bez listova', 'ne dopustiti ljubimcima da je jedu, otrovna je za pse i mačke']],
+      ]],
     ],
   },
   'majcina-dusica-caj': {
