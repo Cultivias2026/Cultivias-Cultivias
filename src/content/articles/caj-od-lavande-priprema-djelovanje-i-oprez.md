@@ -11,10 +11,14 @@ featured: false
 editors_pick: false
 tags:
   - lavanda
-  - čaj
+  - cajevi
+  - zdravlje
 metaTitle: "Čaj od lavande: priprema, doza, djelovanje i mjere opreza"
 metaDescription: "Kako pripremiti čaj od lavande, koliko cvjetova uzeti, što o njemu kažu EMA i istraživanja te tko ga ne bi smio piti: trudnice, dojilje i djeca do 12 godina."
 noindex: false
+sljedece:
+  slug: berba-i-susenje-lavande-kada-rezati-i-kako-sacuvati-miris
+  tekst: Za čaj je važno kad je i kako ubrana i osušena. Pročitajte kako sačuvati cvjetove.
 ukratko:
   naslov: Čaj od lavande ukratko
   stavke:

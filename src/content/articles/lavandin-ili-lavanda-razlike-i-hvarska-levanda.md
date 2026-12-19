@@ -11,10 +11,13 @@ featured: false
 editors_pick: false
 tags:
   - lavanda
-  - lavandin
+  - uzgoj
 metaTitle: "Lavandin ili lavanda: razlike, miris, uzgoj i hvarska levanda"
 metaDescription: "Što je lavandin, po čemu se razlikuje od prave lavande, zašto je hvarska lavanda zapravo lavandin i koju sadnicu odabrati za vrt, tegle ili kuhinju."
 noindex: false
+sljedece:
+  slug: lavanda-kada-saditi-uzgoj-u-vrtu-i-tegli
+  tekst: Kad znate koju lavandu imate ili želite, pročitajte kada je saditi i kako je njegovati u vrtu i tegli.
 ukratko:
   naslov: Lavandin i lavanda ukratko
   stavke:
@@ -35,6 +38,12 @@ ukratko:
   izvori:
     - "[Ashridge Trees, razlika između engleske, nizozemske i francuske lavande](https://www.ashridgetrees.co.uk/blogs/garden-plants/difference-english-dutch-french-lavender)"
     - "[Agronomy 2022, lavandin s otoka Hvara](https://www.mdpi.com/2073-4395/12/8/1864/xml)"
+kalendar:
+  redovi:
+    - radnja: Cvatnja lavandina
+      vrsta: cvatnja
+      mjeseci: [7, 8]
+      opis: vrhunac je u srpnju i kolovozu; engleska lavanda cvate 2–4 tjedna ranije
 oprez:
   stavke:
     - "Lavanda je prema ASPCA otrovna za pse, mačke i konje, a to vrijedi i za lavandin."

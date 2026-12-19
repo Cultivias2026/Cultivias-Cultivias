@@ -10,11 +10,14 @@ expert_reviewed: false
 featured: false
 editors_pick: false
 tags:
-  - ružmarin
+  - ruzmarin
   - uzgoj
 metaTitle: "Puzajući ružmarin: sorte, sadnja, njega i zimovanje"
 metaDescription: "Puzajući (viseći) ružmarin: koje sorte postoje, koliko naraste, kako ga saditi uz zid ili u viseću teglu i koliko je otporan na zimu. Savjeti prema RHS-u."
 noindex: false
+sljedece:
+  slug: ružmarin-put-od-sadnje-do-čaja-i-ulja
+  tekst: Sve o uzgoju ružmarina, od sadnje i tegle do čaja i ulja, u našem velikom vodiču.
 ukratko:
   naslov: Puzajući ružmarin ukratko
   stavke:
@@ -35,6 +38,12 @@ ukratko:
   izvori:
     - "[RHS, Prostrata Group](https://www.rhs.org.uk/plants/386334/salvia-rosmarinus-prostrata-group-ro/details)"
     - "[RHS, ‘Jackman’s Prostrate’](https://www.rhs.org.uk/plants/386336/salvia-rosmarinus-prostrata-group-jackmans-prostrate-ro/details)"
+kalendar:
+  redovi:
+    - radnja: Reznice (poluzrele)
+      vrsta: sadnja
+      mjeseci: [6, 7, 8]
+      opis: u ljeto, prema RHS-u
 oprez:
   stavke:
     - "RHS za sortu ‘Rampant Boule’ navodi da može izazvati alergijsku reakciju kože i savjetuje rukavice pri rukovanju."

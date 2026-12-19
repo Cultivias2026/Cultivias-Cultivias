@@ -113,9 +113,15 @@ export const TAGS: Record<string, TagDef> = {
   },
   ruzmarin: {
     hash: 'ružmarin', name: 'Ružmarin', group: 'biljka',
-    metaTitle: 'Ružmarin: sadnja, čaj i ulje',
-    metaDescription: 'Članci o ružmarinu: sadnja i uzgoj, priprema čaja i ulja s ružmarinom, sastav te mjere opreza za djecu, trudnice i kod epilepsije.',
-    intro: 'Ružmarin je zimzeleni mediteranski grm koji uz sunce i propusno tlo godinama raste u vrtu ili tegli. Ovdje su naši članci o sadnji, čaju i ulju od ružmarina te mjerama opreza.',
+    metaTitle: 'Ružmarin: sadnja, puzajući ružmarin, čaj, ulje i kosa',
+    metaDescription: 'Članci o ružmarinu: sadnja i uzgoj, puzajući ružmarin, priprema čaja i ulja, što istraživanja kažu o ružmarinu za kosu te mjere opreza.',
+    intro: 'Ružmarin je zimzeleni mediteranski grm koji uz sunce i propusno tlo godinama raste u vrtu ili tegli. Ovdje su naši članci o sadnji i puzajućem ružmarinu, čaju i ulju te o tome što istraživanja kažu o ružmarinu za kosu, uz mjere opreza.',
+  },
+  lavanda: {
+    hash: 'lavanda', name: 'Lavanda', group: 'biljka',
+    metaTitle: 'Lavanda: sadnja, berba, lavandin i čaj od lavande',
+    metaDescription: 'Članci o lavandi: kada saditi, uzgoj u vrtu i tegli, berba i sušenje, razlika između lavande i lavandina te čaj od lavande i mjere opreza.',
+    intro: 'Lavanda je mirisna mediteranska biljka koja voli sunce i propusno tlo, a uspijeva i u tegli. Ovdje su naši članci o sadnji i njezi, berbi i sušenju, razlici između prave lavande i lavandina (uključujući hvarsku levandu) te o čaju od lavande i mjerama opreza.',
   },
   kupina: {
     hash: 'kupina', name: 'Kupina', group: 'biljka',

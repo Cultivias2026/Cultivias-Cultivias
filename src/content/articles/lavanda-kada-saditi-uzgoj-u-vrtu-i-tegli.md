@@ -15,6 +15,9 @@ tags:
 metaTitle: "Lavanda: kada saditi, uzgoj u vrtu i tegli, orezivanje"
 metaDescription: "Kada saditi lavandu, na kojem razmaku, kako je uzgajati u tegli, zalijevati i orezivati te zašto joj škodi mokro tlo. Savjeti prema Kraljevskom hortikulturnom društvu."
 noindex: false
+sljedece:
+  slug: berba-i-susenje-lavande-kada-rezati-i-kako-sacuvati-miris
+  tekst: Lavanda je procvjetala? Pročitajte kada je rezati i kako je osušiti da sačuva miris.
 ukratko:
   naslov: Lavanda ukratko
   stavke:

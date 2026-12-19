@@ -11,10 +11,13 @@ featured: false
 editors_pick: false
 tags:
   - lavanda
-  - sušenje bilja
+  - uzgoj
 metaTitle: "Berba i sušenje lavande: kada rezati, kako sušiti i čuvati"
 metaDescription: "Kada brati lavandu za sušenje, koliko pupova treba biti otvoreno, kako vezati i sušiti kitice te kako ih spremiti. Zašto se savjeti razilaze i što odabrati."
 noindex: false
+sljedece:
+  slug: caj-od-lavande-priprema-djelovanje-i-oprez
+  tekst: Osušenu lavandu možete i skuhati. Pogledajte što o čaju od lavande kažu izvori i kada je potreban oprez.
 ukratko:
   naslov: Berba i sušenje lavande ukratko
   stavke:

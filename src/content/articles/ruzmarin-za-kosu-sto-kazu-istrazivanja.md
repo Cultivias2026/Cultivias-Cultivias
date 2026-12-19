@@ -10,11 +10,14 @@ expert_reviewed: false
 featured: false
 editors_pick: false
 tags:
-  - ružmarin
-  - kosa
+  - ruzmarin
+  - zdravlje
 metaTitle: "Ružmarin za kosu: djeluje li ulje ružmarina protiv ispadanja kose"
 metaDescription: "Što kažu istraživanja o ulju ružmarina i ispadanju kose: iransko ispitivanje s minoksidilom, noviji pregledni radovi, ograničenja i mjere opreza."
 noindex: false
+sljedece:
+  slug: ružmarin-put-od-sadnje-do-čaja-i-ulja
+  tekst: Uzgajate li ružmarin sami, pročitajte sve o sadnji, njezi, čaju i ulju te o mjerama opreza.
 ukratko:
   naslov: Ružmarin za kosu ukratko
   stavke:
