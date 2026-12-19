@@ -2,7 +2,8 @@
 title: "Gnojivo od koprive: kako ga napraviti, razrijediti i koristiti"
 category: bilje
 author: redakcija
-image: /images/placeholder-hero.jpg
+image: /images/articles/gnojivo-od-koprive-priprema-i-primjena.webp
+imageAI: true
 perex: "Gnojivo od koprive radi se od svježe koprive u zatvorenoj posudi, a razrjeđuje se 1 : 20 i lijeva uz korijen. Saznajte kako ga pripremiti, koliko traje vrenje i zašto se ne prska po listu."
 readTime: 5
 publishedAt: 2026-12-28

@@ -2,7 +2,8 @@
 title: "Čaj od koprive: kada brati, kako osušiti i skuhati"
 category: bilje
 author: redakcija
-image: /images/placeholder-hero.jpg
+image: /images/articles/caj-od-koprive-berba-susenje-i-priprema.webp
+imageAI: true
 perex: "Za čaj od koprive beru se mladi listovi velike koprive u proljeće, prije cvatnje, a suše se na 35 do 46 °C. Saznajte kako brati bez opeklina, osušiti, skuhati i koliko čaja je razumno piti."
 readTime: 6
 publishedAt: 2026-12-26

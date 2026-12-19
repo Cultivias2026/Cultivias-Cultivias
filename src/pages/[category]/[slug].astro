@@ -206,7 +206,7 @@ import '../../styles/infografike.css';
 >
   <div class="cv-traka" id="citanje-traka" aria-hidden="true"><span></span></div>
 
-  <div class="w-full bg-white" style="max-height: 520px; overflow: hidden; min-height: 200px;">
+  <div class="w-full bg-white relative" style="max-height: 520px; overflow: hidden; min-height: 200px;">
     <img
       id="article-hero-img"
       src={article.data.image}
@@ -219,6 +219,12 @@ import '../../styles/infografike.css';
       data-pagefind-meta="image[src]"
       onerror="this.onerror=null;this.style.opacity='0'"
     />
+    {article.data.imageAI && (
+      <p class="cv-ai-oznaka" role="note">
+        <span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span>
+        <span>Ilustracija je generirana umjetnom inteligencijom</span>
+      </p>
+    )}
   </div>
 
   <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3" aria-label="Navigacijska staza">

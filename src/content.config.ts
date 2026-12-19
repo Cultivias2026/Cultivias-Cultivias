@@ -37,6 +37,8 @@ const articlesCollection = defineCollection({
     readTime: z.number(),
     perex: z.string(),
     image: z.string(),
+    // Naslovna slika je generirana umjetnom inteligencijom: na njoj se prikazuje oznaka "AI" i kratki tekst.
+    imageAI: z.boolean().default(false),
     tags: z.array(z.string()).default([]),
     related_articles: z.array(z.string()).default([]),
     featured: z.boolean().default(false),

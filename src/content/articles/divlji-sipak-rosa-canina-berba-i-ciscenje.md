@@ -2,7 +2,8 @@
 title: "Divlji šipak: kako prepoznati pasju ružu, kada brati plodove i kako ih očistiti"
 category: bilje
 author: redakcija
-image: /images/placeholder-hero.jpg
+image: /images/articles/divlji-sipak-rosa-canina-berba-i-ciscenje.webp
+imageAI: true
 perex: "Divlji šipak ili pasja ruža (Rosa canina) raste uz živice i rubove šuma, a plodovi zriju od rujna do studenoga. Saznajte kako ga prepoznati, kako brati, očistiti od dlačica i posaditi u vrtu."
 readTime: 6
 publishedAt: 2026-12-22
