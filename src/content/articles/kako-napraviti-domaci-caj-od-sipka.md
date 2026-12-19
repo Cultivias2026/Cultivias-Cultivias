@@ -24,9 +24,9 @@ ukratko:
     - k: Berba
       v: "Plodovi crveni i čvrsti, od rujna do studenoga"
     - k: Sušenje
-      v: "Cijeli ili prepolovljeni, u tankom sloju, na najviše 50 °C"
+      v: "Cijeli ili prepolovljeni, u tankom sloju, na najviše 50 °C; brže uz toplu peć ili u pećnici"
     - k: Količina
-      v: "1 žličica usitnjenih suhih plodova na 2 dl kipuće vode"
+      v: "1 žličica usitnjenih suhih plodova na 2 dl kipuće vode; samljeveno u blenderu manje, uz obavezno cijeđenje"
     - k: Stajanje
       v: "Poklopljeno, 5 minuta ili dok se ne ohladi"
     - k: Cijeđenje
@@ -80,6 +80,15 @@ Plodove operite hladnom vodom, otresite i odrežite ostatke peteljke i čaške. 
 
 Plodove složite u **jednom tankom sloju** na rešetku sušilice ili na čistu mrežu. Sušite na **najviše 50 °C**, u sušilici ili tradicionalno na suncu. Sušenje je gotovo kada su plodovi tvrdi i lomljivi, bez ikakve mekoće. Isto načelo kao kod [sušenja kamilice](https://www.cultivias.com/bilje/kako-pravilno-osu%C5%A1iti-kamilicu-za-savr%C5%A1en-%C4%8Daj/) vrijedi i ovdje: tanak sloj i dobar protok zraka.
 
+### Kako ubrzati sušenje kod kuće
+
+Sušenje šipka zna potrajati, osobito cijelih plodova. Dva načina koja se u kući koriste:
+
+- **Uz peć na drva (naš kućni trik).** Plodove rasporedite u tankom sloju na mrežu, rešetku ili papir i stavite ih **u blizinu peći, ne na samu vruću ploču**. Cilj je topao zrak koji struji, a ne pečenje. Peć na drva teško je držati na stalnoj temperaturi, pa plodove češće okrećite i provjeravajte da se ne zagrijavaju iznad otprilike 50 °C, što je granica koju ovaj članak drži. Za ovaj postupak nemamo istraživanje, to je kućno iskustvo.
+- **U pećnici.** [Promesse de Fleurs](https://www.promessedefleurs.ie/gardening-tips/tutorial/how-to-dry-your-own-rosehips) navodi da sušenje u pećnici traje oko 8 sati, uz postupno podizanje temperature do 60 °C, a sušilica traje 9 do 12 sati. [Missouri Extension](https://extension.missouri.edu/GH1562) upozorava da pećnica suši dva do tri puta sporije od sušilice, da je u njoj teško držati nisku temperaturu i da hrana pred kraj lako zagori. Vrata pećnice zato odškrinite da vlaga izađe i često provjeravajte.
+
+Prepolovljeni i grubo zgnječeni plodovi suše se brže od cijelih, kako navodi Gospodarski list.
+
 Plodove treba **osušiti odmah nakon berbe**, da se ne smeknu, ne potamne i ne pokvare. Suhe plodove držite u dobro zatvorenoj staklenci na tamnom i suhom mjestu. Povremeno provjerite ima li vlage ili plijesni, a sumnjivu šaržu bacite.
 
 ## Kako skuhati čaj
@@ -88,6 +97,12 @@ Izvori daju različite količine pa je dobro krenuti od manje i prilagoditi okus
 
 - **1 žličica** usitnjenih suhih plodova na **2 dl** kipuće vode, prema [Gospodarskom listu](https://gospodarski.hr/Rubrike/Ljekovito-bilje/sipurika-je-puna-c-vitamina)
 - **1 žlica** suhih plodova na šalicu kipuće vode i 5 minuta stajanja, prema [savjetu koji prenosi Bottom Line](https://www.bottomlineinc.com/?p=922)
+
+**Naš kućni trik: samljeveni šipak.** Potpuno suhe i lomljive plodove možete izblendati u blenderu ili mlinu. Pazite na tri stvari:
+
+- Meljite samo **do kraja osušene** plodove, inače se ne samelju nego se slijepe.
+- Ako plodove niste prije sušenja prepolovili i očistili od sjemenki i dlačica, u prahu ostaju i dlačice, pa je **cijeđenje kroz gustu gazu ili filter za kavu obavezno**.
+- Prah je gušći od grubo zgnječenih plodova, pa krenite s manje, otprilike pola do jedne žličice na 2 dl vode, i prilagodite okusu (naša procjena, izvori ne daju količinu za prah).
 
 Postupak:
 
