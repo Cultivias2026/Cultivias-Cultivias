@@ -128,7 +128,7 @@ export const INFOGRAFIKE = {
     ],
   },
   'gnojivo-od-koprive': {
-    t: 'Gnojivo od koprive: od posude do zalijevanja', s: 'Tekućina od koprive nikad se ne lijeva čista, nego se uvijek miješa s vodom', izvori: 'Kraljevsko hortikulturno društvo (RHS), Moulton College',
+    t: 'Gnojivo od koprive: od posude do zalijevanja', s: 'Kopriva i voda, oko 2 tjedna čekanja, pa uvijek razrijedite 1 : 10', izvori: 'Kraljevsko hortikulturno društvo (RHS), Moulton College, Grow Veg, NAS',
     b: [['crtez', 'gnojivo-recept']],
   },
   'gnojivo-od-koprive-animacija': {
