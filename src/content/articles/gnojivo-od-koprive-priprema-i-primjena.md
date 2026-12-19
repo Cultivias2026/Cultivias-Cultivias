@@ -14,7 +14,7 @@ tags:
   - kopriva
   - uzgoj
 metaTitle: "Gnojivo od koprive: priprema, razrjeđivanje i primjena"
-metaDescription: "Kako napraviti gnojivo od koprive: priprema u zatvorenoj posudi, trajanje vrenja, razrjeđenje 1 : 20, primjena uz korijen i zašto ga RHS ne preporučuje prskati."
+metaDescription: "Kako napraviti gnojivo od koprive: priprema u zatvorenoj posudi, trajanje vrenja, razrjeđivanje vodom 1 : 20 (1 dio tekućine na 20 dijelova vode) i primjena uz korijen."
 noindex: false
 ukratko:
   naslov: Gnojivo od koprive ukratko
@@ -22,13 +22,13 @@ ukratko:
     - k: Sirovina
       v: "Svježa zelena kopriva, čvrsto nabijena u posudu s poklopcem"
     - k: Voda
-      v: "Za svježu koprivu ne dodaje se, a za osušenu se dolijeva dok je ne prekrije"
+      v: "Pri pripremi: svježoj se ne dodaje, osušenoj se dolijeva dok je ne prekrije. Prije zalijevanja tekućina se uvijek razrjeđuje vodom"
     - k: Vrenje
       v: "Nekoliko dana do nekoliko tjedana, ovisno o temperaturi"
     - k: Gotovo
       v: "Kada je biljna masa raspala i tekućina tamna i mutna"
     - k: Razrjeđivanje
-      v: "1 : 20 za svježu koprivu bez vode, 1 : 10 za osušenu uz dodanu vodu"
+      v: "1 dio tekućine na 20 dijelova vode (svježa kopriva) ili na 10 dijelova vode (osušena kopriva)"
     - k: Primjena
       v: "Zalijevanje uz korijen, ne prskanje po listu"
     - k: Čuvanje
@@ -51,7 +51,7 @@ related_articles:
   - kopriva-mrtva-kopriva-i-ukrasna-kopriva
   - sadnja-rajcica-u-tegle-na-balkonu
 ---
-Gnojivo od koprive pravi se tako da se **svježa kopriva čvrsto nabije u posudu s poklopcem** i ostavi da se raspadne, što traje od nekoliko dana do nekoliko tjedana. Dobivena tamna tekućina razrjeđuje se **1 : 20** i lijeva uz korijen biljaka, a ne prska po listu.
+Gnojivo od koprive pravi se tako da se **svježa kopriva čvrsto nabije u posudu s poklopcem** i ostavi da se raspadne, što traje od nekoliko dana do nekoliko tjedana. Dobivena tamna tekućina razrjeđuje se vodom, **1 dio tekućine na 20 dijelova vode (1 : 20)**, i lijeva uz korijen biljaka, a ne prska po listu.
 
 ## Što je i što nije gnojivo od koprive
 
@@ -69,11 +69,11 @@ Berite zdrave biljke bez znakova bolesti i plijesni. Ako želite koprivu i za je
 
 RHS daje opća pravila za sva biljna gnojiva, a ona vrijede i za koprivu.
 
-![Infografika: gnojivo od koprive u pet koraka. Svježu koprivu nabijte u posudu bez vode, poklopite, jednom tjedno provjerite, procijedite, razrijedite 1 prema 20 i zalijte uz korijen](/images/articles/infografika-gnojivo-od-koprive.webp)
+![Infografika: gnojivo od koprive u pet koraka. Svježu koprivu nabijte u posudu bez vode, poklopite, jednom tjedno provjerite, procijedite, razrijedite vodom, 1 dio tekućine na 20 dijelova vode, i zalijte uz korijen](/images/articles/infografika-gnojivo-od-koprive.webp)
 
 1. **Pripremite posudu.** Treba vam bačva, kanta ili druga velika posuda s poklopcem. Poklopac sprječava da se smjesa isuši i da u nju uđe kišnica.
 
-2. **Nabijte koprivu.** Rezanu svježu koprivu čvrsto utisnite u posudu da stane što više. Svježa zelena masa sadrži oko 90 % vode, pa **vodu ne dodajte**. Ako koristite osušenu koprivu, prelijte je vodom dok je ne prekrije.
+2. **Nabijte koprivu.** Rezanu svježu koprivu čvrsto utisnite u posudu da stane što više. Svježa zelena masa sadrži oko 90 % vode, pa **pri pripremi vodu ne dodajte** (vodom se tekućina razrjeđuje tek prije zalijevanja). Ako koristite osušenu koprivu, prelijte je vodom dok je ne prekrije.
 
 3. **Poklopite i ostavite.** Posudu držite zatvorenom na mjestu daleko od kuće jer miris može biti jak.
 
@@ -87,9 +87,13 @@ U domaćim se receptima često dodaje voda (na primjer, određena količina kopr
 
 RHS za razrjeđivanje navodi sljedeće:
 
-- **Svježa kopriva bez dodane vode:** 1 dio tekućine na **20 dijelova vode** (1 : 20)
-- **Osušena kopriva s dodanom vodom:** 1 dio tekućine na **10 dijelova vode** (1 : 10)
+- **Svježa kopriva, pripremljena bez dodane vode:** 1 dio tekućine na **20 dijelova vode** (1 : 20)
+- **Osušena kopriva, pripremljena s dodanom vodom:** 1 dio tekućine na **10 dijelova vode** (1 : 10)
 - Gotova mješavina treba izgledati poput **slabog čaja**
+
+Omjer se odnosi na vodu kojom razrjeđujete gotovu tekućinu, ne na vodu iz pripreme. Zato 1 : 20 znači 1 dio tekućine i 20 dijelova vode, a ne 20 dijelova ukupno. Primjer izračuna (naš, nije iz izvora): u 2 litre vode ide 100 ml tekućine pri omjeru 1 : 20 ili 200 ml pri omjeru 1 : 10, a u kantu od 10 litara vode 500 ml odnosno 1 litra.
+
+![Infografika: koliko vode u gnojivo od koprive. Svježa kopriva 1 dio tekućine na 20 dijelova vode, osušena kopriva 1 dio tekućine na 10 dijelova vode, na primjer 100 odnosno 200 ml tekućine u 2 litre vode](/images/articles/infografika-gnojivo-od-koprive-razrjedivanje.webp)
 
 Zalijevajte **uz korijen**. Prema RHS-u to je prikladno za jednogodišnje cvijeće, biljke u posudama i povrće poput rajčice ili jagoda, a [rajčice u teglama na balkonu](https://www.cultivias.com/povrce/sadnja-rajcica-u-tegle-na-balkonu/) pripadaju upravo toj skupini. Starim stablima, grmovima i trajnicama redovita prihrana nije potrebna.
 

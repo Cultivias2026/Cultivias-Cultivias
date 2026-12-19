@@ -183,3 +183,15 @@
 @keyframes gn-prog { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { .ig .ig-anim { display: none; } }
 @media print { .ig .ig-anim { display: none; } }
+
+/* Statična mreža koraka (gnojivo): vidi se u slici za dijeljenje, ispisu i uz 'smanji pokrete' */
+.ig .ig-stat { display: none; }
+@media (prefers-reduced-motion: reduce) { .ig .ig-stat { display: grid; } }
+@media print { .ig .ig-stat { display: grid; } }
+.ig .ig-gnk { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem 1rem; margin-bottom: 1.25rem; }
+.ig .ig-gnk li { display: block; }
+.ig .ig-gnk svg { width: 100%; border-radius: 0.5rem; background: #f4f6f5; }
+.ig .ig-gnk .ig-naziv { margin-top: 0.5rem; }
+.ig .ig-gnk-broj { display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--ig-line); padding: 0.5rem 0.25rem; }
+.ig .ig-razrj svg { max-width: 40rem; }
+@media (max-width: 640px) { .ig .ig-gnk { grid-template-columns: minmax(0, 1fr); } }

@@ -128,22 +128,16 @@ export const INFOGRAFIKE = {
     ],
   },
   'gnojivo-od-koprive': {
-    t: 'Gnojivo od koprive u pet koraka', s: 'Svježa kopriva, bez vode, u zatvorenoj posudi', izvori: 'RHS',
+    t: 'Gnojivo od koprive u pet koraka', s: 'Pri pripremi svježa kopriva ne treba vodu, a prije zalijevanja se uvijek razrjeđuje vodom', izvori: 'RHS',
     b: [
       ['crtez', 'gnojivo'],
-      ['koraci', [
-        ['Nabijte', '', 'rezanu svježu koprivu čvrsto u posudu, bez dodane vode'],
-        ['Poklopite', '', 'i ostavite podalje od kuće jer miris može biti jak'],
-        ['Provjeravajte', '', 'jednom tjedno; gotovo je kad je tekućina tamna i mutna'],
-        ['Procijedite', '', 'tekućinu ispustite ili procijedite kroz sito, ostatak na kompost'],
-        ['Razrijedite', '1 : 20', 'i zalijte uz korijen, ne po listu'],
-      ]],
-      ['brojke', [
-        ['Svježa kopriva', '1 : 20', 'tekućina : voda'],
-        ['Suha kopriva', '1 : 10', 'tekućina : voda'],
-        ['Čuvanje', '3 mj.', 'ili do godinu dana, hladno i tamno'],
-      ]],
+      ['crtez', 'gnojivo-koraci'],
+      ['poruka', 'Zalijevajte uz korijen, ne prskajte po listu.', 'Pri radu nosite rukavice, a posudu držite zatvorenu podalje od kuće.'],
     ],
+  },
+  'gnojivo-od-koprive-razrjedivanje': {
+    t: 'Koliko vode u gnojivo od koprive', s: 'Omjer 1 : 20 znači 1 dio tekućine na 20 dijelova vode', izvori: 'RHS',
+    b: [['crtez', 'razrjedivanje']],
   },
   'crni-ribiz-kalorije': {
     t: 'Crni ribiz: kalorije prema obliku', s: K,

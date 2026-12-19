@@ -31,7 +31,7 @@ with sync_playwright() as p:
     for k in kljucevi:
         put = gdje[k]
         pg.goto(baza + urllib.parse.quote(put) + '/', wait_until='load')
-        pg.add_style_tag(content='body>*:not(#ig-snimka){display:none!important}#ig-snimka{width:760px;background:#fff}#ig-snimka .ig-anim{display:none!important}#ig-snimka .ig{margin:0!important;border-radius:0;border:0;padding:32px 36px 24px}')
+        pg.add_style_tag(content='body>*:not(#ig-snimka){display:none!important}#ig-snimka{width:760px;background:#fff}#ig-snimka .ig-anim{display:none!important}#ig-snimka .ig-stat{display:grid!important}#ig-snimka .ig{margin:0!important;border-radius:0;border:0;padding:32px 36px 24px}')
         pg.evaluate('''k => { const f = document.querySelector(`figure[data-ig="${k}"]`); const o = document.createElement('div');
           o.id = 'ig-snimka'; const a = document.createElement('div'); a.id = 'article-body'; a.appendChild(f.cloneNode(true)); o.appendChild(a); document.body.appendChild(o); }''', k)
         pg.evaluate('document.fonts.ready')
