@@ -97,7 +97,7 @@ To je povijesni podatak o sastavu svježeg ploda, a ne tvrdnja o učinku napitak
 
 ## Divlja ruža u vrtu
 
-Pasju ružu možete posaditi i u vrtu, uz živicu ili na rubu dvorišta. [RHS](https://www.rhs.org.uk/plants/16017/rosa-canina/details) je opisuje kao biljku koja uspijeva na punom suncu ili u polusjeni, u umjereno plodnom, humusnom, vlažnom, ali dobro dreniranom tlu, a podnosi i siromašno tlo te sjeverni položaj. U Velikoj Britaniji je vode kao vrstu koja podržava oprašivače, a navode i česte bolesti ruža, poput crne pjegavosti, hrđe i pepelnice.
+Pasju ružu možete posaditi i u vrtu, uz živicu ili na rubu dvorišta. [Kraljevsko hortikulturno društvo (RHS)](https://www.rhs.org.uk/plants/16017/rosa-canina/details) opisuje je kao biljku koja uspijeva na punom suncu ili u polusjeni, u umjereno plodnom, humusnom, vlažnom, ali dobro dreniranom tlu, a podnosi i siromašno tlo te sjeverni položaj. U Velikoj Britaniji je vode kao vrstu koja podržava oprašivače, a navode i česte bolesti ruža, poput crne pjegavosti, hrđe i pepelnice.
 
 Računajte na to da grm naraste do 3 m i da je trnovit: ne sadite ga uz stazu ili igralište. Sadnicu kupite u rasadniku umjesto da je iskopavate iz prirode.
 

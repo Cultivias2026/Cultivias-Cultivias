@@ -27,7 +27,7 @@ ukratko:
       v: "Listove široke do oko 7,6 cm s biljaka visokih do oko 90 cm"
     - k: Sušenje
       v: "Jedan sloj, 35 do 46 °C, dok ne postanu krhki"
-    - k: Doza prema EMA-i
+    - k: Doza prema EMA-i (Europskoj agenciji za lijekove)
       v: "2 do 4 g suhe biljke po jednoj dozi, ukupno 8 do 12 g na dan"
     - k: Čuvanje
       v: "Suho lišće u zatvorenoj posudi do 6 mjeseci, u zamrzivaču do godinu dana"
@@ -58,7 +58,7 @@ related_articles:
 
 ## Koju koprivu brati
 
-Najčešće se spominju dvije vrste koprive. Prema [RHS-u](https://www.rhs.org.uk/advice/profile?PID=714) velika kopriva (*Urtica dioica*) je višegodišnja biljka koja može narasti do oko 2 m, s ovalnim listovima dugim oko 8 cm u nasuprotnim parovima i šiljatim vrhovima. Mala kopriva (*Urtica urens*) je jednogodišnja, obično niža od 60 cm, a listovi su joj oko 4 cm.
+Najčešće se spominju dvije vrste koprive. Prema [Kraljevskom hortikulturnom društvu (RHS)](https://www.rhs.org.uk/advice/profile?PID=714) velika kopriva (*Urtica dioica*) je višegodišnja biljka koja može narasti do oko 2 m, s ovalnim listovima dugim oko 8 cm u nasuprotnim parovima i šiljatim vrhovima. Mala kopriva (*Urtica urens*) je jednogodišnja, obično niža od 60 cm, a listovi su joj oko 4 cm.
 
 Ne miješajte je s mrtvom koprivom ni s ukrasnom koprivom u tegli. Te se biljke zovu slično, ali ne žare i nisu prave koprive, a objašnjenje je u članku [kopriva, mrtva kopriva i ukrasna kopriva](https://www.cultivias.com/bilje/kopriva-mrtva-kopriva-i-ukrasna-kopriva/).
 
@@ -84,7 +84,7 @@ Ako se ipak opečete, [RHS savjetuje](https://www.rhs.org.uk/advice/profile?PID=
 
 Osušeno lišće se mrvi i drži u staklenoj posudi. Prema istom priručniku suha se kopriva čuva **do 6 mjeseci** u hermetički zatvorenoj posudi ili **do godinu dana u zamrzivaču**. Isti princip, tanak sloj i niska temperatura, vrijedi kao za [sušenje kamilice](https://www.cultivias.com/bilje/kako-pravilno-osu%C5%A1iti-kamilicu-za-savr%C5%A1en-%C4%8Daj/).
 
-Sušenje je ujedno i način da se riješite žarenja: [PFAF](https://pfaf.org/plants/edible-weeds-urtica-dioica-stinging-nettle/) navodi da kuhanje ili temeljito sušenje uklanja žarenje listova, a savjetuje korištenje samo mladog lišća jer starije može djelovati laksativno.
+Sušenje je ujedno i način da se riješite žarenja: [PFAF (Plants For A Future, baza podataka o korisnom bilju)](https://pfaf.org/plants/edible-weeds-urtica-dioica-stinging-nettle/) navodi da kuhanje ili temeljito sušenje uklanja žarenje listova, a savjetuje korištenje samo mladog lišća jer starije može djelovati laksativno.
 
 ![Infografika: sušenje koprive za čaj. Lišće se opere, rasporedi u jednom sloju i suši na 35 do 46 °C dok ne postane krhko, a zatim čuva do 6 mjeseci u zatvorenoj staklenci ili do godinu dana u zamrzivaču](/images/articles/infografika-caj-od-koprive-susenje.webp)
 

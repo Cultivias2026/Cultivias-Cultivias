@@ -46,7 +46,7 @@ kalendar:
 oprez:
   stavke:
     - "Samo prava kopriva žari. Ne pretpostavljajte da je biljka bezopasna samo zato što izgleda kao mrtva kopriva: berite u rukavicama."
-    - "ASPCA koleus vodi kao biljku toksičnu za pse, mačke i konje. Držite ukrasnu koprivu izvan dosega kućnih ljubimaca."
+    - "ASPCA (Američko društvo za sprječavanje okrutnosti prema životinjama) koleus vodi kao biljku toksičnu za pse, mačke i konje. Držite ukrasnu koprivu izvan dosega kućnih ljubimaca."
     - "Čaj i gnojivo iz naših članaka odnose se isključivo na pravu koprivu (*Urtica*)."
   vise: "#ukrasna-kopriva-koleus-u-tegli-i-na-balkonu"
   viseTekst: Više o ukrasnoj koprivi
@@ -58,7 +58,7 @@ Naziv **kopriva** nosi tri potpuno različite biljke: **pravu koprivu (*Urtica*)
 
 ## Prava kopriva: biljka koja žari
 
-Velika kopriva, *Urtica dioica*, višegodišnja je biljka. Prema [RHS-u](https://www.rhs.org.uk/advice/profile?PID=714) ima puzave stabljike i rašireno korijenje, uspravne izdanke koji u plodnom tlu dosežu oko 2 m, ovalne listove sa šiljatim vrhom i nazubljenim rubom, duge oko 8 cm, u nasuprotnim parovima. Cvjetovi su viseći, poput rese, a pojavljuju se od kasnog proljeća do rane jeseni. Mala kopriva (*Urtica urens*) je jednogodišnja, obično niža od 60 cm, s listovima oko 4 cm.
+Velika kopriva, *Urtica dioica*, višegodišnja je biljka. Prema [Kraljevskom hortikulturnom društvu (RHS)](https://www.rhs.org.uk/advice/profile?PID=714) ima puzave stabljike i rašireno korijenje, uspravne izdanke koji u plodnom tlu dosežu oko 2 m, ovalne listove sa šiljatim vrhom i nazubljenim rubom, duge oko 8 cm, u nasuprotnim parovima. Cvjetovi su viseći, poput rese, a pojavljuju se od kasnog proljeća do rane jeseni. Mala kopriva (*Urtica urens*) je jednogodišnja, obično niža od 60 cm, s listovima oko 4 cm.
 
 Žarenje potječe od sitnih dlačica. [Oregon State](https://extension.oregonstate.edu/catalog/em-9373-wild-edibles-stinging-nettle) navodi da mogu izazvati žarenje koje traje satima ili mjehuriće, a da se kopriva prije jela mora osušiti ili blanširati.
 
@@ -70,12 +70,12 @@ Ako vam raste u vrtu, od nje možete napraviti [čaj od koprive](https://www.cul
 
 ## Mrtva kopriva: nalikuje, ali ne žari
 
-Mrtva kopriva je rod *Lamium* u porodici usnatica (*Lamiaceae*), u kojoj su i menta i kadulja. Prema [NC State Extensionu](https://plants.ces.ncsu.edu/plants/lamium-purpureum) naziv „mrtva“ odnosi se na sličnost lista s listom koprive, uz razliku da nema žarećih dlačica pa je „mrtva“. Raste uz ceste, na livadama, u vrtovima i na travnjacima.
+Mrtva kopriva je rod *Lamium* u porodici usnatica (*Lamiaceae*), u kojoj su i menta i kadulja. Prema [savjetodavnoj službi Sveučilišta Sjeverne Karoline (NC State Extension)](https://plants.ces.ncsu.edu/plants/lamium-purpureum) naziv „mrtva“ odnosi se na sličnost lista s listom koprive, uz razliku da nema žarećih dlačica pa je „mrtva“. Raste uz ceste, na livadama, u vrtovima i na travnjacima.
 
 - **Crvena ili ljubičasta mrtva kopriva** (*Lamium purpureum*) opisuje se kao korovna zimska jednogodišnja biljka, često se miješa s vrstom *Lamium amplexicaule*.
 - **Bijela mrtva kopriva** je *Lamium album*.
 
-Prema [priručniku NYBG-a](https://www.nybg.org/content/uploads/2018/03/NYBGEcoQuest_2018_March_LookForLamium_MoreInformation.pdf) neke vrste klijaju u jesen i prezimljuju kao sitne biljke, pa ih često nitko ne primijeti do proljeća. Cvjetovi mrtve koprive imaju usnat oblik, a to se razlikuje od viseće rese prave koprive.
+Prema [priručniku Njujorškog botaničkog vrta (NYBG)](https://www.nybg.org/content/uploads/2018/03/NYBGEcoQuest_2018_March_LookForLamium_MoreInformation.pdf) neke vrste klijaju u jesen i prezimljuju kao sitne biljke, pa ih često nitko ne primijeti do proljeća. Cvjetovi mrtve koprive imaju usnat oblik, a to se razlikuje od viseće rese prave koprive.
 
 Mrtvu koprivu nemojte miješati s pravom kad pripremate čaj ili gnojivo. Naši članci o tome odnose se samo na rod *Urtica*.
 

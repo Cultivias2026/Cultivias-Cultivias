@@ -55,7 +55,7 @@ related_articles:
 Razliku najlakše vidite kad usporedite osnovne podatke.
 
 - **Divlji šipak, *Rosa canina*:** porodica ruža (*Rosaceae*). [Woodland Trust](https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/plants/wild-flowers/dog-rose/) opisuje trnovit grm koji se uspinje kroz živice, s ružičastim ili bijelim cvjetovima i crvenim plodovima od 15 do 20 mm. Unutar ploda je mnogo dlakavih sjemenki.
-- **Nar, *Punica granatum*:** porodica *Lythraceae*, red *Myrtales*. [RHS](https://rhs.org.uk/plants/14189/punica-granatum/details) ga opisuje kao zaobljen grm visine 1,5 do 2,5 m, sjajnih listova i ljevkastih grimiznih cvjetova promjera 3 do 4 cm, a plodovi mogu biti do 12 cm široki.
+- **Nar, *Punica granatum*:** porodica *Lythraceae*, red *Myrtales*. [Kraljevsko hortikulturno društvo (RHS)](https://rhs.org.uk/plants/14189/punica-granatum/details) opisuje ga kao zaobljen grm visine 1,5 do 2,5 m, sjajnih listova i ljevkastih grimiznih cvjetova promjera 3 do 4 cm, a plodovi mogu biti do 12 cm široki.
 
 Dakle, pasja ruža i nar pripadaju različitim porodicama i redovima. Plod pasje ruže je mali i crven, a plod nara velik, okruglast i crvenosmeđ, ispunjen sočnim zrnima.
 

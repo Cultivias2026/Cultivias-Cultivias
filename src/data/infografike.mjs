@@ -108,7 +108,7 @@ export const INFOGRAFIKE = {
     ],
   },
   'caj-od-koprive-susenje': {
-    t: 'Sušenje koprive za čaj', s: 'Tanak sloj, niska temperatura, krhko lišće', izvori: 'Oregon State University, PFAF',
+    t: 'Sušenje koprive za čaj', s: 'Tanak sloj, niska temperatura, krhko lišće', izvori: 'Oregon State University, PFAF (Plants For A Future)',
     b: [
       ['koraci', [
         ['Berite', '', 'u rukavicama, mlado lišće, prije cvatnje'],
@@ -128,16 +128,12 @@ export const INFOGRAFIKE = {
     ],
   },
   'gnojivo-od-koprive': {
-    t: 'Gnojivo od koprive u pet koraka', s: 'Pri pripremi svježa kopriva ne treba vodu, a prije zalijevanja se uvijek razrjeđuje vodom', izvori: 'RHS',
-    b: [
-      ['crtez', 'gnojivo'],
-      ['crtez', 'gnojivo-koraci'],
-      ['poruka', 'Zalijevajte uz korijen, ne prskajte po listu.', 'Pri radu nosite rukavice, a posudu držite zatvorenu podalje od kuće.'],
-    ],
+    t: 'Gnojivo od koprive: od posude do zalijevanja', s: 'Tekućina od koprive nikad se ne lijeva čista, nego se uvijek miješa s vodom', izvori: 'Kraljevsko hortikulturno društvo (RHS), Moulton College',
+    b: [['crtez', 'gnojivo-faze']],
   },
-  'gnojivo-od-koprive-razrjedivanje': {
-    t: 'Koliko vode u gnojivo od koprive', s: 'Omjer 1 : 20 znači 1 dio tekućine na 20 dijelova vode', izvori: 'RHS',
-    b: [['crtez', 'razrjedivanje']],
+  'gnojivo-od-koprive-animacija': {
+    t: 'Gnojivo od koprive u pet koraka', s: 'Pogledajte kako izgleda cijeli postupak', izvori: 'Kraljevsko hortikulturno društvo (RHS)',
+    b: [['crtez', 'gnojivo'], ['crtez', 'gnojivo-koraci']],
   },
   'crni-ribiz-kalorije': {
     t: 'Crni ribiz: kalorije prema obliku', s: K,

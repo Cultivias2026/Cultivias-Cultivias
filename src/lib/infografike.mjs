@@ -98,29 +98,30 @@ function crtezTrulez() {
   return `${p('ig-naziv-v', 'Kako se razvija')}<ol class="ig-faze">${faze}</ol>${p('ig-mali ig-sredina', 'Mrlja je na donjem kraju ploda, nasuprot peteljci, gdje je bio cvijet. Može zahvatiti trećinu do pola ploda.')}`;
 }
 
-// Animirana uputa (petlja od 20 s, 5 prizora po 4 s). Animacije su u infografike.css (.gn-*);
-// uz "smanji pokrete" crtež se skriva, a ostaje popis koraka ispod njega.
-function crtezGnojivo(mod) {
-  const TAM = '#3a2a1d';
+// Prizori za crtež gnojiva od koprive (isti crteži idu u animaciju i u statičnu mrežu).
+const TAM = '#3a2a1d';
+const VODA = '#4a90c2';
+function gnPrizori() {
   const bacva = (x, y, f = '#e9f0ec') =>
     `<rect x="${x}" y="${y}" width="120" height="110" rx="10" fill="${f}" stroke="${Z}" stroke-width="4"/><path d="M${x} ${y + 30}h120M${x} ${y + 80}h120" stroke="${Z}" stroke-width="3" opacity=".5"/>`;
   const list = (x, y, r, f = ZS) => `<ellipse cx="${x}" cy="${y}" rx="26" ry="11" transform="rotate(${r} ${x} ${y})" fill="${f}"/>`;
   const hrpa = list(176, 98, -12) + list(210, 92, 8, '#8cc7a8') + list(246, 98, 14) + list(196, 104, 4, Z) + list(232, 104, -6, Z);
-  const odred = (n, tekst, tijelo) =>
-    `<g class="gn-s gn-s${n}"><circle cx="28" cy="28" r="16" fill="${Z}"/><text x="28" y="34" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">${n}</text>` +
-    `<g transform="translate(0 -16)">${tijelo}</g><text x="210" y="263" text-anchor="middle" font-size="17" font-weight="700" fill="#121815">${tekst}</text></g>`;
-  const kapi = (x) => [0, 0.35, 0.7].map((d, i) => `<circle class="gn-m gn-drop" style="animation-delay:${d}s" cx="${x + i * 6}" cy="190" r="3.2" fill="#4a90c2"/>`).join('');
+  const cip = (x, y, w, tekst) => `<rect x="${x}" y="${y}" width="${w}" height="30" rx="15" fill="#fff" stroke="${Z}" stroke-width="2.5"/><text x="${x + w / 2}" y="${y + 20}" text-anchor="middle" font-size="13" font-weight="800" fill="${Z}">${tekst}</text>`;
+  const poklopac = (anim) => `<g${anim ? ' class="gn-m gn-lid"' : ''}><rect x="140" y="88" width="140" height="14" rx="7" fill="${Z}"/><rect x="200" y="76" width="20" height="12" rx="3" fill="${Z}"/></g>`;
+  const kapi = (x) => [0, 0.35, 0.7].map((d, i) => `<circle class="gn-m gn-drop" style="animation-delay:${d}s" cx="${x + i * 6}" cy="190" r="3.2" fill="${VODA}"/>`).join('');
   const s1 =
     bacva(150, 100) + `<rect x="156" y="132" width="108" height="72" rx="6" fill="${ZS}"/>` +
-    `<g class="gn-m gn-fall">${list(176, 98, -12)}${list(210, 92, 8, '#8cc7a8')}${list(246, 98, 14)}${list(196, 104, 4, Z)}${list(232, 104, -6, Z)}</g>` +
-    `<rect x="290" y="120" width="96" height="34" rx="17" fill="#fff" stroke="${Z}" stroke-width="2.5"/><text x="338" y="143" text-anchor="middle" font-size="16" font-weight="800" fill="${Z}">bez vode</text>`;
+    `<g class="gn-m gn-fall">${list(176, 98, -12)}${list(210, 92, 8, '#8cc7a8')}${list(246, 98, 14)}${list(196, 104, 4, Z)}${list(232, 104, -6, Z)}</g>`;
   const s2 =
-    bacva(150, 100) + hrpa +
-    `<g class="gn-m gn-lid"><rect x="140" y="88" width="140" height="14" rx="7" fill="${Z}"/><rect x="200" y="76" width="20" height="12" rx="3" fill="${Z}"/></g>` +
-    `<path d="M30 200l30-26 30 26v28H30z" fill="#e9e2d6" stroke="#8a7b66" stroke-width="3"/><path d="M100 214h40" stroke="${Z}" stroke-width="2.5" stroke-dasharray="5 5"/>`;
+    bacva(150, 100) + `<rect x="156" y="112" width="108" height="88" rx="6" fill="${ZS}"/>` +
+    `<rect class="gn-m gn-vod" x="156" y="112" width="108" height="88" rx="6" fill="${VODA}" opacity=".45"/>` + hrpa +
+    `<rect x="52" y="58" width="58" height="50" rx="9" fill="${VODA}"/><path d="M110 76l50 14" stroke="${VODA}" stroke-width="9" stroke-linecap="round"/><path d="M56 66c-20 0-20 32 0 32" stroke="${VODA}" stroke-width="6" fill="none"/>` +
+    `<path class="gn-m gn-str" d="M164 96V150" stroke="${VODA}" stroke-width="5" stroke-dasharray="6 6"/>` +
+    cip(278, 116, 134, 'A: bez vode') + cip(278, 154, 134, 'B: do prekrivanja');
   const s3 =
-    bacva(150, 100, '#d9e3dc') + `<rect x="140" y="88" width="140" height="14" rx="7" fill="${Z}"/><rect x="200" y="76" width="20" height="12" rx="3" fill="${Z}"/>` +
+    bacva(150, 100, '#d9e3dc') + poklopac(true) +
     [[176, 66, 5], [212, 56, 7], [246, 68, 5]].map(([x, y, r], i) => `<circle class="gn-m gn-bub" style="animation-delay:${i * 0.4}s" cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${ZS}" stroke-width="3"/>`).join('') +
+    `<path d="M30 200l30-26 30 26v28H30z" fill="#e9e2d6" stroke="#8a7b66" stroke-width="3"/><path d="M100 214h40" stroke="${Z}" stroke-width="2.5" stroke-dasharray="5 5"/>` +
     `<rect x="304" y="112" width="84" height="76" rx="8" fill="#fff" stroke="${Z}" stroke-width="3"/><rect x="304" y="112" width="84" height="22" rx="8" fill="${Z}"/><text x="346" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">tjedan</text><text x="346" y="170" text-anchor="middle" font-size="30" font-weight="900" fill="${Z}">1×</text>`;
   const s4 =
     bacva(30, 100, '#d9e3dc') + `<rect x="150" y="170" width="26" height="12" rx="3" fill="${Z}"/>` +
@@ -133,57 +134,68 @@ function crtezGnojivo(mod) {
     list(208, 150, -32) + list(252, 140, 30) + list(210, 118, -28, '#8cc7a8') + list(250, 112, 26, '#8cc7a8') + `<circle cx="244" cy="172" r="9" fill="#d9442f"/>` +
     `<g><rect x="70" y="124" width="72" height="52" rx="9" fill="${Z}"/><path d="M142 146L186 176" stroke="${Z}" stroke-width="9" stroke-linecap="round"/><path d="M80 124c0-34 52-34 52 0" stroke="${Z}" stroke-width="6" fill="none"/><rect x="180" y="172" width="22" height="8" rx="3" transform="rotate(35 191 176)" fill="${ZS}"/></g>` +
     kapi(196) +
-    `<text x="344" y="140" text-anchor="middle" font-size="38" font-weight="900" fill="${Z}">1 : 20</text><text x="344" y="164" text-anchor="middle" font-size="14" font-weight="700" fill="${TAM}">1 dio tekućine</text><text x="344" y="183" text-anchor="middle" font-size="14" font-weight="700" fill="#2f78a8">20 dijelova vode</text>`;
+    `<text x="344" y="132" text-anchor="middle" font-size="20" font-weight="900" fill="${TAM}">1 dl tekućine</text><text x="344" y="156" text-anchor="middle" font-size="20" font-weight="900" fill="#2f78a8">+ 2 l vode</text><text x="344" y="180" text-anchor="middle" font-size="13" font-weight="600" fill="#56615a">(način B: 2 dl)</text>`;
+  return { s1, s2, s3, s4, s5 };
+}
+
+// Animirana uputa (petlja od 20 s, 5 prizora po 4 s). Animacije su u infografike.css (.gn-*);
+// uz "smanji pokrete" crtež se skriva, a ostaje statična mreža koraka.
+function crtezGnojivo(mod) {
+  const { s1, s2, s3, s4, s5 } = gnPrizori();
+  const odred = (n, tekst, tijelo) =>
+    `<g class="gn-s gn-s${n}"><circle cx="28" cy="28" r="16" fill="${Z}"/><text x="28" y="34" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">${n}</text>` +
+    `<g transform="translate(0 -16)">${tijelo}</g><text x="210" y="263" text-anchor="middle" font-size="17" font-weight="700" fill="#121815">${tekst}</text></g>`;
   if (mod === 'koraci') {
     const kor = [
-      [s1, 'Nabijte', 'svježu koprivu čvrsto u posudu, bez dodane vode'],
-      [s2, 'Poklopite', 'i ostavite podalje od kuće'],
-      [s3, 'Provjeravajte', 'jednom tjedno, do tamne i mutne tekućine'],
-      [s4, 'Procijedite', 'ostatak biljne mase ide na kompost'],
-      [s5, 'Razrijedite vodom', '1 dio tekućine na 20 dijelova vode, zalijte uz korijen'],
+      [s1, 'Nabijte', 'svježu koprivu čvrsto u kantu s poklopcem'],
+      [s2, 'Voda', 'način A: bez vode; način B: samo do prekrivanja'],
+      [s3, 'Poklopite i čekajte', 'podalje od kuće, provjera jednom tjedno'],
+      [s4, 'Procijedite', 'kad je tekućina tamna i mutna; ostatak na kompost'],
+      [s5, 'Razrijedite', 'uvijek vodom, nikad čisto: način A 1 dl tekućine na 2 l vode, način B 2 dl'],
     ];
     return `<ol class="ig-gnk ig-stat">${kor
-      .map(([sc, n, tekst], i) => `<li>${svg('20 50 380 215', sc)}<p class="ig-naziv"><b>${i + 1}. ${t(n)}</b><span>${t(tekst)}</span></p></li>`)
+      .map(([sc, n, tekst], i) => `<li>${svg('20 50 400 215', sc)}<p class="ig-naziv"><b>${i + 1}. ${t(n)}</b><span>${t(tekst)}</span></p></li>`)
       .join('')}<li class="ig-gnk-broj"><p class="ig-oznaka">Čuvanje</p><p class="ig-v">3 mj.</p><p class="ig-mali">ili do godinu dana u posudi s poklopcem, na hladnom i tamnom</p></li></ol>`;
   }
   const b =
-    odred(1, 'Nabijte svježu koprivu, bez vode', s1) +
-    odred(2, 'Poklopite i ostavite podalje od kuće', s2) +
-    odred(3, 'Jednom tjedno provjerite tekućinu', s3) +
+    odred(1, 'Nabijte svježu koprivu u posudu', s1) +
+    odred(2, 'Voda: nijedna ili samo do prekrivanja', s2) +
+    odred(3, 'Poklopite i čekajte, provjera jednom tjedno', s3) +
     odred(4, 'Procijedite, ostatak ide na kompost', s4) +
     odred(5, 'Razrijedite vodom i zalijte uz korijen', s5) +
     `<rect x="0" y="272" width="420" height="4" fill="#e3ece7"/><rect class="gn-prog" x="0" y="272" width="420" height="4" fill="${Z}"/>`;
-  return `<div class="ig-crtez ig-anim">${svg('0 0 420 280', b, '', 'Animirana uputa u pet koraka: nabijte svježu koprivu u posudu bez vode, poklopite je, jednom tjedno provjerite, procijedite tekućinu, razrijedite je vodom, 1 dio tekućine na 20 dijelova vode, i zalijte uz korijen')}</div>`;
+  return `<div class="ig-crtez ig-anim">${svg('0 0 420 280', b, '', 'Animirana uputa u pet koraka: nabijte svježu koprivu u posudu, vode ili ne dodajte ili je dolijte samo do prekrivanja, poklopite i čekajte uz tjednu provjeru, procijedite tekućinu, razrijedite je vodom i zalijte uz korijen')}</div>`;
 }
 
-// Omjer razrjeđivanja kao dijelovi: 1 tamna ćelija (tekućina od koprive) + 20 odnosno 10 plavih (voda), ista veličina ćelije u oba reda.
-function crtezRazrjedivanje() {
-  const C = 480 / 21;
-  const X = 20;
-  const TAM = '#3a2a1d';
-  const traka = (y, n, naslov, omjer, ml) => {
-    const sir = C * n;
-    const crte = Array.from({ length: n - 1 }, (_, i) => `<path d="M${(X + C * (i + 2)).toFixed(2)} ${y}v38" stroke="#8fbfe0" stroke-width="1.5"/>`).join('');
-    return (
-      `<text x="${X}" y="${y - 12}" font-size="16" font-weight="700" fill="#121815">${naslov}</text>` +
-      `<text x="500" y="${y - 10}" text-anchor="end" font-size="26" font-weight="900" fill="${Z}">${omjer}</text>` +
-      `<rect x="${X + C}" y="${y}" width="${sir.toFixed(2)}" height="38" fill="#cfe6f5"/>${crte}` +
-      `<rect x="${X}" y="${y}" width="${C.toFixed(2)}" height="38" fill="${TAM}"/>` +
-      `<rect x="${X}" y="${y}" width="${(C * (n + 1)).toFixed(2)}" height="38" rx="4" fill="none" stroke="${Z}" stroke-width="3"/>` +
-      `<text x="${(X + C / 2).toFixed(2)}" y="${y + 25}" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">1</text>` +
-      `<text x="${(X + C + sir / 2).toFixed(2)}" y="${y + 25}" text-anchor="middle" font-size="17" font-weight="800" fill="#1f4f73">${n} dijelova vode</text>` +
-      `<text x="${X}" y="${y + 64}" font-size="15" fill="#121815"><tspan font-weight="800">1 dio tekućine</tspan> + <tspan font-weight="800" fill="#2f78a8">${n} dijelova vode</tspan>. Primjer: <tspan font-weight="800">${ml} ml</tspan> tekućine u <tspan font-weight="800">2 l</tspan> vode</text>`
-    );
-  };
-  const b =
-    traka(40, 20, 'Svježa kopriva, pripremljena bez dodane vode', '1 : 20', 100) +
-    traka(166, 10, 'Osušena kopriva, pripremljena s dodanom vodom', '1 : 10', 200) +
-    `<path d="M26 262h38v16a16 16 0 0 1-16 16h-6a16 16 0 0 1-16-16z" fill="#d9b36c" stroke="${Z}" stroke-width="3"/><path d="M64 266h6a8 8 0 0 1 0 17h-8" fill="none" stroke="${Z}" stroke-width="3"/>` +
-    `<text x="90" y="284" font-size="15" font-weight="700" fill="#121815">Gotova mješavina treba biti boje slabog čaja</text>`;
-  return `<div class="ig-crtez ig-razrj">${svg('0 0 520 306', b, '', 'Razrjeđivanje gnojiva od koprive vodom: svježa kopriva 1 dio tekućine na 20 dijelova vode, osušena kopriva 1 dio tekućine na 10 dijelova vode; primjer 100 odnosno 200 mililitara tekućine u 2 litre vode')}</div>`;
+// Sažetak u tri faze (uvijek vidljiv): kopriva u posudi, čekanje, zalijevanje.
+function crtezFaze() {
+  const { s1, s3, s5 } = gnPrizori();
+  const stavka = ([tip, tekst]) => `<li class="ig-fz-${tip}">${t(tekst)}</li>`;
+  const faze = [
+    [s1, 'Kopriva u posudi', [
+      ['t', 'Svježu koprivu čvrsto nabijte u kantu s poklopcem.'],
+      ['c', 'Način A: bez dodane vode'],
+      ['c', 'Način B: dolijte vode samo da prekrije koprivu'],
+    ]],
+    [s3, 'Čekanje', [
+      ['t', 'Poklopite i držite podalje od kuće. Jednom tjedno provjerite.'],
+      ['t', 'Traje od nekoliko dana do nekoliko tjedana.'],
+      ['c', 'Gotovo: lišće je raspadnuto, a tekućina tamna i mutna'],
+      ['t', 'Procijedite tekućinu, ostatak ide na kompost.'],
+    ]],
+    [s5, 'Zalijevanje', [
+      ['n', 'Nikad ne lijevajte čistu tekućinu. Uvijek je pomiješajte s vodom:'],
+      ['c', 'Način A: 1 dl tekućine + 2 l vode'],
+      ['c', 'Način B: 2 dl tekućine + 2 l vode'],
+      ['t', 'Smjesa treba biti boje slabog čaja. Zalijte uz korijen.'],
+    ]],
+  ];
+  return `<ol class="ig-faze">${faze
+    .map(([sc, n, st], i) => `<li>${svg('20 50 400 215', sc)}<p class="ig-naziv-v"><span class="ig-faza-br">${i + 1}</span>${t(n)}</p><ul>${st.map(stavka).join('')}</ul></li>`)
+    .join('')}</ol>`;
 }
 
-const CRTEZI = { vrijeme: crtezVrijeme, prst: crtezPrst, razmak: crtezRazmak, tegla: crtezTegla, trulez: crtezTrulez, gnojivo: crtezGnojivo, 'gnojivo-koraci': () => crtezGnojivo('koraci'), razrjedivanje: crtezRazrjedivanje };
+const CRTEZI = { vrijeme: crtezVrijeme, prst: crtezPrst, razmak: crtezRazmak, tegla: crtezTegla, trulez: crtezTrulez, gnojivo: crtezGnojivo, 'gnojivo-koraci': () => crtezGnojivo('koraci'), 'gnojivo-faze': crtezFaze };
 
 // ---------- blokovi ----------
 const BLOKOVI = {

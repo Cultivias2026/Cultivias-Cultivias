@@ -4,7 +4,7 @@ category: bilje
 author: redakcija
 image: /images/articles/gnojivo-od-koprive-priprema-i-primjena.webp
 imageAI: true
-perex: "Gnojivo od koprive radi se od svježe koprive u zatvorenoj posudi, a razrjeđuje se 1 : 20 i lijeva uz korijen. Saznajte kako ga pripremiti, koliko traje vrenje i zašto se ne prska po listu."
+perex: "Kopriva se nabije u posudu s poklopcem, ostavi da se raspadne i procijedi. Tekućina se nikad ne lijeva čista: miješa se s vodom, na primjer 1 dl na 2 l, pa se zalijeva uz korijen."
 readTime: 5
 publishedAt: 2026-12-28
 expert_reviewed: false
@@ -14,21 +14,21 @@ tags:
   - kopriva
   - uzgoj
 metaTitle: "Gnojivo od koprive: priprema, razrjeđivanje i primjena"
-metaDescription: "Kako napraviti gnojivo od koprive: priprema u zatvorenoj posudi, trajanje vrenja, razrjeđivanje vodom 1 : 20 (1 dio tekućine na 20 dijelova vode) i primjena uz korijen."
+metaDescription: "Gnojivo od koprive korak po korak: kako nabiti koprivu u posudu, treba li dodati vodu, koliko čekati i kako tekućinu razrijediti vodom prije zalijevanja."
 noindex: false
 ukratko:
   naslov: Gnojivo od koprive ukratko
   stavke:
     - k: Sirovina
-      v: "Svježa zelena kopriva, čvrsto nabijena u posudu s poklopcem"
-    - k: Voda
-      v: "Pri pripremi: svježoj se ne dodaje, osušenoj se dolijeva dok je ne prekrije. Prije zalijevanja tekućina se uvijek razrjeđuje vodom"
-    - k: Vrenje
-      v: "Nekoliko dana do nekoliko tjedana, ovisno o temperaturi"
+      v: "Svježa zelena kopriva, čvrsto nabijena u kantu s poklopcem"
+    - k: Voda pri pripremi
+      v: "Način A: bez dodane vode. Način B: vode samo toliko da kopriva bude prekrivena (za osušenu koprivu uvijek B)"
+    - k: Čekanje
+      v: "Od nekoliko dana do nekoliko tjedana, uz provjeru jednom tjedno"
     - k: Gotovo
-      v: "Kada je biljna masa raspala i tekućina tamna i mutna"
-    - k: Razrjeđivanje
-      v: "1 dio tekućine na 20 dijelova vode (svježa kopriva) ili na 10 dijelova vode (osušena kopriva)"
+      v: "Kada je lišće raspadnuto, a tekućina tamna i mutna"
+    - k: Zalijevanje
+      v: "Nikad čisto: način A 1 dl tekućine na 2 l vode (1 : 20), način B 2 dl na 2 l vode (1 : 10)"
     - k: Primjena
       v: "Zalijevanje uz korijen, ne prskanje po listu"
     - k: Čuvanje
@@ -42,20 +42,20 @@ kalendar:
 oprez:
   stavke:
     - "Nosite rukavice i pri berbi koprive i pri radu s tekućinom. Radite na prozračnom mjestu i operite ruke nakon rada."
-    - "Gnojivo ne prskajte po listu: RHS savjetuje zalijevanje uz korijen kako ne biste udisali mikroorganizme."
+    - "Gnojivo ne prskajte po listu: Kraljevsko hortikulturno društvo (RHS) savjetuje zalijevanje uz korijen kako ne biste udisali mikroorganizme."
     - "Posuda mora imati poklopac. Ako se napuhne, poklopac polako odvijte da izađe plin, pa je ponovno zatvorite."
-  vise: "#razrjeđivanje-i-primjena"
-  viseTekst: Više o razrjeđivanju i primjeni
+  vise: "#3-miješanje-s-vodom-i-zalijevanje"
+  viseTekst: Više o miješanju s vodom i zalijevanju
 related_articles:
   - caj-od-koprive-berba-susenje-i-priprema
   - kopriva-mrtva-kopriva-i-ukrasna-kopriva
   - sadnja-rajcica-u-tegle-na-balkonu
 ---
-Gnojivo od koprive pravi se tako da se **svježa kopriva čvrsto nabije u posudu s poklopcem** i ostavi da se raspadne, što traje od nekoliko dana do nekoliko tjedana. Dobivena tamna tekućina razrjeđuje se vodom, **1 dio tekućine na 20 dijelova vode (1 : 20)**, i lijeva uz korijen biljaka, a ne prska po listu.
+Gnojivo od koprive pravi se tako da se **svježa kopriva čvrsto nabije u posudu s poklopcem** i ostavi da se raspadne, što traje od nekoliko dana do nekoliko tjedana. Dobivena tamna tekućina **nikad se ne lijeva čista**: miješa se s vodom, na primjer **1 dl tekućine na 2 l vode**, i lijeva uz korijen biljaka, a ne prska po listu.
 
 ## Što je i što nije gnojivo od koprive
 
-Riječ je o domaćem tekućem gnojivu. [RHS](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers) opisuje takva gnojiva kao tekućine dobivene raspadanjem biljnog materijala u vodi, koje se razrjeđuju i zalijevaju kao dodatna prihrana. Sadržaj hranjiva jako varira ovisno o sirovini i uvjetima, a domaća su gnojiva slabija od kupovnih pa se primjenjuju češće.
+Riječ je o domaćem tekućem gnojivu. [Kraljevsko hortikulturno društvo (RHS)](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers) opisuje takva gnojiva kao tekućine dobivene raspadanjem biljnog materijala u vodi, koje se razrjeđuju i zalijevaju kao dodatna prihrana. Sadržaj hranjiva jako varira ovisno o sirovini i uvjetima, a domaća su gnojiva slabija od kupovnih pa se primjenjuju češće.
 
 [Moulton College](https://www.moulton.ac.uk/about/latest-news/how-to-make-nettle-tea-fertiliser) navodi da kopriva daje klorofil, dušik, željezo i kalij te da gnojivo najbolje odgovara lisnatim biljkama i onima koje jako troše hranjiva. To nije zamjena za dobro tlo i kompost, nego dopuna.
 
@@ -65,37 +65,45 @@ RHS savjetuje sakupljanje zelenog materijala [od sredine ljeta do rane jeseni](h
 
 Berite zdrave biljke bez znakova bolesti i plijesni. Ako želite koprivu i za jelo, mlade vrhove za napitak opisuje [članak o čaju od koprive](https://www.cultivias.com/bilje/caj-od-koprive-berba-susenje-i-priprema/).
 
-## Kako napraviti gnojivo, korak po korak
+## Kako napraviti gnojivo od koprive, od početka do zalijevanja
 
-RHS daje opća pravila za sva biljna gnojiva, a ona vrijede i za koprivu.
+Postupak ima tri dijela: **1. kopriva u posudi, 2. čekanje, 3. miješanje s vodom i zalijevanje**. Najvažnije pravilo: tekućina koja nastane vrlo je jaka pa se **nikad ne lijeva čista**, nego se uvijek miješa s vodom.
 
-![Infografika: gnojivo od koprive u pet koraka. Svježu koprivu nabijte u posudu bez vode, poklopite, jednom tjedno provjerite, procijedite, razrijedite vodom, 1 dio tekućine na 20 dijelova vode, i zalijte uz korijen](/images/articles/infografika-gnojivo-od-koprive.webp)
+![Infografika: gnojivo od koprive u pet koraka. Svježu koprivu nabijte u posudu, vodu ne dodajte ili je dolijte samo do prekrivanja, poklopite i čekajte, procijedite tekućinu, pomiješajte je s vodom i zalijte uz korijen](/images/articles/infografika-gnojivo-od-koprive-animacija.webp)
 
-1. **Pripremite posudu.** Treba vam bačva, kanta ili druga velika posuda s poklopcem. Poklopac sprječava da se smjesa isuši i da u nju uđe kišnica.
+![Infografika: gnojivo od koprive od posude do zalijevanja. Kopriva u posudi, čekanje do tamne i mutne tekućine, zalijevanje uvijek razrijeđenom tekućinom: 1 dl tekućine na 2 l vode ili 2 dl na 2 l vode](/images/articles/infografika-gnojivo-od-koprive.webp)
 
-2. **Nabijte koprivu.** Rezanu svježu koprivu čvrsto utisnite u posudu da stane što više. Svježa zelena masa sadrži oko 90 % vode, pa **pri pripremi vodu ne dodajte** (vodom se tekućina razrjeđuje tek prije zalijevanja). Ako koristite osušenu koprivu, prelijte je vodom dok je ne prekrije.
+### 1. Kopriva u posudi
 
-3. **Poklopite i ostavite.** Posudu držite zatvorenom na mjestu daleko od kuće jer miris može biti jak.
+Trebaju vam kanta, bačva ili druga posuda s poklopcem, rukavice i škare.
 
-4. **Provjeravajte jednom tjedno.** Raspadanje traje od nekoliko dana do nekoliko tjedana, ovisno o temperaturi i materijalu. Gotovo je kada se biljka raspala, a tekućina je **tamna i mutna**.
+1. **Narežite koprivu.** Uzmite zdrave zelene dijelove, bez znakova bolesti i plijesni.
+2. **Nabijte je u posudu.** [RHS](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers) savjetuje da se svježi materijal čvrsto utisne kako bi stalo što više.
+3. **Odlučite o vodi.** Imate dvije mogućnosti:
+   - **Način A, bez vode.** Svježa zelena masa sadrži oko 90 % vode, pa prema RHS-u dodatna voda nije potrebna. Tekućina nastaje raspadanjem same biljke.
+   - **Način B, s vodom.** Nalijte vode tek toliko da kopriva bude prekrivena. Tako rade i mnogi drugi recepti, primjerice [Grow Veg](https://www.growveg.co.uk/guides/better-than-miraclegro-make-fertilizer-from-nettles/), a za **osušenu koprivu** to je jedini način.
 
-5. **Procijedite.** Tekućinu ispustite na slavinu ili procijedite kroz sito. Ostatak biljne mase stavite na kompost.
+   Zapišite na posudu koji ste način izabrali, jer o tome ovisi omjer pri zalijevanju.
+4. **Poklopite i ostavite podalje od kuće.** Miris može biti jak.
 
-U domaćim se receptima često dodaje voda (na primjer, određena količina koprive na 10 litara). Ako to činite, jačina tekućine se mijenja, pa krenite od slabijeg razrjeđenja i pratite biljke.
+### 2. Čekanje i procjeđivanje
 
-## Razrjeđivanje i primjena
+- **Jednom tjedno** provjerite posudu.
+- Raspadanje traje [od nekoliko dana do nekoliko tjedana](https://www.rhs.org.uk/garden-jobs/homemade-fertilisers), ovisno o temperaturi. [Moulton College](https://www.moulton.ac.uk/about/latest-news/how-to-make-nettle-tea-fertiliser) navodi tri do četiri tjedna.
+- **Gotovo je** kada se lišće raspalo, a tekućina je **tamna i mutna**.
+- Ako se posuda napuhne, poklopac polako odvijte da izađe plin, pa je ponovno zatvorite.
+- Tekućinu **procijedite** kroz sito ili ispustite na slavinu posude, ulijte u bocu i označite je, na primjer „koncentrat, ne zalijevati čisto“. Ostatak biljne mase stavite na kompost.
 
-RHS za razrjeđivanje navodi sljedeće:
+### 3. Miješanje s vodom i zalijevanje
 
-- **Svježa kopriva, pripremljena bez dodane vode:** 1 dio tekućine na **20 dijelova vode** (1 : 20)
-- **Osušena kopriva, pripremljena s dodanom vodom:** 1 dio tekućine na **10 dijelova vode** (1 : 10)
-- Gotova mješavina treba izgledati poput **slabog čaja**
+**Tekućinu nikad ne lijevajte čistu.** Grow Veg je opisuje kao prejaku za upotrebu u izvornom obliku. Prije zalijevanja je u kanti za zalijevanje pomiješajte s vodom:
 
-Omjer se odnosi na vodu kojom razrjeđujete gotovu tekućinu, ne na vodu iz pripreme. Zato 1 : 20 znači 1 dio tekućine i 20 dijelova vode, a ne 20 dijelova ukupno. Primjer izračuna (naš, nije iz izvora): u 2 litre vode ide 100 ml tekućine pri omjeru 1 : 20 ili 200 ml pri omjeru 1 : 10, a u kantu od 10 litara vode 500 ml odnosno 1 litra.
+- **Način A (u pripremi bez vode): 1 dio tekućine na 20 dijelova vode (1 : 20).** U praksi: **1 dl tekućine na 2 l vode**, odnosno 5 dl na 10 l.
+- **Način B (u pripremi s vodom): 1 dio tekućine na 10 dijelova vode (1 : 10).** U praksi: **2 dl tekućine na 2 l vode**, odnosno 1 l na 10 l.
 
-![Infografika: koliko vode u gnojivo od koprive. Svježa kopriva 1 dio tekućine na 20 dijelova vode, osušena kopriva 1 dio tekućine na 10 dijelova vode, na primjer 100 odnosno 200 ml tekućine u 2 litre vode](/images/articles/infografika-gnojivo-od-koprive-razrjedivanje.webp)
+„Dio“ može biti bilo koja mjera, čaša, decilitar ili litra, samo tekućinu i vodu mjerite istom mjerom. Omjere navodi RHS, a primjeri u decilitrima i litrama naš su izračun. Gotova mješavina treba izgledati poput **slabog čaja**.
 
-Zalijevajte **uz korijen**. Prema RHS-u to je prikladno za jednogodišnje cvijeće, biljke u posudama i povrće poput rajčice ili jagoda, a [rajčice u teglama na balkonu](https://www.cultivias.com/povrce/sadnja-rajcica-u-tegle-na-balkonu/) pripadaju upravo toj skupini. Starim stablima, grmovima i trajnicama redovita prihrana nije potrebna.
+Zalijevajte **uz korijen**, kantom za zalijevanje. Prema RHS-u to je prikladno za jednogodišnje cvijeće, biljke u posudama i povrće poput rajčice, a [rajčice u teglama na balkonu](https://www.cultivias.com/povrce/sadnja-rajcica-u-tegle-na-balkonu/) pripadaju upravo toj skupini. Grow Veg savjetuje zalijevanje razrijeđenom tekućinom svakih 1 do 2 tjedna. Starim stablima, grmovima i trajnicama redovita prihrana nije potrebna.
 
 **Ne prskajte gnojivo po listu.** Pitanje je li kopriva dobra za prskanje voća i povrća često se postavlja, ali RHS izričito savjetuje da se domaća gnojiva ne nanose raspršivačem, kako se ne bi udisali mikroorganizmi. Zato koristite kantu za zalijevanje.
 
