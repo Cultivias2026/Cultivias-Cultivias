@@ -208,3 +208,6 @@
 .ig .ig-faze .ig-fz-c { background: #e9f4ee; border-left: 4px solid var(--ig-boja); padding: 0.4rem 0.6rem; border-radius: 0.25rem; font-weight: 700; }
 .ig .ig-faze .ig-fz-n { background: #fdf1f0; border-left: 4px solid #b3261e; padding: 0.4rem 0.6rem; border-radius: 0.25rem; font-weight: 800; color: #8c1d18; }
 @media (max-width: 640px) { .ig .ig-faze { grid-template-columns: minmax(0, 1fr); } }
+
+.ig .ig-recept svg { width: 100%; height: auto; }
+.ig .ig-crtez.ig-recept svg { max-width: none; margin-top: 0; }

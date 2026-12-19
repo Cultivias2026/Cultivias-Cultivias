@@ -195,7 +195,128 @@ function crtezFaze() {
     .join('')}</ol>`;
 }
 
-const CRTEZI = { vrijeme: crtezVrijeme, prst: crtezPrst, razmak: crtezRazmak, tegla: crtezTegla, trulez: crtezTrulez, gnojivo: crtezGnojivo, 'gnojivo-koraci': () => crtezGnojivo('koraci'), 'gnojivo-faze': crtezFaze };
+// ---------- Gnojivo od koprive: "recept" (veliki ilustrirani koraci) ----------
+const GR = { zel: '#216b4d', zel2: '#2e8b63', svj: '#e8f3ed', voda: '#3f86bd', cr: '#b3261e', tamna: '#4a2f1b', cajna: '#d9a653', tekst: '#121815', sivo: '#56615a' };
+function listPut(L = 30, W = 11) {
+  // nazubljen list koprive, vrh gore; zubi su naizmjenično dulji i kraći
+  const n = 12, d = [];
+  const pt = (k, strana) => {
+    const sk = k / n, y = -L + sk * L * 1.75;
+    const w = W * Math.pow(Math.sin(Math.PI * Math.pow(sk, 0.82)), 0.9) * (k % 2 ? 1 : 0.78);
+    return `${(strana * w).toFixed(1)} ${y.toFixed(1)}`;
+  };
+  for (let k = 0; k <= n; k++) d.push((k === 0 ? 'M' : 'L') + pt(k, 1));
+  for (let k = n; k >= 0; k--) d.push('L' + pt(k, -1));
+  return d.join('') + 'Z';
+}
+const LIST_D = listPut();
+const grList = (x, y, rot, sc, boja = 'url(#gr-list)') =>
+  `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${sc})"><path d="${LIST_D}" fill="${boja}" stroke="#1d5c42" stroke-width="1.2" stroke-linejoin="round"/><path d="M0 -26V22M0 -8L-7 -14M0 -8L7 -14M0 4L-8 -2M0 4L8 -2" stroke="#bfe3cf" stroke-width="1.4" stroke-linecap="round" fill="none"/></g>`;
+const grKanta = (cx, vrh, sirina, visina, poklopac = false) => {
+  const sg = sirina / 2, dn = sirina * 0.43, dno = vrh + visina;
+  return (
+    `<ellipse cx="${cx}" cy="${dno}" rx="${dn}" ry="9" fill="#000" opacity=".12"/>` +
+    `<path d="M${cx - sg} ${vrh}L${cx - dn} ${dno}Q${cx} ${dno + 12} ${cx + dn} ${dno}L${cx + sg} ${vrh}Z" fill="url(#gr-kanta)" stroke="#8da398" stroke-width="2.5" stroke-linejoin="round"/>` +
+    `<path d="M${cx - sg + 6} ${vrh + 32}Q${cx} ${vrh + 40} ${cx + sg - 6} ${vrh + 32}" stroke="#fff" stroke-width="3" opacity=".55" fill="none"/>` +
+    (poklopac
+      ? `<ellipse cx="${cx}" cy="${vrh}" rx="${sg + 8}" ry="12" fill="${GR.zel}"/><ellipse cx="${cx}" cy="${vrh - 4}" rx="${sg + 8}" ry="12" fill="${GR.zel2}"/><rect x="${cx - 14}" y="${vrh - 20}" width="28" height="12" rx="6" fill="${GR.zel}"/>`
+      : `<ellipse cx="${cx}" cy="${vrh}" rx="${sg}" ry="12" fill="#d6e0da" stroke="#8da398" stroke-width="2.5"/>`)
+  );
+};
+const grPilula = (x, y, w, tekst, boja, ispuna = '#fff') =>
+  `<rect x="${x}" y="${y}" width="${w}" height="32" rx="16" fill="${ispuna}" stroke="${boja}" stroke-width="2.5"/><text x="${x + w / 2}" y="${y + 22}" text-anchor="middle" font-size="16.5" font-weight="800" fill="${boja}">${tekst}</text>`;
+const grZaglavlje = (x, y, w, br, naslov) =>
+  `<path d="M${x} ${y + 52}V${y + 16}a16 16 0 0 1 16-16h${w - 32}a16 16 0 0 1 16 16v36z" fill="${GR.zel}"/>` +
+  `<circle cx="${x + 34}" cy="${y + 26}" r="18" fill="#fff"/><text x="${x + 34}" y="${y + 33}" text-anchor="middle" font-size="22" font-weight="900" fill="${GR.zel}">${br}</text>` +
+  `<text x="${x + 64}" y="${y + 34}" font-size="23" font-weight="800" fill="#fff">${naslov}</text>`;
+const grTekst = (x, y, redovi) => redovi.map((r, i) => `<text x="${x}" y="${y + i * 26}" font-size="18" font-weight="600" fill="${GR.tekst}">${r}</text>`).join('');
+const grKartica = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="#fff" stroke="#cfdcd5" stroke-width="2"/>`;
+const grStrijela = (x, y) => `<circle cx="${x}" cy="${y}" r="20" fill="${GR.zel}" stroke="#fff" stroke-width="4"/><path d="M${x - 5} ${y - 9}l10 9-10 9" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
+
+function grMjerica(x, y, w, h, razina, boja, oznaka) {
+  // kuhinjska mjerica s podjelom i ručkom
+  const dno = y + h, vis = h * razina;
+  return (
+    `<path d="M${x} ${y}L${x + 6} ${dno}h${w - 12}L${x + w} ${y}" fill="#f4f9f7" stroke="#8da398" stroke-width="3" stroke-linejoin="round"/>` +
+    `<clipPath id="gr-cl-${oznaka}"><path d="M${x + 1.5} ${y}L${x + 7} ${dno - 1.5}h${w - 14}L${x + w - 1.5} ${y}z"/></clipPath>` +
+    `<g clip-path="url(#gr-cl-${oznaka})"><rect x="${x}" y="${dno - vis}" width="${w}" height="${vis}" fill="${boja}"/><rect x="${x}" y="${dno - vis}" width="${w}" height="5" fill="#fff" opacity=".35"/></g>` +
+    [0.25, 0.5, 0.75].map((r) => `<path d="M${x + w - 14} ${dno - h * r}h12" stroke="#8da398" stroke-width="2"/>`).join('') +
+    `<path d="M${x + w} ${y + 8}q22 0 20 24t-17 26" stroke="#8da398" stroke-width="5" fill="none" stroke-linecap="round"/>`
+  );
+}
+
+function crtezRecept() {
+  const gl = (id, a, b) => `<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+  const defs =
+    gl('gr-list', '#7fc79c', '#3f8c63') + gl('gr-kanta', '#eef3f0', '#c3d0c8') + gl('gr-tam', '#6b4426', '#3a2314') + gl('gr-vod', '#9bd0f0', '#4a90c2') + gl('gr-caj', '#efd29b', '#d3a04f');
+  // ---- 1. kopriva u posudi
+  const k1 = 0, k2 = 495, KY = 0, KW = 465, KH = 350, IY = 52, IH = 150;
+  const s1 =
+    `<rect x="${k1 + 1}" y="${IY}" width="${KW - 2}" height="${IH}" fill="${GR.svj}"/>` +
+    grKanta(232, 118, 150, 78) +
+    [[190, 104, -28], [214, 92, 6], [244, 98, 24], [272, 106, 44], [200, 118, 70], [236, 112, -50], [262, 120, -18]].map(([x, y, r], i) => grList(x, y, r, 1.05 - (i % 3) * 0.07)).join('') +
+    `<path d="M120 76v26" stroke="${GR.zel}" stroke-width="6" stroke-linecap="round"/><path d="M108 94l12 14 12-14" stroke="${GR.zel}" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` +
+    `<text x="120" y="68" text-anchor="middle" font-size="16" font-weight="800" fill="${GR.zel}">pritisnite</text>`;
+  // ---- 2. čekanje
+  const x2 = k2;
+  const s2 =
+    `<rect x="${x2 + 1}" y="${IY}" width="${KW - 2}" height="${IH}" fill="${GR.svj}"/>` +
+    `<path d="M${x2 + 24} 150l30-26 30 26v26H${x2 + 24}z" fill="#efe7da" stroke="#9a8a72" stroke-width="3" stroke-linejoin="round"/><rect x="${x2 + 46}" y="154" width="16" height="22" rx="2" fill="#9a8a72"/>` +
+    `<path d="M${x2 + 94} 166h42" stroke="${GR.zel}" stroke-width="3" stroke-dasharray="6 6"/>` +
+    grKanta(x2 + 232, 120, 150, 74, true) +
+    `<clipPath id="gr-okno"><circle cx="${x2 + 232}" cy="164" r="26"/></clipPath><circle cx="${x2 + 232}" cy="164" r="29" fill="#fff" stroke="#8da398" stroke-width="3"/><g clip-path="url(#gr-okno)"><rect x="${x2 + 200}" y="136" width="64" height="60" fill="url(#gr-tam)"/>${[[-10, 156], [8, 170], [-2, 182]].map(([dx, y]) => `<ellipse cx="${x2 + 232 + dx}" cy="${y}" rx="9" ry="4" fill="#5d7a3a" opacity=".85"/>`).join('')}</g>` +
+    [[216, 88, 5], [240, 78, 7], [258, 92, 4]].map(([dx, y, r]) => `<circle cx="${x2 + dx}" cy="${y}" r="${r}" fill="none" stroke="${GR.zel2}" stroke-width="3"/>`).join('') +
+    `<rect x="${x2 + 330}" y="104" width="92" height="84" rx="10" fill="#fff" stroke="${GR.zel}" stroke-width="3"/><path d="M${x2 + 330} 114a10 10 0 0 1 10-10h72a10 10 0 0 1 10 10v16h-92z" fill="${GR.zel}"/><text x="${x2 + 376}" y="124" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">tjedan</text><text x="${x2 + 376}" y="170" text-anchor="middle" font-size="40" font-weight="900" fill="${GR.zel}">1×</text>` +
+    `<text x="${x2 + 54}" y="196" text-anchor="middle" font-size="14" font-weight="800" fill="${GR.sivo}">podalje od kuće</text>`;
+  // ---- 3. miješanje s vodom
+  const Y3 = 380, W3 = 960, H3 = 360, I3 = Y3 + 52;
+  const biljka = (cx, by) =>
+    `<path d="M${cx - 34} ${by}h68l-9 50h-50z" fill="#c9764a"/><ellipse cx="${cx}" cy="${by}" rx="34" ry="8" fill="#7a5a3a"/><path d="M${cx} ${by - 2}V${by - 62}" stroke="${GR.zel}" stroke-width="5" stroke-linecap="round"/>` +
+    grList(cx - 24, by - 38, -58, 0.8) + grList(cx + 24, by - 48, 58, 0.8) + grList(cx - 14, by - 64, -28, 0.7, '#8cc7a8') + grList(cx + 16, by - 72, 30, 0.7, '#8cc7a8');
+  const s3 =
+    `<rect x="1" y="${I3}" width="${W3 - 2}" height="196" fill="${GR.svj}"/>` +
+    // ne: čista tekućina
+    `<rect x="26" y="${I3 + 14}" width="212" height="168" rx="14" fill="#fdf1f0" stroke="${GR.cr}" stroke-width="2.5" stroke-dasharray="7 6"/>` +
+    `<path d="M114 ${I3 + 36}h36v20l10 12v60a10 10 0 0 1-10 10h-36a10 10 0 0 1-10-10v-60l10-12z" fill="url(#gr-tam)" stroke="#2c1a0e" stroke-width="3"/><rect x="117" y="${I3 + 22}" width="30" height="16" rx="4" fill="#7a5a3a"/>` +
+    `<circle cx="132" cy="${I3 + 84}" r="58" fill="none" stroke="${GR.cr}" stroke-width="9" opacity=".9"/><path d="M91 ${I3 + 43}l82 82" stroke="${GR.cr}" stroke-width="9" opacity=".9" stroke-linecap="round"/>` +
+    `<text x="132" y="${I3 + 168}" text-anchor="middle" font-size="20" font-weight="900" fill="${GR.cr}">NIKAD ČISTO</text>` +
+    // da: jednadžba
+    grMjerica(266, I3 + 62, 74, 92, 0.62, 'url(#gr-tam)', 'a') +
+    `<text x="303" y="${I3 + 176}" text-anchor="middle" font-size="22" font-weight="900" fill="${GR.tamna}">1 dl</text><text x="303" y="${I3 + 196}" text-anchor="middle" font-size="13.5" font-weight="700" fill="${GR.sivo}">tekućine</text>` +
+    `<text x="388" y="${I3 + 118}" text-anchor="middle" font-size="46" font-weight="900" fill="${GR.zel}">+</text>` +
+    grMjerica(430, I3 + 34, 118, 120, 0.85, 'url(#gr-vod)', 'b') +
+    `<text x="489" y="${I3 + 176}" text-anchor="middle" font-size="22" font-weight="900" fill="#2f78a8">2 l</text><text x="489" y="${I3 + 196}" text-anchor="middle" font-size="13.5" font-weight="700" fill="${GR.sivo}">vode</text>` +
+    `<text x="612" y="${I3 + 118}" text-anchor="middle" font-size="46" font-weight="900" fill="${GR.zel}">=</text>` +
+    grMjerica(654, I3 + 34, 118, 120, 0.85, 'url(#gr-caj)', 'c') +
+    `<text x="713" y="${I3 + 176}" text-anchor="middle" font-size="19" font-weight="900" fill="#8a5d18">boje slabog čaja</text>` +
+    // zalijevanje
+    `<g transform="translate(884 ${I3 + 4})">${grKantaZaljev()}</g>`;
+  const pil3 = Y3 + 52 + 196 + 24;
+  const tekst3 =
+    grPilula(24, pil3, 440, 'Način A (u pripremi bez vode): 1 dl + 2 l vode', GR.zel) +
+    grPilula(486, pil3, 450, 'Način B (u pripremi s vodom): 2 dl + 2 l vode', GR.voda) +
+    `<text x="480" y="${pil3 + 72}" text-anchor="middle" font-size="19" font-weight="700" fill="${GR.tekst}">Zalijte <tspan font-weight="900">uz korijen</tspan>, ne prskajte po listu. Smjesu iskoristite kad je zamiješate.</text>`;
+  const kartice =
+    grKartica(k1, KY, KW, KH) + grZaglavlje(k1, KY, KW, 1, 'Kopriva u posudi') + s1 +
+    grTekst(24, 228, ['Svježu koprivu narežite i čvrsto nabijte', 'u kantu s poklopcem. Ne punite do vrha.', 'Vodu birate ovako:']) +
+    grPilula(24, 304, 176, 'A: bez vode', GR.zel) + grPilula(212, 304, 232, 'B: voda tek do prekrivanja', GR.voda) +
+    grKartica(k2, KY, KW, KH) + grZaglavlje(k2, KY, KW, 2, 'Čekanje i procjeđivanje') + s2 +
+    grTekst(k2 + 24, 228, ['Poklopite i držite podalje od kuće.', 'Jednom tjedno provjerite: traje od nekoliko', 'dana do nekoliko tjedana.']) +
+    grPilula(k2 + 24, 304, 417, 'Gotovo: tekućina tamna i mutna, procijedite', GR.zel) +
+    grStrijela(480, 176) +
+    grKartica(0, Y3, W3, H3) + grZaglavlje(0, Y3, W3, 3, 'Miješanje s vodom i zalijevanje') + s3 + tekst3;
+  return `<div class="ig-crtez ig-recept">${svg('-2 -2 964 ' + (Y3 + H3 + 8), '<defs>' + defs + '</defs>' + kartice, '', 'Gnojivo od koprive u tri koraka: kopriva čvrsto nabijena u posudu s poklopcem, čekanje uz tjednu provjeru dok tekućina ne postane tamna i mutna, te miješanje 1 dl tekućine s 2 l vode i zalijevanje uz korijen. Čistu tekućinu nikad ne lijevati.')}</div>`;
+}
+function grKantaZaljev() {
+  return (
+    `<path d="M-6 118h60l-6 30h-48z" fill="${GR.zel}" opacity=".0"/>` +
+    `<path d="M-62 98h56l-6 52h-44z" fill="${GR.zel}"/><path d="M-6 112l44-34" stroke="${GR.zel}" stroke-width="8" stroke-linecap="round"/><path d="M-62 98q4-26 28-26" stroke="${GR.zel}" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="46" cy="72" rx="11" ry="5" transform="rotate(-36 46 72)" fill="${GR.zel2}"/>` +
+    [0, 1, 2].map((i) => `<circle cx="${48 + i * 5}" cy="${96 + i * 14}" r="3.4" fill="${GR.voda}"/>`).join('') +
+    `<path d="M26 150h26" stroke="${GR.tamna}" stroke-width="10" stroke-linecap="round" opacity=".5"/><text x="-14" y="180" text-anchor="middle" font-size="14" font-weight="800" fill="${GR.zel}">uz korijen</text>`
+  );
+}
+
+const CRTEZI = { vrijeme: crtezVrijeme, prst: crtezPrst, razmak: crtezRazmak, tegla: crtezTegla, trulez: crtezTrulez, gnojivo: crtezGnojivo, 'gnojivo-koraci': () => crtezGnojivo('koraci'), 'gnojivo-faze': crtezFaze, 'gnojivo-recept': crtezRecept };
 
 // ---------- blokovi ----------
 const BLOKOVI = {

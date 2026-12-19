@@ -129,7 +129,7 @@ export const INFOGRAFIKE = {
   },
   'gnojivo-od-koprive': {
     t: 'Gnojivo od koprive: od posude do zalijevanja', s: 'Tekućina od koprive nikad se ne lijeva čista, nego se uvijek miješa s vodom', izvori: 'Kraljevsko hortikulturno društvo (RHS), Moulton College',
-    b: [['crtez', 'gnojivo-faze']],
+    b: [['crtez', 'gnojivo-recept']],
   },
   'gnojivo-od-koprive-animacija': {
     t: 'Gnojivo od koprive u pet koraka', s: 'Pogledajte kako izgleda cijeli postupak', izvori: 'Kraljevsko hortikulturno društvo (RHS)',
