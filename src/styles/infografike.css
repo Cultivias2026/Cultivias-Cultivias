@@ -158,56 +158,5 @@
 @media (max-width: 640px) { .ig { padding: 1.1rem 0.9rem 0.9rem; } }
 @media print { .ig { break-inside: avoid; border: 0; padding: 0; } .ig * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
 
-/* Animirana uputa (crtez 'gnojivo'): 5 prizora po 4 s u petlji od 20 s */
-.ig .gn-s { opacity: 0; animation: gn-sc 20s infinite; }
-.ig .gn-s2 { animation-delay: 4s; }
-.ig .gn-s3 { animation-delay: 8s; }
-.ig .gn-s4 { animation-delay: 12s; }
-.ig .gn-s5 { animation-delay: 16s; }
-.ig .gn-m { animation-duration: 20s; animation-iteration-count: infinite; animation-fill-mode: both; }
-.ig .gn-s2 .gn-m { animation-delay: 4s; }
-.ig .gn-s3 .gn-lid { animation-name: gn-lid; animation-delay: 8s; }
-.ig .gn-s2 .gn-vod { animation-name: gn-lvl; transform-box: fill-box; transform-origin: 50% 100%; }
-.ig .gn-s2 .gn-str { animation-name: gn-str; animation-duration: 0.7s; }
-.ig .gn-s1 .gn-fall { animation-name: gn-fall; }
-.ig .gn-s3 .gn-bub { animation-name: gn-bub; animation-duration: 1.6s; }
-.ig .gn-s4 .gn-str { animation-name: gn-str; animation-duration: 0.7s; }
-.ig .gn-s4 .gn-lvl { animation-name: gn-lvl; animation-delay: 12s; transform-box: fill-box; transform-origin: 50% 100%; }
-.ig .gn-s5 .gn-drop { animation-name: gn-drop; animation-duration: 1s; }
-.ig .gn-prog { animation: gn-prog 20s linear infinite; transform-box: fill-box; transform-origin: 0 50%; }
-@keyframes gn-sc { 0% { opacity: 0; } 2% { opacity: 1; } 18% { opacity: 1; } 20%, 100% { opacity: 0; } }
-@keyframes gn-fall { 0% { transform: translateY(-70px); opacity: 0; } 3% { opacity: 1; } 11% { transform: translateY(0); } 100% { transform: translateY(0); opacity: 1; } }
-@keyframes gn-lid { 0% { transform: translateY(-70px); } 4% { transform: translateY(-70px); } 12% { transform: translateY(0); } 100% { transform: translateY(0); } }
-@keyframes gn-bub { 0% { transform: translateY(0); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(-26px); opacity: 0; } }
-@keyframes gn-str { to { stroke-dashoffset: -24; } }
-@keyframes gn-lvl { 0% { transform: scaleY(0.05); } 15% { transform: scaleY(1); } 100% { transform: scaleY(1); } }
-@keyframes gn-drop { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(24px); opacity: 0; } }
-@keyframes gn-prog { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-@media (prefers-reduced-motion: reduce) { .ig .ig-anim { display: none; } }
-@media print { .ig .ig-anim { display: none; } }
-
-/* Statična mreža koraka (gnojivo): vidi se u slici za dijeljenje, ispisu i uz 'smanji pokrete' */
-.ig .ig-stat { display: none; }
-@media (prefers-reduced-motion: reduce) { .ig .ig-stat { display: grid; } }
-@media print { .ig .ig-stat { display: grid; } }
-.ig .ig-gnk { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem 1rem; margin-bottom: 1.25rem; }
-.ig .ig-gnk li { display: block; }
-.ig .ig-gnk svg { width: 100%; border-radius: 0.5rem; background: #f4f6f5; }
-.ig .ig-gnk .ig-naziv { margin-top: 0.5rem; }
-.ig .ig-gnk-broj { display: flex; flex-direction: column; justify-content: center; border-top: 1px solid var(--ig-line); padding: 0.5rem 0.25rem; }
-@media (max-width: 640px) { .ig .ig-gnk { grid-template-columns: minmax(0, 1fr); } }
-
-/* Sažetak u tri faze (gnojivo od koprive) */
-.ig .ig-faze { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem 1rem; margin: 0.25rem 0 0.5rem; }
-.ig .ig-faze > li { display: flex; flex-direction: column; }
-.ig .ig-faze svg { width: 100%; border-radius: 0.5rem; background: #f4f6f5; }
-.ig .ig-faze .ig-naziv-v { display: flex; align-items: center; gap: 0.5rem; margin: 0.6rem 0 0.4rem; font-weight: 800; font-size: 1.15rem; line-height: 1.2; }
-.ig .ig-faza-br { flex: none; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--ig-boja); color: #fff; font-size: 1rem; }
-.ig .ig-faze ul { display: flex; flex-direction: column; gap: 0.45rem; }
-.ig .ig-faze li > ul > li { font-size: 0.95rem; line-height: 1.35; }
-.ig .ig-faze .ig-fz-c { background: #e9f4ee; border-left: 4px solid var(--ig-boja); padding: 0.4rem 0.6rem; border-radius: 0.25rem; font-weight: 700; }
-.ig .ig-faze .ig-fz-n { background: #fdf1f0; border-left: 4px solid #b3261e; padding: 0.4rem 0.6rem; border-radius: 0.25rem; font-weight: 800; color: #8c1d18; }
-@media (max-width: 640px) { .ig .ig-faze { grid-template-columns: minmax(0, 1fr); } }
-
 .ig .ig-recept svg { width: 100%; height: auto; }
 .ig .ig-crtez.ig-recept svg { max-width: none; margin-top: 0; }

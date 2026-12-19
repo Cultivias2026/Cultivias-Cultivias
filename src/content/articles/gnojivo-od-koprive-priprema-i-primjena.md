@@ -80,8 +80,6 @@ Postupak ima tri dijela: **1. kopriva i voda u posudi, 2. čekanje, 3. razrjeđi
 
 ![Infografika: gnojivo od koprive od posude do zalijevanja. Kopriva stisnuta u posudu i prelivena vodom, ohlapno poklopljena oko dva tjedna, zatim razrijeđena 1 prema 10, odnosno 2 dl tekućine na 2 l vode, i zalijevana samo po zemlji uz korijen](/images/articles/infografika-gnojivo-od-koprive.webp)
 
-![Infografika: gnojivo od koprive u pet koraka. Svježu koprivu stisnite u posudu, prelijte vodom do prekrivanja, ohlapno poklopite i čekajte, procijedite tekućinu, razrijedite je i zalijte uz korijen](/images/articles/infografika-gnojivo-od-koprive-animacija.webp)
-
 ### 1. Kopriva i voda u posudi
 
 1. **Odaberite posudu** bilo koje veličine, s poklopcem. Količine ovise o njoj, a omjer ostaje isti.

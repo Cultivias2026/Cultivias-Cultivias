@@ -131,10 +131,6 @@ export const INFOGRAFIKE = {
     t: 'Gnojivo od koprive: od posude do zalijevanja', s: 'Kopriva i voda, oko 2 tjedna čekanja, pa uvijek razrijedite 1 : 10', izvori: 'Kraljevsko hortikulturno društvo (RHS), Moulton College, Grow Veg, NAS',
     b: [['crtez', 'gnojivo-recept']],
   },
-  'gnojivo-od-koprive-animacija': {
-    t: 'Gnojivo od koprive u pet koraka', s: 'Pogledajte kako izgleda cijeli postupak', izvori: 'Kraljevsko hortikulturno društvo (RHS)',
-    b: [['crtez', 'gnojivo'], ['crtez', 'gnojivo-koraci']],
-  },
   'crni-ribiz-kalorije': {
     t: 'Crni ribiz: kalorije prema obliku', s: K,
     napomena: 'Sok: Oleofarm. Džem: Bonne Maman.',
