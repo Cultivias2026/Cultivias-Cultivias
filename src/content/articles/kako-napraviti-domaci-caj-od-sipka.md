@@ -3,7 +3,7 @@ title: "Kako napraviti domaći čaj od šipka: berba, čišćenje i sušenje"
 category: bilje
 author: redakcija
 image: /images/articles/sipak-caj-naslovna.webp
-perex: "Domaći čaj od šipka pravi se od suhih plodova divlje ruže: osušite ih cijele na najviše 50 °C, samljite u blenderu i prelijte kipućom vodom. Saznajte kada brati, kako ubrzati sušenje i zašto čaj treba procijediti kroz gusto cjedilo."
+perex: "Domaći čaj od šipka pravi se od suhih plodova divlje ruže: osušite ih cijele na 40 do 50 °C (najviše do 60 °C), samljite u blenderu i prelijte kipućom vodom. Saznajte kada brati, kako ubrzati sušenje i zašto čaj treba procijediti kroz gusto cjedilo."
 readTime: 6
 publishedAt: 2026-12-19
 expert_reviewed: false
@@ -13,7 +13,7 @@ tags:
   - sipak
   - recepti
 metaTitle: "Domaći čaj od šipka: berba, sušenje i priprema"
-metaDescription: "Kako napraviti domaći čaj od šipka: kada brati plodove, kako ih osušiti cijele na najviše 50 °C, samljeti i skuhati uz točne količine te procijediti kroz gusto cjedilo."
+metaDescription: "Kako napraviti domaći čaj od šipka: kada brati plodove, kako ih osušiti cijele na 40 do 50 °C, samljeti i skuhati uz točne količine te procijediti kroz gusto cjedilo."
 noindex: false
 ukratko:
   naslov: Domaći čaj od šipka ukratko
@@ -23,7 +23,7 @@ ukratko:
     - k: Berba
       v: "Plodovi crveni i čvrsti, od rujna do studenoga"
     - k: Sušenje
-      v: "Cijeli plodovi, bez prepolavanja, u tankom sloju na najviše 50 °C; brže uz toplu peć ili u pećnici"
+      v: "Cijeli plodovi, bez prepolavanja, u tankom sloju na 40 do 50 °C, najviše do 60 °C; brže uz toplu peć ili u pećnici"
     - k: Količina
       v: "1 žličica usitnjenih suhih plodova na 2 dl kipuće vode; samljeveno u blenderu manje, uz obavezno cijeđenje kroz gusto cjedilo"
     - k: Stajanje
@@ -53,7 +53,7 @@ related_articles:
   - kako-pravilno-osušiti-kamilicu-za-savršen-čaj
   - vodič-za-berbu-i-sušenje-mente-od-svježeg-lista-do-čaja
 ---
-Domaći čaj od šipka priprema se od **osušenih plodova divlje ruže**: plodove osušite na najviše 50 °C, usitnite ih i prelijte kipućom vodom, otprilike **žličicu na 2 dl**. Najvažniji korak koji se često preskače je cijeđenje, jer su unutar ploda dlačice koje nadražuju.
+Domaći čaj od šipka priprema se od **osušenih plodova divlje ruže**: plodove osušite na 40 do 50 °C (najviše do 60 °C), usitnite ih i prelijte kipućom vodom, otprilike **žličicu na 2 dl**. Najvažniji korak koji se često preskače je cijeđenje, jer su unutar ploda dlačice koje nadražuju.
 
 ## Koji šipak je za čaj
 
@@ -77,13 +77,23 @@ Plodove operite hladnom vodom, otresite i odrežite ostatke peteljke i čaške.
 
 **Sušimo ih cijele, bez prepolavanja.** Tako je najjednostavnije i ne treba vaditi sjemenke ni dlačice: sve ostaje u plodu, a dlačice se uklanjaju tek pri cijeđenju gotovog čaja. Sušenje cijelih plodova je sporije i valja ga pratiti. [Gospodarski list](https://gospodarski.hr/Rubrike/Ljekovito-bilje/sipurika-je-puna-c-vitamina) navodi da se mogu sušiti i prepolovljeni plodovi te da rezanje ili lagano gnječenje ubrzava sušenje, ali to nije potrebno.
 
-Plodove složite u **jednom tankom sloju** na rešetku sušilice ili na čistu mrežu. Sušite na **najviše 50 °C**, u sušilici ili tradicionalno na suncu. Sušenje je gotovo kada su plodovi tvrdi i lomljivi, bez ikakve mekoće. Isto načelo kao kod [sušenja kamilice](https://www.cultivias.com/bilje/kako-pravilno-osu%C5%A1iti-kamilicu-za-savr%C5%A1en-%C4%8Daj/) vrijedi i ovdje: tanak sloj i dobar protok zraka.
+Plodove složite u **jednom tankom sloju** na rešetku sušilice ili na čistu mrežu. Sušite na **40 do 50 °C, najviše do 60 °C**, u sušilici, pećnici ili na toplom prozračnom mjestu (pojedinosti niže). Sušenje je gotovo kada su plodovi tvrdi i lomljivi, bez ikakve mekoće. Isto načelo kao kod [sušenja kamilice](https://www.cultivias.com/bilje/kako-pravilno-osu%C5%A1iti-kamilicu-za-savr%C5%A1en-%C4%8Daj/) vrijedi i ovdje: tanak sloj i dobar protok zraka.
+
+### Na kojoj temperaturi sušiti
+
+Izvori nisu posve složni oko idealne temperature, pa evo što se zna:
+
+- **Sušilica:** [Biologyinsights](https://biologyinsights.com/how-to-dry-rosehips-for-tea-jelly-and-powder/) savjetuje 40 do 46 °C, plodove u jednom sloju, a trajanje od 8 do 12 sati ovisi o veličini plodova i jesu li rezani. Mi preporučujemo 40 do 50 °C.
+- **Pećnica:** Promesse de Fleurs (niže) navodi postupno podizanje do 60 °C. Postavite je na **najnižu moguću temperaturu** i **ostavite vrata odškrinuta**, na primjer zataknite drvenu kuhaču, da vlaga može izaći. To je praktičan savjet, a ne nalaz iz studije.
+- **Na zraku:** plodove složite na prozračnom, toplom i sjenovitom mjestu. Biologyinsights navodi tjedan dana ili dulje, a [Farmhouse and Blooms](https://farmhouseandblooms.com/?p=7312) otprilike mjesec dana, ovisno o veličini i vlažnosti plodova. Cijeli plodovi suše se sporije, pa često provjeravajte pljesni.
+
+**Čuva li niža temperatura vitamin C?** Često se tvrdi da niska temperatura čuva vitamin C, a visoka ga uništava, no istraživanja su složenija. [Erenturk i suradnici (2005)](https://agris.fao.org/search/ru/records/65df44a14c5aef494fe15520) navode da gubitak vitamina C pri sušenju cijelog šipka ovisi o trajanju sušenja, temperaturi zraka i vlazi plodova. U turskoj studiji [Aksüt i Polatcı (2022)](https://doaj.org/article/7bac031a0a834af78c094d2695c5cb44) plodovi su sušeni u konvekcijskoj sušilici na 40, 50, 60 i 70 °C, a 70 °C se pokazao najpovoljnijim za boju i vitamin C kod sorte „Yıldız“. Vjerojatno zato što je sušenje tada kraće (naša pretpostavka). Zato ne tvrdimo da je 50 °C „čarobna“ granica, nego da je kod kuće jednostavnije držati umjerenu temperaturu bez zagorijevanja (naš izbor).
 
 ### Kako ubrzati sušenje kod kuće
 
 Sušenje šipka zna potrajati, osobito cijelih plodova. Dva načina koja se u kući koriste:
 
-- **Uz peć na drva (naš kućni trik).** Plodove rasporedite u tankom sloju na mrežu, rešetku ili papir i stavite ih **u blizinu peći, ne na samu vruću ploču**. Cilj je topao zrak koji struji, a ne pečenje. Peć na drva teško je držati na stalnoj temperaturi, pa plodove češće okrećite i provjeravajte da se ne zagrijavaju iznad otprilike 50 °C, što je granica koju ovaj članak drži. Za ovaj postupak nemamo istraživanje, to je kućno iskustvo.
+- **Uz peć na drva (naš kućni trik).** Plodove rasporedite u tankom sloju na mrežu, rešetku ili papir i stavite ih **u blizinu peći, ne na samu vruću ploču**. Cilj je topao zrak koji struji, a ne pečenje. Peć na drva teško je držati na stalnoj temperaturi, pa plodove češće okrećite i provjeravajte da se ne zagrijavaju iznad otprilike 50 do 60 °C. Za ovaj postupak nemamo istraživanje, to je kućno iskustvo.
 - **U pećnici.** [Promesse de Fleurs](https://www.promessedefleurs.ie/gardening-tips/tutorial/how-to-dry-your-own-rosehips) navodi da sušenje u pećnici traje oko 8 sati, uz postupno podizanje temperature do 60 °C, a sušilica traje 9 do 12 sati. [Missouri Extension](https://extension.missouri.edu/GH1562) upozorava da pećnica suši dva do tri puta sporije od sušilice, da je u njoj teško držati nisku temperaturu i da hrana pred kraj lako zagori. Vrata pećnice zato odškrinite da vlaga izađe i često provjeravajte.
 
 Prepolovljeni plodovi suše se brže od cijelih, ali mi ih sušimo cijele i zato računamo na toplo mjesto i malo više vremena.
