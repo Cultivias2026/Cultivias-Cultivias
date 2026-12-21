@@ -2,7 +2,7 @@
 title: "Bazga (zova): sve o ovoj poznatoj biljci"
 category: voce
 author: redakcija
-image: /images/articles/cvijet-bazge-zove-.webp
+image: /images/articles/cvijet-bazge-zove.webp
 imageAlt: "Bijeli cvatovi bazge na grani u sunčanom danu"
 perex: >-
   Bazga(Sambucus nigra), poznata i pod nazivom zova, biljka je čiji mirisni

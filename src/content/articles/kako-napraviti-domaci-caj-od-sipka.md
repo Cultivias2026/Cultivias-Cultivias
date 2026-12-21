@@ -103,7 +103,7 @@ Plodove treba **osušiti odmah nakon berbe**, da se ne smeknu, ne potamne i ne p
 
 ## Kako skuhati čaj
 
-<figure class="cv-slika"><img src="/images/articles/sipak-zivo-caj-cijedenje-43.webp" alt="Čaj od šipka u loncu, cijeđenje kroz gusto cjedilo" width="608" height="456" loading="lazy" decoding="async"><figcaption>Čaj se uvijek cijedi kroz gusto cjedilo</figcaption></figure>
+<figure class="cv-slika"><img src="/images/articles/sipak-caj-cijedenje-kroz-cjedilo.webp" alt="Čaj od šipka u loncu, cijeđenje kroz gusto cjedilo" width="608" height="456" loading="lazy" decoding="async"><figcaption>Čaj se uvijek cijedi kroz gusto cjedilo</figcaption></figure>
 
 Izvori daju različite količine pa je dobro krenuti od manje i prilagoditi okusu:
 

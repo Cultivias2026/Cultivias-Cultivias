@@ -2,7 +2,7 @@
 title: "Loma Linda i dugovječnost: što su adventisti jeli i kako su živjeli"
 category: vijesti
 author: redakcija
-image: /images/articles/01_hook_73.webp
+image: /images/articles/loma-linda-plava-zona-7-3-godine-dulje.webp
 imageAlt: "Plakat s tekstom „7,3 godine dulje“ i prizorom Loma Linde u Kaliforniji s palmama i planinama u pozadini"
 perex: Cultivias serijal Plave Zone polazi od priče koju je široj publici
   približio Dan Buettner. Loma Linda u Kaliforniji peta je i posljednja postaja

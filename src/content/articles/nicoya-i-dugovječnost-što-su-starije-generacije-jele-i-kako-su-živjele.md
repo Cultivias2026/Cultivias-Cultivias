@@ -2,7 +2,7 @@
 title: "Nicoya i dugovječnost: što su starije generacije jele i kako su živjele"
 category: vijesti
 author: redakcija
-image: /images/articles/nicoya_plava_zona_.webp
+image: /images/articles/nicoya-plava-zona.webp
 imageAlt: "Dvije osobe hodaju seoskom cestom kroz brdoviti krajolik Nicoye, a u prvom planu su stol i kuća"
 perex: Na kostarikanskom poluotoku Nicoya stariji muškarci u povijesno
   promatranoj skupini imali su oko 20 % nižu smrtnost od ostatka zemlje. Iza tog

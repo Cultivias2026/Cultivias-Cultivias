@@ -59,7 +59,7 @@ Naziv **kopriva** nosi tri potpuno različite biljke: **pravu koprivu (*Urtica*)
 
 ## Prava kopriva: biljka koja žari
 
-<figure class="cv-slika"><img src="/images/articles/kopriva-zivo-prava-izbliza-23.webp" alt="Prava kopriva izbliza: nazubljeni listovi i žarne dlačice na stabljici" width="361" height="541" loading="lazy" decoding="async"><figcaption>Prava kopriva, <i>Urtica dioica</i>: nazubljeni listovi i žarne dlačice</figcaption></figure>
+<figure class="cv-slika"><img src="/images/articles/kopriva-prava-izbliza.webp" alt="Prava kopriva izbliza: nazubljeni listovi i žarne dlačice na stabljici" width="361" height="541" loading="lazy" decoding="async"><figcaption>Prava kopriva, <i>Urtica dioica</i>: nazubljeni listovi i žarne dlačice</figcaption></figure>
 
 Velika kopriva, *Urtica dioica*, višegodišnja je biljka. Prema [Kraljevskom hortikulturnom društvu (RHS)](https://www.rhs.org.uk/advice/profile?PID=714) ima puzave stabljike i rašireno korijenje, uspravne izdanke koji u plodnom tlu dosežu oko 2 m, ovalne listove sa šiljatim vrhom i nazubljenim rubom, duge oko 8 cm, u nasuprotnim parovima. Cvjetovi su viseći, poput rese, a pojavljuju se od kasnog proljeća do rane jeseni. Mala kopriva (*Urtica urens*) je jednogodišnja, obično niža od 60 cm, s listovima oko 4 cm.
 
@@ -73,7 +73,7 @@ Ako vam raste u vrtu, od nje možete napraviti [čaj od koprive](https://www.cul
 
 ## Mrtva kopriva: nalikuje, ali ne žari
 
-<figure class="cv-slika"><img src="/images/articles/kopriva-vrsta-mrtva-23.webp" alt="Crvena mrtva kopriva (Lamium purpureum) s ljubičastim cvjetovima u tegli" width="361" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Mrtva kopriva, <i>Lamium purpureum</i>: ljubičasti cvjetovi, ne žari</figcaption></figure>
+<figure class="cv-slika"><img src="/images/articles/kopriva-vrsta-mrtva-kopriva.webp" alt="Crvena mrtva kopriva (Lamium purpureum) s ljubičastim cvjetovima u tegli" width="361" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Mrtva kopriva, <i>Lamium purpureum</i>: ljubičasti cvjetovi, ne žari</figcaption></figure>
 
 Mrtva kopriva je rod *Lamium* u porodici usnatica (*Lamiaceae*), u kojoj su i menta i kadulja. Prema [savjetodavnoj službi Sveučilišta Sjeverne Karoline (NC State Extension)](https://plants.ces.ncsu.edu/plants/lamium-purpureum) naziv „mrtva“ odnosi se na sličnost lista s listom koprive, uz razliku da nema žarećih dlačica pa je „mrtva“. Raste uz ceste, na livadama, u vrtovima i na travnjacima.
 
@@ -86,7 +86,7 @@ Mrtvu koprivu nemojte miješati s pravom kad pripremate čaj ili gnojivo. Naši 
 
 ## Ukrasna kopriva: koleus u tegli i na balkonu
 
-<figure class="cv-slika"><img src="/images/articles/kopriva-vrsta-ukrasna-23.webp" alt="Koleus, ukrasna kopriva, s crveno-zelenim šarenim listovima u tegli" width="361" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Ukrasna kopriva, koleus: šareno lišće, za teglu i balkon</figcaption></figure>
+<figure class="cv-slika"><img src="/images/articles/kopriva-vrsta-ukrasna-kopriva.webp" alt="Koleus, ukrasna kopriva, s crveno-zelenim šarenim listovima u tegli" width="361" height="541" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Ukrasna kopriva, koleus: šareno lišće, za teglu i balkon</figcaption></figure>
 
 Ukrasna kopriva je **koleus**. [RHS](https://www.rhs.org.uk/plants/132520/wd/details) ga vodi kao *Coleus scutellarioides* i navodi „painted nettle“, odnosno „oslikana kopriva“, kao uobičajeni naziv. Latinsko ime nekoliko se puta mijenjalo, pa ga u rasadnicima nalazite i kao *Plectranthus scutellarioides* ili *Solenostemon scutellarioides*. Naraste 0,5 do 1 m.
 

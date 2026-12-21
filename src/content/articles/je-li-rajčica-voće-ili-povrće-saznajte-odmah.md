@@ -2,7 +2,7 @@
 title: Je li rajčica voće ili povrće? Saznajte odmah!
 category: povrce
 author: redakcija
-image: /images/articles/rajčica-poluzrela-.webp
+image: /images/articles/rajcica-poluzrela.webp
 imageAlt: "Zrela narančasta rajčica na biljci, krupni plan"
 perex: Rajčica se botanički klasificira kao voće, ali se u kulinarskom kontekstu
   smatra povrćem. Ova dvojnost proizlazi iz različitih kriterija koji se koriste

@@ -2,7 +2,7 @@
 title: "Čaj od mente, san, pamćenje i probava: što kažu istraživanja"
 category: bilje
 author: redakcija
-image: /images/articles/čaj-od-mente-u-šalici-s-medom-2.webp
+image: /images/articles/caj-od-mente-u-salici-s-medom.webp
 imageAlt: "Bijela šalica, staklenka meda sa žlicom za med i nekoliko listova mente na stolu"
 perex: Čaj od mente, poznat i kao čaj od peperminta ili spearminta, jedan je od
   najstarijih i najpopularnijih biljnih napitaka u svijetu. Koristi se

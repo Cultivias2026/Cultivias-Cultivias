@@ -2,7 +2,7 @@
 title: "Crni ribiz: sve što trebate znati o njemu"
 category: voce
 author: redakcija
-image: /images/articles/20240624_192501.webp
+image: /images/articles/crni-ribiz-zrele-bobice-na-grani.webp
 imageAlt: "Dvije zrele crne ribizle na grani, krupni plan"
 perex: Crni ribiz je popularna biljka poznata po svojem bogatom nutritivnom
   sastavu.

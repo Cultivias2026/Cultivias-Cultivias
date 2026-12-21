@@ -2,7 +2,7 @@
 title: "Dobri susjedi rajčice: 7 biljaka za bolji rast i razvoj"
 category: povrce
 author: redakcija
-image: /images/articles/zrioba-rajčice-od-zelene-do-crvene-.webp
+image: /images/articles/zrioba-rajcice-od-zelene-do-crvene.webp
 imageAlt: "Četiri rajčice u nizu na drvenom stolu: zelena, svijetložuta, žuta i narančastocrvena"
 perex: Rajčica je jedna od najpopularnijih povrtnih biljaka u vrtovima diljem svijeta.
 readTime: 3
