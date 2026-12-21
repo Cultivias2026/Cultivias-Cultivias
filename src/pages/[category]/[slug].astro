@@ -210,7 +210,7 @@ import '../../styles/infografike.css';
     <img
       id="article-hero-img"
       src={article.data.image}
-      alt={article.data.title}
+      alt={article.data.imageAlt ?? article.data.title}
       class="w-full object-cover"
       style="max-height: 520px; width: 100%;"
       loading="eager"
@@ -492,7 +492,7 @@ import '../../styles/infografike.css';
 
         {sljedeceUnos && (
           <a href={`${base}${sljedeceUnos.data.category}/${sljedeceUnos.slug}/`} class="cv-sljedece" data-ev="sljedece_citati" data-pagefind-ignore>
-            <img src={thumb(sljedeceUnos.data.image, 'sm')} alt="" width="88" height="88" loading="lazy" decoding="async" />
+            <img src={thumb(sljedeceUnos.data.image, 'sm')} alt={sljedeceUnos.data.imageAlt ?? sljedeceUnos.data.title} width="88" height="88" loading="lazy" decoding="async" />
             <span>
               <span class="cv-sljedece__oznaka">Pročitajte sljedeće</span>
               <span class="cv-sljedece__naslov">{sljedeceUnos.data.title}</span>

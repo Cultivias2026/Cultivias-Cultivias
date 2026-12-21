@@ -3,6 +3,7 @@ title: Kako napraviti kapi od crnog ribiza kod kuće?
 category: bilje
 author: redakcija
 image: /images/articles/kapi-crnog-ribiza-u-maloj-bočici.webp
+imageAlt: "Staklena bočica s kapaljkom i tamnim ekstraktom crnog ribiza na drvenoj podlozi"
 perex: Izrada kapi crnog ribiza kod kuće jednostavan je postupak, ali kapi
   sadrže alkohol i nisu lijek. 
 readTime: 4

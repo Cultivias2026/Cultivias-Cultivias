@@ -3,6 +3,7 @@ title: "Nuspojave soka od aronije: što trebate znati prije konzumacije"
 category: voce
 author: redakcija
 image: /images/articles/sok-od-aronije-u-staklenoj-boci.webp
+imageAlt: "Čaša i boca soka od aronije na drvenom stolu uz grančice aronije s bobicama"
 perex: Aronija, popularna biljka koja je sve češće prisutna u prehrani zbog
   svojih potencijalnih zdravstvenih prednosti. Iako se često promovira kao
   “super sok”, važno je biti svjestan i mogućih nuspojava koje može izazvati.

@@ -3,6 +3,7 @@ title: "Šipak ili nar: zašto se dvije različite biljke zovu isto"
 category: voce
 author: redakcija
 image: /images/articles/sipak-i-nar-nisu-ista-biljka.webp
+imageAlt: "Zdjela crvenih plodova šipka lijevo i prerezani nar desno"
 imageAI: true
 perex: "Šipak može biti pasja ruža (Rosa canina) s sitnim crvenim plodovima ili nar (Punica granatum) s velikim plodom punim zrna. Saznajte po čemu se razlikuju, otkud isti naziv i koju biljku kupujete."
 readTime: 5

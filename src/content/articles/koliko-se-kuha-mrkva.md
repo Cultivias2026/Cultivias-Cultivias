@@ -3,6 +3,7 @@ title: "Koliko se kuha mrkva? Vremena za cijelu mrkvu, kolutiće i paru"
 category: povrce
 author: redakcija
 image: /images/articles/koliko-se-kuha-mrkva.webp
+imageAlt: "Mrkva narezana na dasci, mrkva na stolu i kuhana mrkva u posudi za kuhanje na pari"
 perex: "Kolutići mrkve debljine oko 6 mm kuhaju se približno 4–6 minuta, a cijela srednja mrkva oko 10–15 minuta. Provjerite vremena za vodu i paru, postupak za 500 g i kako sačuvati ostatke."
 readTime: 3
 publishedAt: 2026-12-15

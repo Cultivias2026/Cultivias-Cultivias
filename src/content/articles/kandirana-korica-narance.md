@@ -3,6 +3,7 @@ title: "Kandirana korica naranče: jednostavan postupak s manje gorčine"
 category: voce
 author: redakcija
 image: /images/articles/kandirana-korica-narance.webp
+imageAlt: "Kore naranče posložene na rešetki u plehu, uz posudicu sirupa i cijele naranče na drvenom stolu"
 perex: "Kandiranu koricu naranče pripremite od 300 g korice, uz četiri kratka blanširanja i najmanje 30 minuta laganog kuhanja u sirupu od 400 g šećera i 400 ml vode. Saznajte kako je prosušiti i čuvati u hladnjaku."
 readTime: 3
 publishedAt: 2026-12-15

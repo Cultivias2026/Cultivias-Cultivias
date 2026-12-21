@@ -3,6 +3,7 @@ title: Koliko brzo raste ginko drvo i što utječe na njegov razvoj?
 category: bilje
 author: redakcija
 image: /images/articles/ginko-drvo-u-rastu.webp
+imageAlt: "Mlado stablo ginka u zelenom vrtu"
 perex: "Ginko (Ginkgo biloba) je jedno od najdugovječnijih stabala na planetu.
   No, koliko brzo zapravo raste? "
 readTime: 5

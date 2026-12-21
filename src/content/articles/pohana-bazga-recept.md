@@ -3,6 +3,7 @@ title: "Pohana bazga: jasan recept za lagano tijesto"
 category: voce
 author: redakcija
 image: /images/articles/pohana-bazga-recept.webp
+imageAlt: "Tanjur s pohanim cvjetovima bazge, uz zdjelicu meda i polovice limuna"
 perex: "Za pohanu bazgu trebaju vam 5 velikih cvatova, jaje, brašno i svijetlo pivo. Evo kako dobiti lagano tijesto i zlatnu, hrskavu koricu."
 readTime: 4
 publishedAt: 2026-12-06

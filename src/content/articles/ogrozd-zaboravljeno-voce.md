@@ -3,6 +3,7 @@ title: "Ogrozd: zaboravljeno voće naših vrtova"
 category: voce
 author: redakcija
 image: /images/articles/grana-ogrozda-sa-zrelim-plodovima.webp
+imageAlt: "Zreli crvenkasti plodovi ogrozda na grani"
 perex: >-
   Ovo nekad popularno voće, bogato vitaminom C, posljednjih
   godina polako nestaje s naših stolova. No, njegova vrijednost i ukus su

@@ -3,6 +3,7 @@ title: "Naranča: nutritivna vrijednost, vrste i uzgoj"
 category: voce
 author: redakcija
 image: /images/articles/oguljena-naranča.webp
+imageAlt: "Prerezana naranča i komadići kore, krupni plan"
 perex: Naranča, ili kako se u nekim krajevima kaže, narandža, jedno je od
   najpopularnijih i najomiljenijih voća na svijetu.
 readTime: 6

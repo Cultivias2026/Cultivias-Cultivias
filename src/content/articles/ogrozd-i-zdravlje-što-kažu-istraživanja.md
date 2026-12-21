@@ -3,6 +3,7 @@ title: "Ogrozd i zdravlje: što kažu istraživanja"
 category: voce
 author: redakcija
 image: /images/articles/zreli-plodovi-ogrozda.webp
+imageAlt: "Grm ogrozda s crvenkastim plodovima među lišćem"
 perex: Ogrozd je voće koje su naši preci često upotrebljavali u tradicionalnoj
   medicini. To je voće koje se danas polako vraća na scenu, ponajviše zbog
   svojih bogatih nutritivnih svojstava.

@@ -3,6 +3,7 @@ title: "Kupine bez trnja: usporedba sorti za vrt i okućnicu"
 category: voce
 author: redakcija
 image: /images/articles/kupine-bez-trnja-sorte-uz-zicu.webp
+imageAlt: "Ruke beru kupine, a u drvenoj kutiji su ubrani plodovi"
 perex: "Za manji vrt prvo razmotrite Loch Ness, za uspravniji rast Navaho, a za kasniju berbu uz potporu Thornfree ili Triple Crown. Odabir ovisi o prostoru za izboje, uvjetima u vrtu i tome želite li plodove ponajprije jesti svježe ili prerađivati. Kupina bez trnja lakša je za berbu, ali i dalje treba rezidbu i dovoljno mjesta."
 readTime: 3
 publishedAt: 2026-11-23

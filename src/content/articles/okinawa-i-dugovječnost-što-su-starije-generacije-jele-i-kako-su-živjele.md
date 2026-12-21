@@ -3,6 +3,7 @@ title: "Okinawa i dugovječnost: što su starije generacije jele i kako su živj
 category: vijesti
 author: redakcija
 image: /images/articles/okinawa_plava_zona_hero_16x9.webp
+imageAlt: "Kamena kuća i more u pozadini te košara slatkog krumpira i povrća u prvom planu, krajolik Okinawe"
 perex: Okinawa je desetljećima privlačila istraživače jer su starije, osobito
   predratne generacije, pokazivale iznimno povoljan obrazac dugovječnosti i
   velik broj stogodišnjaka. Njihova priča nije o jednoj namirnici, nego o

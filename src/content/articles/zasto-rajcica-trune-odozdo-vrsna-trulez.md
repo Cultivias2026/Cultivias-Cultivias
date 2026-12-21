@@ -3,6 +3,7 @@ title: "Zašto rajčica trune odozdo: prepoznajte vršnu trulež"
 category: povrce
 author: redakcija
 image: /images/articles/zasto-rajcica-trune-odozdo-vrsna-trulez.webp
+imageAlt: "Žute i crvena rajčica na drvenoj podlozi"
 perex: >-
   Ako rajčica trune odozdo, najvjerojatnije je riječ o vršnoj truleži. To nije zaraza i ne širi se s biljke na biljku. Nastaje kad do ploda ne stigne dovoljno kalcija, a najčešći je razlog neujednačeno zalijevanje.
 readTime: 4

@@ -30,6 +30,8 @@ const {
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 
 const authorEntry = await getEntry('authors', author);
+const articleEntry = await getEntry('articles', slug);
+const imageAlt = articleEntry?.data.imageAlt ?? title;
 const authorData = authorEntry?.data;
 
 const categoryLabels: Record<string, string> = {
@@ -57,7 +59,7 @@ function formatDate(dateStr: string) {
     <div class="w-20 h-16 flex-shrink-0 rounded-lg overflow-hidden bg-bg-pale">
       <img
         src={image}
-        alt={title}
+        alt={imageAlt}
         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
         loading="lazy"
         onerror="this.onerror=null;this.style.opacity='0'"
@@ -77,7 +79,7 @@ function formatDate(dateStr: string) {
     <div class="w-16 h-16 flex-shrink-0 rounded-lg overflow-hidden bg-bg-pale">
       <img
         src={image}
-        alt={title}
+        alt={imageAlt}
         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
         loading="lazy"
         onerror="this.onerror=null;this.style.opacity='0'"
@@ -97,7 +99,7 @@ function formatDate(dateStr: string) {
     <a href={articleUrl} class="block overflow-hidden aspect-[16/9] bg-bg-pale">
       <img
         src={image}
-        alt={title}
+        alt={imageAlt}
         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
         loading="lazy"
         onerror="this.onerror=null;this.style.opacity='0'"

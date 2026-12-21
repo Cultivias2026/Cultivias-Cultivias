@@ -3,6 +3,7 @@ title: "Branje kamilice: savjeti za uspješnu berbu"
 category: bilje
 author: redakcija
 image: /images/articles/branje-kamilice-ubrani-cjvetovi-u-zdjelici.webp
+imageAlt: "Bijeli tanjur pun svježih cvjetova kamilice na travnjaku s divljim cvijećem"
 perex: Branje kamilice važan je korak koji izravno utječe na kvalitetu i aromu
   vašeg čaja.
 readTime: 2

@@ -3,6 +3,7 @@ title: "5 mjesta, 5 načina života: kako su plave zone postale globalni fenomen
 category: vijesti
 author: redakcija
 image: /images/articles/karta_plave_zone_karta_svijeta.webp
+imageAlt: "Zemljovid svijeta s oznakama pet plavih zona: Loma Linda, Nicoya, Sardinija, Ikarija i Okinawa"
 perex: "Sardinija, Okinawa, Nicoya, Ikaria i Loma Linda godinama privlače pažnju
   zbog priča o iznimnoj dugovječnosti. Cultivias u novom serijalu opisuje zonu
   po zonu: od lokalnih tanjura i vrtova do kretanja, obitelji, susjeda i dnevnog

@@ -3,6 +3,7 @@ title: "Ginko (ginkgo biloba): sve što trebate znati o uzgoju i ljekovitosti"
 category: bilje
 author: redakcija
 image: /images/articles/ginko-biloba-grana-s-listovima.webp
+imageAlt: "Grane ginka s lepezastim listovima u vrtu"
 perex: Ginko, ili kako ga znanstvenici nazivaju Ginkgo biloba, jedno je od
   najstarijih živućih vrsta stabala na zemlji.
 readTime: 8

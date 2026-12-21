@@ -3,6 +3,7 @@ title: "Sok od aronije kod kuće: kulinarski postupak pripreme i čuvanja"
 category: voce
 author: redakcija
 image: /images/articles/sok-od-aronije-domaci-sok-u-boci-i-casi.webp
+imageAlt: "Cijeđenje soka od aronije kroz gazu u vrč, uz lonac, boce i zdjelu bobica"
 perex: "Za čisti sok od aronije bobice iscijedite kroz sokovnik prikladan za bobičasto voće, bez kuhanja, dodavanja vode ili šećera. Za prvu manju turu pripremite 500 g očišćenih bobica. Bez sokovnika možete napraviti kuhani napitak od 300 g aronije i 750 ml vode, ali to nije isto što i čisti prešani sok."
 readTime: 5
 publishedAt: 2026-11-22

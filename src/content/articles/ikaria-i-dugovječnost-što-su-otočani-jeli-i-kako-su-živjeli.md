@@ -3,6 +3,7 @@ title: "Ikaria i dugovječnost: što su otočani jeli i kako su živjeli"
 category: vijesti
 author: redakcija
 image: /images/articles/ikaria-karta-plava-zona.webp
+imageAlt: "Zemljovid otoka Ikarije u Egejskom moru s obližnjim Mykonosom i Samosom"
 perex: Na maloj grčkoj Ikariji 2009. su potvrđene 124 žive osobe u dobi 90+
   godina. Iza tog broja ne stoji jedna namirnica ni „recept za 100 godina”, nego
   brdoviti život u kojem su se hrana, hodanje, vrt, susreti i obitelj preplitali

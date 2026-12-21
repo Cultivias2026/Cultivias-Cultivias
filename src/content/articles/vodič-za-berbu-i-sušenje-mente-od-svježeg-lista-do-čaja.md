@@ -3,6 +3,7 @@ title: "Vodič za berbu i sušenje mente: od svježeg lista do čaja"
 category: bilje
 author: redakcija
 image: /images/articles/sušeni-čaj-od-mente-u-šalici-u-filteru-spreman-za-prelijevanje-vodom.webp
+imageAlt: "Osušeno lišće na bijeloj podlozi uz bijelu posudu s pamučnom vrećicom"
 perex: Priprema domaćegčaja od mente započinje mnogo prije nego što vruća voda
   dotakne listiće.
 readTime: 4

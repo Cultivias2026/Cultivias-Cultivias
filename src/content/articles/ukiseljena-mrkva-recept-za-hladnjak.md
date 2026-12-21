@@ -3,6 +3,7 @@ title: "Ukiseljena mrkva: jednostavan recept za hladnjak"
 category: povrce
 author: redakcija
 image: /images/articles/ukiseljena-mrkva-recept-za-hladnjak.webp
+imageAlt: "Staklenke s kiselom mrkvom narezanom na kolutove, uz mrkvu na dasci"
 perex: "Ukiseljenu mrkvu pripremite od sirovih kolutića i ohlađenog preljeva s octom kiselosti 5 %. Za jelo je nakon 24 sata, a staklenke cijelo vrijeme stoje u hladnjaku i troše se unutar tri tjedna."
 readTime: 3
 publishedAt: 2026-12-15

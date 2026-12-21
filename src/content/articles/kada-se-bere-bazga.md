@@ -3,6 +3,7 @@ title: "Kada se bere bazga: odabir i branje cvjetova"
 category: voce
 author: redakcija
 image: /images/articles/kada-se-bere-bazga.webp
+imageAlt: "Ruke režu cvat bazge, a u pletenoj košari su ubrani bijeli cvatovi"
 perex: "Cvjetovi crne bazge beru se kad su svježe otvoreni i suhi. Saznajte kako odabrati pravi cvat, kako ga odrezati i prenijeti te što učiniti čim stignete kući."
 readTime: 5
 publishedAt: 2026-12-06

@@ -3,6 +3,7 @@ title: "Sorte ogrozda: vodič kroz boje, vrste i hibride za vaš vrt"
 category: voce
 author: redakcija
 image: /images/articles/ogrozd-sorta-hinnonmaki-red.webp
+imageAlt: "Grane ogrozda s crvenkastim plodovima među lišćem"
 perex: Ogrozd, sa svojim sočnim i aromatičnim bobicama, predstavlja dragulj
   svakog vrta ili voćnjaka. Međutim, prije nego što se odlučite za sadnju, važno
   je razumjeti raznolikost koja se krije iza ovog voća.

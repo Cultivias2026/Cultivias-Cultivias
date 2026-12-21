@@ -3,6 +3,7 @@ title: Čaj od kamilice
 category: bilje
 author: redakcija
 image: /images/articles/čaj-od-kamilice-u-šalici.webp
+imageAlt: "Bijela šalica čaja, drveni štapić za med i suhi cvjetovi kamilice"
 perex: Čaj od kamilice je jedan od najomiljenijih biljnih čajeva na svijetu,
   poznat po svom blagom okusu.
 readTime: 5
@@ -43,6 +44,8 @@ Ostavite čaj da odstoji 5–10 minuta, ovisno o tome koliko jak želite.
 Po želji dodajte žličicu **meda** ili nekoliko kapi **limuna**.
 
 Čaj od kamilice možete piti topao ili hladan. Ohlađeni čaj koristi se i za [hladne obloge](https://www.cultivias.com/bilje/hladni-oblozi-od-kamilice/).
+
+Ostane li vam skuhani čaj do sutradan, pročitajte [zašto čaj od kamilice preko noći pozeleni](https://www.cultivias.com/bilje/zasto-caj-od-kamilice-pozeleni-nakon-jednog-dana-i-sto-to-znaci/).
 
 ![Infografika: kako pripremiti čaj, inhalaciju i hladni oblog od kamilice, s količinama i vremenom, te upozorenje da se čaj ne daje bebama mlađima od 6 mjeseci, osobama alergičnima na glavočike i da se eterično ulje ne koristi nerazrijeđeno](/images/articles/infografika-kamilica-pripravci.webp)
 

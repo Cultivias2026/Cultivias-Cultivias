@@ -3,6 +3,7 @@ title: "Gnojivo od koprive: kako ga napraviti, razrijediti i koristiti"
 category: bilje
 author: redakcija
 image: /images/articles/gnojivo-od-koprive-priprema-i-primjena.webp
+imageAlt: "Velika crna posuda s tekućim gnojivom od koprive u povrtnjaku, uz zelenu kantu za zalijevanje"
 imageAI: true
 perex: "Kopriva se stisne u posudu, prelije vodom i ohlapno poklopi oko dva tjedna. Tekućina se nikad ne lijeva čista: razrijedi se 1 : 10, na primjer 2 dl na 2 l vode, pa se zalijeva samo po zemlji uz korijen."
 readTime: 5

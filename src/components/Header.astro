@@ -223,7 +223,7 @@ const pathname = Astro.url.pathname;
     searchResults.innerHTML = hits.map((hit: any) => `
       <a href="${hit.url}" class="flex gap-3 items-start py-3 hover:bg-bg-mint rounded-lg transition-colors no-underline group" onclick="document.getElementById('search-overlay').classList.add('hidden');document.body.style.overflow='';">
         ${hit.meta?.image
-          ? `<img src="${hit.meta.image}" class="w-14 h-14 rounded-lg object-cover flex-shrink-0" alt="" loading="lazy">`
+          ? `<img src="${hit.meta.image}" class="w-14 h-14 rounded-lg object-cover flex-shrink-0" alt="${String(hit.meta?.title || '').replace(/"/g, '&quot;')}" loading="lazy">`
           : `<div class="w-14 h-14 rounded-lg bg-bg-pale flex-shrink-0"></div>`}
         <div class="flex-1 min-w-0">
           <p class="font-semibold text-dark text-sm leading-snug group-hover:text-primary transition-colors font-heading">${hit.meta?.title || ''}</p>

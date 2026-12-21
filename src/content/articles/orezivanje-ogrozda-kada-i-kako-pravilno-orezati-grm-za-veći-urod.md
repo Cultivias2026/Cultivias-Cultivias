@@ -3,6 +3,7 @@ title: "Orezivanje ogrozda: kada i kako pravilno orezati grm za veći urod?"
 category: voce
 author: redakcija
 image: /images/articles/orezivanje-ogrozda.webp
+imageAlt: "Ilustracija grančice ogrozda s plodovima, škara za orezivanje i vrtnih rukavica"
 perex: >-
   Orezivanje ogrozda važan je postupak koji direktno utječe na plodnost, rast i
   kvalitetu plodova.

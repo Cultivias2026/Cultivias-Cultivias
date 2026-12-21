@@ -3,6 +3,7 @@ title: "Razmak sadnje rajčica: koliko mjesta treba svakoj biljci"
 category: povrce
 author: redakcija
 image: /images/articles/razmak-sadnje-rajcica.webp
+imageAlt: "Osoba sadi sadnicu rajčice u gredicu, uz drvene letve za oslonac"
 perex: >-
   Za početak računajte 45 do 60 cm između biljaka u redu i 90 do 120 cm između redova. To je raspon iz vodiča Utah State University Extensiona za sadnju. Bujne biljke i široki kavezi traže znatno više mjesta. Cherry rajčice nemojte automatski saditi gušće, jer mali plod ne znači malu biljku.
 readTime: 4

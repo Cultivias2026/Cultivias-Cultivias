@@ -3,6 +3,7 @@ title: "Kako pravilno osušiti kamilicu za savršen čaj"
 category: bilje
 author: redakcija
 image: /images/articles/sušenje-svježe-ubranog-cvijeta-kamilice-na-kartonu.webp
+imageAlt: "Sitni cvjetovi kamilice raspoređeni na podlozi za sušenje, krupni plan"
 perex: Nakon što ste s ljubavlju ubrali svježe cvjetove kamilice, dolazi jednako
   važan korak, a to je sušenje.
 readTime: 3

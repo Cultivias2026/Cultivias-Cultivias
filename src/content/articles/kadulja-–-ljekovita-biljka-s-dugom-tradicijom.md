@@ -3,6 +3,7 @@ title: Kadulja – ljekovita biljka s dugom tradicijom
 category: bilje
 author: redakcija
 image: /images/articles/biljka-kadulja-u-vrtu.webp
+imageAlt: "Grm kadulje sivozelenog lišća u vrtu"
 perex: Kadulja ili žalfija, latinskog naziva Salvia officinalis, je višegodišnja
   polugrmovita biljka koja pripada porodici usnjača (Lamiaceae), u koju se
   ubrajaju i druge poznate aromatične biljke poput metvice, ružmarina i lavande.

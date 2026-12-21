@@ -3,6 +3,7 @@ title: "Sirup od kupina: priprema, pasterizacija i čuvanje boce"
 category: voce
 author: redakcija
 image: /images/articles/sirup-od-kupina-u-staklenkama-i-casi.webp
+imageAlt: "Osoba lijeva sirup od kupina u boce, uz lonac i zdjelu kupina"
 perex: "Sirup od kupina priprema se od procijeđenog soka i šećera, a prije posluživanja razrjeđuje se vodom. Za čuvanje na polici nije dovoljno skuhati sirup i vrućim napuniti bocu. Postupak u nastavku predviđa dodatnu obradu u kipućoj vodi i standardne staklenke za konzerviranje, ne proizvoljne boce."
 readTime: 4
 publishedAt: 2026-11-23

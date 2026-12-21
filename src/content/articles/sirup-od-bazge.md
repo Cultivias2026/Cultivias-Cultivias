@@ -3,6 +3,7 @@ title: "Sirup od bazge: priprema, filtriranje i čuvanje"
 category: voce
 author: redakcija
 image: /images/articles/sirup-od-bazge.webp
+imageAlt: "Cijeđenje sirupa od bazge kroz gazu u vrč, uz staklenke, limun i boce na stolu"
 perex: "Sirup od bazge priprema se od 20 cvatova, 2500 g šećera i 1500 ml vode uz 24 sata namakanja. Saznajte kako ga filtrirati, razrijediti te čuvati u hladnjaku ili zamrzivaču."
 readTime: 5
 publishedAt: 2026-12-06

@@ -123,6 +123,12 @@ export const TAGS: Record<string, TagDef> = {
     metaDescription: 'Članci o lavandi: kada saditi, uzgoj u vrtu i tegli, berba i sušenje, razlika između lavande i lavandina te čaj od lavande i mjere opreza.',
     intro: 'Lavanda je mirisna mediteranska biljka koja voli sunce i propusno tlo, a uspijeva i u tegli. Ovdje su naši članci o sadnji i njezi, berbi i sušenju, razlici između prave lavande i lavandina (uključujući hvarsku levandu) te o čaju od lavande i mjerama opreza.',
   },
+  bosiljak: {
+    hash: 'bosiljak', name: 'Bosiljak', group: 'biljka',
+    metaTitle: 'Bosiljak: uzgoj, vrste i čuvanje',
+    metaDescription: 'Članci o bosiljku: uzgoj u tegli i zašto vene, vrste (genovese, tajlandski, limunski, sveti bosiljak) te kako ga sačuvati nakon berbe.',
+    intro: 'Bosiljak voli toplinu i lako ga oštete hladnoća i krivo zalijevanje. Ovdje su naši članci o uzgoju u tegli, razlikama između vrsta te čuvanju, zamrzavanju i sušenju nakon berbe.',
+  },
   kupina: {
     hash: 'kupina', name: 'Kupina', group: 'biljka',
     metaTitle: 'Kupina: sadnja, uzgoj, ljekovitost i kalorije',

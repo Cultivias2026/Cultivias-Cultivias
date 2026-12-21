@@ -3,6 +3,7 @@ title: Kako posaditi i razmnožiti ogrozd?
 category: voce
 author: redakcija
 image: /images/articles/uzgoj-i-sadnja-crnog-ribizla.webp
+imageAlt: "Gole grane grma ogrozda u vrtu s vrtnim alatom i rukavicama na tlu"
 perex: >-
   Ogrozd (Ribes uva-crispa) je zahvalna voćka koja uz pravilnu njegu, počevši od
   odabira kvalitetne sadnice, može obogatiti svaki vrt. Njegovi su plodovi

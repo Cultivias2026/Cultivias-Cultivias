@@ -3,6 +3,7 @@ title: "Aronija: sastav, upotreba i što kažu istraživanja"
 category: voce
 author: redakcija
 image: /images/articles/aronija-bobice.webp
+imageAlt: "Krupni plan zrelih tamnoplavih bobica aronije"
 perex: Aronija (lat. Aronia melanocarpa), poznata i kao crnoplodna aronija ili
   na engleskom “black chokeberry”, je bobičasto voće koje posljednjih godina
   privlači sve veću pažnju zbog svojih izvanrednih nutritivnih svojstava.

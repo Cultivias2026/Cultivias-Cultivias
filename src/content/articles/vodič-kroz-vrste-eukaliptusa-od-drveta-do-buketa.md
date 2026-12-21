@@ -3,6 +3,7 @@ title: "Vodič kroz vrste eukaliptusa: od drveta do buketa"
 category: bilje
 author: redakcija
 image: /images/articles/eukaliptus-listevi.webp
+imageAlt: "Sivozeleno lišće eukaliptusa s bijelim cvjetićima, krupni plan"
 perex: Eukaliptus obuhvaća preko 700 vrsta, od kojih su neke divovska stabla, a
   druge idealne za ukrasne bukete. Najpoznatije vrste uključuju Eucalyptus
   gunnii (otporan na mraz, srebrno-plavi listovi), Eucalyptus polyanthemos

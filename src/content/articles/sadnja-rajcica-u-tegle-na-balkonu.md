@@ -3,6 +3,7 @@ title: "Uzgoj rajčica u teglama na balkonu"
 category: povrce
 author: redakcija
 image: /images/articles/sadnja-rajcica-u-tegle-na-balkonu.webp
+imageAlt: "Posude s rajčicama vezanim uz kolce na balkonu, uz kantu za zalijevanje"
 perex: >-
   Rajčica u tegli uspijeva ako ima veliku posudu s rupama na dnu, najmanje šest sati izravnog sunca, rahlu zemlju za povrće i redovitu vlagu. Na balkonu je najlakše uzgajati niske rajčice. Visoke traže veću teglu, čvrst oslonac i češće vezivanje.
 readTime: 5

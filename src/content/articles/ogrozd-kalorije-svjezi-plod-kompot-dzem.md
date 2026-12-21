@@ -3,6 +3,7 @@ title: "Ogrozd i kalorije: koliko imaju svježi plod, kompot i džem?"
 category: voce
 author: redakcija
 image: /images/articles/ogrozd-kalorije-svjezi-plod-kompot-dzem.webp
+imageAlt: "Zdjela zelenih ogrozda, staklenka kompota i staklenka džema na stolu kraj prozora"
 perex: >-
   Svježi ogrozd ima 44 kcal na 100 g, pa porcija od 150 g sadrži 66 kcal. Kada od istih bobica napravite kompot ili džem, kalorije više ne ovise samo o količini voća, nego i o dodanom šećeru, vodi te gustoći gotovog proizvoda.
 readTime: 5

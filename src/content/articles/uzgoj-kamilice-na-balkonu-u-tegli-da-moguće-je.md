@@ -3,6 +3,7 @@ title: Uzgoj kamilice na balkonu u tegli? Da, moguće je!
 category: bilje
 author: redakcija
 image: /images/articles/mlada-biljka-kamilice-u-tegli.webp
+imageAlt: "Mlada biljka kamilice tankog perastog lišća u širokoj posudi sa zemljom"
 perex: |-
   Želite uživati u svježem, domaćem čaju od kamilice, ali nemate vrt?
 

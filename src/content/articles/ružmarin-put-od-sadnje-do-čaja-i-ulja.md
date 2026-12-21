@@ -3,6 +3,7 @@ title: "Ružmarin: put od sadnje do čaja i ulja"
 category: bilje
 author: redakcija
 image: /images/articles/ružmarin.webp
+imageAlt: "Gusti zeleni izdanci ružmarina, krupni plan"
 perex: >-
   Ružmarin je puno više od začina koji dodajemo pečenom krumpiru.
 

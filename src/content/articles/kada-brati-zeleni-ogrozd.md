@@ -3,6 +3,7 @@ title: "Kada brati zeleni ogrozd za kompot, džem i kolače"
 category: voce
 author: redakcija
 image: /images/articles/berba-zelenog-ogrozda.webp
+imageAlt: "Ruke beru zelene ogrozde s grma, a u pletenoj košari su ubrani plodovi"
 perex: "Ogrozd sazrijeva ljeti, ali za džem i kiselkaste nadjeve ne morate čekati punu zrelost. Za kompot birajte zdrave, zrele bobice. Stvarno vrijeme berbe ovisi o sorti, položaju i vremenu te godine, pa spremnost provjeravajte na plodovima."
 readTime: 3
 publishedAt: 2026-11-30

@@ -115,7 +115,7 @@ const jsonLd = await buildGraph([
           >
             <img
               src={heroArticle.data.image}
-              alt={heroArticle.data.title}
+              alt={heroArticle.data.imageAlt ?? heroArticle.data.title}
               class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               data-vt
               loading="eager"
@@ -173,7 +173,7 @@ const jsonLd = await buildGraph([
             <div class="cv-list block overflow-hidden flex-shrink-0 h-[170px] lg:h-[180px] bg-bg-pale">
               <img
                 src={thumb(article.data.image, 'md')}
-                alt=""
+                alt={article.data.imageAlt ?? article.data.title}
                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 data-vt
                 loading="eager"
@@ -206,7 +206,7 @@ const jsonLd = await buildGraph([
     <div class="cv-kategorije">
       {kategorije.map(k => (
         <a href={`${base}${k.slug}/`} class="cv-kategorija cv-reveal">
-          {k.image && <img src={k.image} alt="" loading="lazy" decoding="async" />}
+          {k.image && <img src={k.image} alt={`Kategorija ${k.label}: naslovna fotografija`} loading="lazy" decoding="async" />}
           <span><strong>{k.label}</strong><small>{k.count} {k.count % 10 === 1 && k.count % 100 !== 11 ? 'članak' : 'članaka'}</small></span>
         </a>
       ))}

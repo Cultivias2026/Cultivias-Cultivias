@@ -3,6 +3,7 @@ title: "Razmnožavanje crnog ribiza reznicama: jesenski postupak"
 category: voce
 author: redakcija
 image: /images/articles/crni-ribiz-reznice-u-tlu.webp
+imageAlt: "Ruke u rukavicama režu izdanke crnog ribiza škarama, uz lopaticu i izdanke na tlu"
 perex: "Reznice crnog ribiza uzimaju se nakon otpadanja lišća, dok grm miruje. Od zdravog ovogodišnjeg odrvenjelog izboja pripremite komad dug oko 20 cm i posadite ga na zaklonjenu gredicu tako da dvije trećine duljine budu pod zemljom. Reznice ostavite na istome mjestu kroz sljedeću vegetacijsku sezonu. Prvi listovi nisu znak da ih već možete presaditi."
 readTime: 4
 publishedAt: 2026-12-02

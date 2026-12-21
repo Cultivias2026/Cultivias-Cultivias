@@ -3,6 +3,7 @@ title: "Kupine i kalorije: koliko imaju svježe, smrznute i džem?"
 category: voce
 author: redakcija
 image: /images/articles/kupine-kalorije-u-svezim-zamrznutim-susenim-i-dzemu.webp
+imageAlt: "Zdjela svježih kupina, zdjelica smrznutih kupina i staklenka džema na stolu kraj prozora"
 perex: >-
   Svježe kupine imaju 43 kcal na 100 g, a 150 g odvojenih u zdjelicu ima oko 65 kcal. Ista masa svježih bobica, sušenih kupina i džema ne znači jednaku količinu energije: sušenjem se uklanja voda, a u namazu račun mijenjaju i dodani sastojci.
 readTime: 5

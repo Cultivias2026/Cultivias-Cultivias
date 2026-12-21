@@ -3,6 +3,7 @@ title: "Ogrozd bez bodlji: koje sorte odabrati i kome odgovaraju"
 category: voce
 author: redakcija
 image: /images/articles/ogrozd-sorte-bez-bodlji.webp
+imageAlt: "Ruka bere crvenkaste zrele plodove ogrozda s grma"
 perex: "Za lakšu berbu birajte Captivator ili Xenia, sorte opisane kao gotovo bez bodlji. Pax ima malo bodlji, dok je Invicta izrazito trnovita i nije zamjena za bezbodljavu sadnicu. Oznaka „ogrozd bez bodlji” zato nije dovoljna za kupnju: tražite naziv sorte, pročitajte njezin opis i pregledajte izboje prije nego što odaberete grm."
 readTime: 4
 publishedAt: 2026-11-30

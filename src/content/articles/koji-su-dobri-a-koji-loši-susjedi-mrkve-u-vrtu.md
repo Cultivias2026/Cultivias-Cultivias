@@ -3,6 +3,7 @@ title: Koji su dobri, a koji loši susjedi mrkve u vrtu?
 category: povrce
 author: redakcija
 image: /images/articles/sadnica-mrkve-u-vrtu.webp
+imageAlt: "Mlada biljka mrkve s perastim lišćem u tvrdoj zemlji"
 perex: >-
   Razmišljate o sadnji mrkve ove sezone? Na berbu utječu i biljke koje rastu uz
   nju. Združena sadnja mrkvi može malo pomoći, ali ne zamjenjuje dobro tlo i

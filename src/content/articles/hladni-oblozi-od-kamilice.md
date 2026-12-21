@@ -3,6 +3,7 @@ title: "Hladni oblozi od kamilice: priprema, primjena i oprez"
 category: bilje
 author: redakcija
 image: /images/articles/hladni-oblozi-od-kamilice.webp
+imageAlt: "Zdjelica čaja od kamilice s cvjetovima kamilice na tanjuru, uz presavijenu pamučnu krpu"
 perex: Kamilica je jedna od najpoznatijih ljekovitih biljaka, a u
   tradicionalnoj medicini koristi se stoljećima.
 readTime: 3

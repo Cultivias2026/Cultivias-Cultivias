@@ -3,6 +3,7 @@ title: "Aronija i kalorije: koliko imaju bobice, sok i sušeni oblici?"
 category: voce
 author: redakcija
 image: /images/articles/aronija-kalorije.webp
+imageAlt: "Drveni stol sa zdjelom svježih bobica aronije, čašom soka od aronije i žlicom aronije u prahu"
 perex: >-
   Svježa aronija ima 50 kcal na 100 g, odnosno 25 kcal u porciji od 50 g. Sušene bobice i prah imaju više kalorija po gramu jer sadrže manje vode, dok kod soka račun ovisi o količini koju ulijete u čašu.
 readTime: 6

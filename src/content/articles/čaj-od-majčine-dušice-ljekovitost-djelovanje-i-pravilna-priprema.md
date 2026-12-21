@@ -3,6 +3,7 @@ title: "Čaj od majčine dušice: ljekovitost, djelovanje i pravilna priprema"
 category: bilje
 author: redakcija
 image: /images/articles/čaj-od-majčine-dušice.webp
+imageAlt: "Bijela šalica, suha majčina dušica i drveni štapić za med na svijetloj podlozi"
 perex: "Čaj od majčine dušice (Thymus serpyllum) tradicionalni je biljni napitak iz narodne medicine, a njegovo djelovanje na ljudima gotovo da nije istraženo. Djeci mlađoj od četiri godine ne daje se kao lijek bez savjeta pedijatra, a trudnicama i osobama s cirozom jetre preporučuje se oprez i savjetovanje s liječnikom."
 readTime: 8
 publishedAt: 2026-07-10

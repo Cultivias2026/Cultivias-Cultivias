@@ -3,6 +3,7 @@ title: "Bazgine bobice i kalorije: od ploda do soka i sirupa"
 category: voce
 author: redakcija
 image: /images/articles/drvo-bazge-bobice.webp
+imageAlt: "Grm bazge s tamnoljubičastim bobicama među lišćem"
 perex: >-
   Svježe bazgine bobice imaju 73 kcal na 100 g sirovog ploda, ali ta brojka opisuje sirovinu za pripremu, ne porciju za jelo. Ne jedite ih sirove: sirove i nezrele bobice mogu biti toksične, a listovi i stabljike ne smiju završiti u pripravku. Bobice treba kuhati, dok se kalorije gotovog soka, sirupa ili džema računaju prema sastavu nakon pripreme.
 readTime: 6

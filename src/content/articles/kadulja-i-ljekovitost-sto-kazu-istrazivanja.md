@@ -3,6 +3,7 @@ title: "Kadulja i ljekovitost: što kažu istraživanja"
 category: bilje
 author: redakcija
 image: /images/articles/ljekovita-ljubičasta-kadulja-u-vrtu.webp
+imageAlt: "Grm kadulje s ljubičastozelenim lišćem u vrtu"
 perex: Kadulja ili žalfija (Salvia officinalis) jedna je od najpoznatijih
   mediteranskih biljaka i često se postavlja pitanje zašto je dobra i u čemu je
   njena ljekovitost?

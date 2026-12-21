@@ -3,6 +3,7 @@ title: "Ogrozd u kuhinji: najbolji recepti od poznatih gastro portala"
 category: voce
 author: redakcija
 image: /images/articles/kolač-od-ogrozda.webp
+imageAlt: "Kolač s ogrozdom narezan na dasci, uz zdjelicu zelenih ogrozda"
 perex: >-
   Ogrozd je voće koje se stoljećima koristi u kulinarstvu. Od pekmeza do
   deserata, ogrozd nudi beskonačne mogućnosti za kreativne kulinarske pothvate.

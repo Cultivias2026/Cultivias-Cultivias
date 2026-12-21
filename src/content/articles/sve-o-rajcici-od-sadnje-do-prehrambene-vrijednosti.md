@@ -3,6 +3,7 @@ title: "Sve što trebate znati o rajčici: od sadnje do prehrambene vrijednosti"
 category: povrce
 author: redakcija
 image: /images/articles/zrele-crvene-rajčice.webp
+imageAlt: "Dvije velike crvene rajčice na svijetloj podlozi"
 perex: Rajčica, popularno poznata i kao paradajz ili pomidor, nezaobilazan je
   dio mnogih svjetskih kuhinja.
 readTime: 6

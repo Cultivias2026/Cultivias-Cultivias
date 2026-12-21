@@ -3,6 +3,7 @@ title: Kako uzgojiti mentu u tegli kod kuće?
 category: bilje
 author: redakcija
 image: /images/articles/mlada-biljka-mete-u-tegli.webp
+imageAlt: "Metvica u velikoj sivoplavoj posudi s tamnom zemljom"
 perex: Uzgoj mente u tegli odličan je način da uvijek imate svježe lišće začaj,
   koktele ili kulinarske recepte. Menta je biljka koja se lako prilagođava i
   raste, ali važno je znati osnovne korake kako bi uspješno rasla u vašem domu.

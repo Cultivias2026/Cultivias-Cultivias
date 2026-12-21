@@ -4,6 +4,7 @@ title: "Ne bacajte suhi eukaliptus: jednostavna metoda pretvara ga u dekoraciju
 category: vijesti
 author: redakcija
 image: /images/articles/zašto-eukalitus-vene-u-tegli.webp
+imageAlt: "Ilustracija grančica eukaliptusa u staklenoj vazi na lončanici pokraj prozora"
 perex: Mirisne grančice eukaliptusa mogu oplemeniti dom tjednima, ali samo ako
   ih pravilno pripremite čim ih donesete kući. Najveća pogreška događa se prije
   nego što uopće završe u vazi.

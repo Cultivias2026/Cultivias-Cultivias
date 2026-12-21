@@ -3,6 +3,7 @@ title: "Biljke protiv komaraca: mit ili stvarna pomoć?"
 category: vijesti
 author: redakcija
 image: /images/articles/pomažu-li-biljke-kod-komaraca.webp
+imageAlt: "Terasa s lončanicama lavande, metvice i bosiljka, u pozadini osoba za stolom s knjigom"
 perex: "Citronela, lavanda, metvica, bosiljak i kadifice nisu pouzdan osobni
   repelent kada samo rastu u tegli ili gredici. Biljke sadrže aromatične
   spojeve, no njihova koncentracija u zraku nije dovoljna da zaštiti osobu koja

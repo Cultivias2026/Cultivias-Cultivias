@@ -3,6 +3,7 @@ title: "Menta: sve važne informacije o njoj"
 category: bilje
 author: redakcija
 image: /images/articles/zelena-menta.webp
+imageAlt: "Gusto zeleno lišće metvice u vrtu"
 perex: Menta je biljka čiji miris i okus gotovo svi prepoznajemo. Njena svježina
   prožima sve, od slatkiša i pića do kozmetičkih proizvoda.
 readTime: 5

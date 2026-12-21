@@ -3,6 +3,7 @@ title: "Limunski eukaliptus i komarci: što djeluje, a što ne"
 category: bilje
 author: redakcija
 image: /images/articles/grančica-s-listovima-limunskog-eukaliptusa.webp
+imageAlt: "Grančica eukaliptusa s izduženim zelenim listovima kraj prozora"
 perex: >-
   Limunski eukaliptus (Corymbia citriodora) izvor je OLE-a i PMD-a
   (p-mentan-3,8-diola), aktivnih tvari repelenata koje američki CDC preporučuje

@@ -3,6 +3,7 @@ title: "Kopriva, mrtva kopriva i ukrasna kopriva: tri biljke, samo jedna žari"
 category: bilje
 author: redakcija
 image: /images/articles/kopriva-mrtva-kopriva-i-ukrasna-kopriva.webp
+imageAlt: "Tri lončanice na drvenom stolu: kopriva, mrtva kopriva i ukrasna kopriva s crvenim lišćem"
 imageAI: true
 perex: "Prava kopriva (Urtica) žari, mrtva kopriva (Lamium) ne žari, a ukrasna kopriva (koleus) je sobna biljka šarenih listova. Saznajte kako ih razlikovati, što ih povezuje i zašto se zovu isto."
 readTime: 6

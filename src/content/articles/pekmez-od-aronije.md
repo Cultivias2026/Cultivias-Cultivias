@@ -3,6 +3,7 @@ title: "Pekmez od aronije: kako postići gustoću i uravnotežiti trpkost"
 category: voce
 author: redakcija
 image: /images/articles/pekmez-od-aronije-u-staklenci-s-jabukom.webp
+imageAlt: "Lonac s pekmezom od aronije na štednjaku, uz staklenke i narezano voće na dasci"
 perex: "Za maziv pekmez od aronije pomiješajte bobice s jabukom, dodajte šećer i gustoću provjeravajte na hladnom tanjuriću. Jabuka daje blaži voćni okus i puniju teksturu, a šećer ublažava dojam trpkosti. Postupak u nastavku namijenjen je maloj turi za hladnjak ili zamrzivač, ne zimnici koja stoji na polici."
 readTime: 4
 publishedAt: 2026-11-22

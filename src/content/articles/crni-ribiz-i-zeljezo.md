@@ -3,6 +3,7 @@ title: "Crni ribiz i željezo: koliko ga ima i kako ga tijelo iskoristi"
 category: voce
 author: redakcija
 image: /images/articles/sok-od-crnog-ribiza-u-staklenoj-boci.png
+imageAlt: "Boca soka od crnog ribiza na drvenom stolu i nekoliko bobica ispred nje"
 perex: Crni ribiz (Ribes nigrum) je voće cijenjeno zbog svog bogatog nutritivnog
   profila, a posebno se ističe kao izvor željeza.
 readTime: 3

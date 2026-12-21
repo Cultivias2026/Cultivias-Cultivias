@@ -3,6 +3,7 @@ title: "Lavanda: kada saditi, kako uzgajati u vrtu i tegli"
 category: bilje
 author: redakcija
 image: /images/articles/lavanda-kada-saditi-uzgoj-u-vrtu-i-tegli.webp
+imageAlt: "Lavanda u cvatu u kamenom vrtu, uz posudu s lavandom i kantu za zalijevanje"
 imageAI: true
 perex: "Lavandu najbolje je saditi u travnju ili svibnju, na suncu i u propusno tlo koje ne zadržava vodu. U tegli joj treba posuda široka najmanje 30 cm s velikim otvorima na dnu, a orezuje se jednom godišnje, odmah nakon cvatnje."
 readTime: 7

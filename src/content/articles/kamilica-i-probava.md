@@ -3,6 +3,7 @@ title: "Kamilica i probava: što kažu istraživanja o nadutosti i grčevima"
 category: bilje
 author: redakcija
 image: /images/articles/čaj-od-kamilice-u-šalici.webp
+imageAlt: "Bijela šalica čaja, drvena žlica za med i suhi cvjetovi kamilice na svijetloj podlozi"
 perex: >-
   Kamilica je jedna od najstarijih i najcjenjenijih biljaka, poznata
   čovječanstvu tisućama godina.

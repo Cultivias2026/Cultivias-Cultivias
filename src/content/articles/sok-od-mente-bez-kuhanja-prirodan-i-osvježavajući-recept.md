@@ -3,6 +3,7 @@ title: Sok od mente bez kuhanja - prirodan i osvježavajući recept
 category: bilje
 author: redakcija
 image: /images/articles/prirodni-sok-od-mente-bez-kuhanja.webp
+imageAlt: "Boca zelenog soka od mente s listovima mente i čaša na drvenom stolu"
 perex: Priprema soka od mente predstavlja jedan od najjednostavnijih načina da
   uživate u prirodnom okusu ove aromatične biljke.
 readTime: 7

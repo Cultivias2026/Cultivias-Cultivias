@@ -3,6 +3,7 @@ title: "Naranča i kalorije: koliko ima plod, a koliko čaša soka?"
 category: voce
 author: redakcija
 image: /images/articles/naranca-vs-sok-od-narance-kalorije.webp
+imageAlt: "Naranče, zdjela narančinih kriški, čaša soka i staklenka marmelade na stolu kraj prozora"
 perex: >-
   Svježa naranča ima 47 kcal na 100 g jestivog dijela, odnosno mesa ploda bez kore i sjemenki. Jedna naranča, čaša soka i žlica marmelade ipak nisu iste porcije: razlikuju se količina koju pojedete ili popijete, udio vode i mogući dodaci.
 readTime: 7

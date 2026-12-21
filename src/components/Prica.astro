@@ -10,7 +10,7 @@ const labels: Record<string, string> = { voce: 'Voće', povrce: 'Povrće', bilje
 <article class:list={['cv-prica', klasa]}>
   <a href={`${base}${a.data.category}/${a.slug}/`}>
     <span class="cv-prica__slika">
-      <img src={thumb(a.data.image, size)} alt="" loading="lazy" decoding="async" data-vt onerror="this.onerror=null;this.style.opacity='0'" />
+      <img src={thumb(a.data.image, size)} alt={a.data.imageAlt ?? a.data.title} loading="lazy" decoding="async" data-vt onerror="this.onerror=null;this.style.opacity='0'" />
     </span>
     <span class="cv-prica__meta"><b>{labels[a.data.category]}</b> · {a.data.readTime} min čitanja</span>
     <h3>{a.data.title}</h3>

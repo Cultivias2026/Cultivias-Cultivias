@@ -3,6 +3,7 @@ title: "Lavandin ili lavanda: u čemu je razlika i što je zapravo hvarska levan
 category: bilje
 author: redakcija
 image: /images/articles/lavandin-ili-lavanda-razlike-i-hvarska-levanda.webp
+imageAlt: "Dva snopa lavande na drvenom stolu: lijevo tamniji ljubičasti, desno svjetliji sivkasti"
 imageAI: true
 perex: "Lavandin je križanac prave i široke lavande: veći je, mirisniji i s notom kamfora, a cvjeta kasnije. Hvarska levanda, koja se na Hvaru uzgaja od 1920-ih, prema znanstvenim radovima i specifikaciji proizvoda zapravo je lavandin."
 readTime: 6

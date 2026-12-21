@@ -3,6 +3,7 @@ title: "Eukaliptus kao sobna biljka: vodič za uzgoj i njegu u tegli"
 category: bilje
 author: redakcija
 image: /images/articles/eukaliptus-u-tegli.webp
+imageAlt: "Mlada biljka eukaliptusa sivozelenog lišća u bijeloj tegli"
 perex: >-
   Eukaliptus se može uspješno uzgajati u tegli, ali zahtijeva puno direktnog
   sunca (min. 6 sati), redovito zalijevanje (ljeti svaki dan), dobro drenirano

@@ -3,6 +3,7 @@ title: "Majčina dušica: vodič kroz sastav, uzgoj i upotrebu"
 category: bilje
 author: redakcija
 image: /images/articles/majčina-dušica-u-tegli-u-snjegu.webp
+imageAlt: "Grm majčine dušice djelomično prekriven snijegom"
 perex: Majčina dušica (Thymus serpyllum), poznata i kao divlji timijan, biljka
   je koja kroz povijest zauzima posebno mjesto u narodnoj medicini i
   kulinarstvu.

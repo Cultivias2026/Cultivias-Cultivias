@@ -3,6 +3,7 @@ title: "Sorte crnog ribiza: kako odabrati grm za okućnicu"
 category: voce
 author: redakcija
 image: /images/articles/sorte-crnog-ribiza.webp
+imageAlt: "Grm crnog ribiza s bobicama u vrtu"
 perex: "Za manju okućnicu razmotrite kompaktne sorte 'Ben Sarek' i 'Ben Connan'. Ako želite krupne, slatke plodove za jelo s grma, pogledajte 'Big Ben', a za kasniju berbu 'Ben Hope'. Najprije odredite prostor i namjenu plodova, pa tek onda birajte sadnicu. Sve četiri mogu roditi bez druge sorte, ali samooplodnost nije jamstvo uroda."
 readTime: 4
 publishedAt: 2026-12-02

@@ -3,6 +3,7 @@ title: "Berba crnog ribiza: kako i kada"
 category: voce
 author: redakcija
 image: /images/articles/branje-rukom-crnog-ribiza-1-.webp
+imageAlt: "Ruka drži zrele crne ribizle na grani"
 perex: >-
   Berba crnog ribiza je najvažniji korak u uživanju u svim blagodatima ovog
   hranjivog voća.

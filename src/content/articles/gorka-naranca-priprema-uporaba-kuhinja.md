@@ -3,6 +3,7 @@ title: "Gorka naranča: priprema i uporaba u kuhinji"
 category: voce
 author: redakcija
 image: /images/articles/gorka-naranca-priprema-uporaba-kuhinja.webp
+imageAlt: "Gorke naranče, ribanje kore i staklena cjediljka za sok na drvenoj dasci"
 perex: "Gorku naranču operite, koricu naribajte prije rezanja, a sok procijedite od koštica. Uz to jednostavan preljev s medom, senfom i maslinovim uljem."
 readTime: 4
 publishedAt: 2026-12-06

@@ -3,6 +3,7 @@ title: "Vodič za sadnju rajčice: sve što trebate znati za obilan urod"
 category: povrce
 author: redakcija
 image: /images/articles/rajčica-u-tegli.webp
+imageAlt: "Glinena tegla s biljkom rajčice u vrtu te zelena i narančasta rajčica na tlu"
 perex: Rajčica je jedna od najomiljenijih kultura u vrtovima diljem svijeta,
   cijenjena zbog svog bogatog okusa i svestranosti u kuhinji.
 readTime: 6

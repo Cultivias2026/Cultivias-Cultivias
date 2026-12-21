@@ -3,6 +3,7 @@ title: Kako uspješno posaditi kamilicu u vrtu ili tegli?
 category: bilje
 author: redakcija
 image: /images/articles/zoom-cvijeta-kamilice.webp
+imageAlt: "Cvjetovi kamilice s bijelim laticama i žutom sredinom u zelenom vrtu"
 perex: Kamilica, sa svojim nježnim bijelim cvjetovima i umirujućim mirisom,
   jedna je od najomiljenijih ljekovitih biljaka na svijetu.
 readTime: 3

@@ -3,6 +3,7 @@ title: "Zalijevanje rajčica: koliko često i kako pravilno zalijevati"
 category: povrce
 author: redakcija
 image: /images/articles/zalijevanje-rajcica-koliko-cesto-i-kako.webp
+imageAlt: "Ruke zalijevaju rajčice limenom kantom u vrtu s malčem"
 perex: >-
   Rajčice zalijevajte rjeđe, ali temeljito: u vrtu najčešće jednom do dvaput tjedno. Prije svakog zalijevanja provjerite je li zemlja suha, jer u velikim vrućinama i u posudama vode treba češće. Kao okvir, rajčici treba oko 2,5 cm vode tjedno, što je oko 25 litara po četvornom metru. Američki stručni izvori navode raspon od 2,5 do 5 cm, ovisno o zemlji i vremenu (Utah State University Extension).
 readTime: 4

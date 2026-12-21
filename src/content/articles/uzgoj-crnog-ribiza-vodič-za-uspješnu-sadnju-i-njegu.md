@@ -3,6 +3,7 @@ title: "Uzgoj crnog ribiza: vodič za uspješnu sadnju i njegu"
 category: voce
 author: redakcija
 image: /images/articles/uzgoj-i-sadnja-crnog-ribizla.webp
+imageAlt: "Gole grane grma crnog ribiza s vrtnim alatom i rukavicama na tlu"
 perex: Crni ribiz (Ribes nigrum) je višegodišnji grm koji može biti produktivan
   do 15 godina i dosegnuti visinu od 1,5 do 2 metra. Ova biljka je izuzetno
   otporna na niske temperature, što je čini idealnom za kontinentalnu klimu.

@@ -3,6 +3,7 @@ title: "Zablude o narančama: zašto boja kore ne jamči zrelost ploda"
 category: vijesti
 author: redakcija
 image: /images/articles/naranača-plod.webp
+imageAlt: "Cijela zrela naranča na bijeloj podlozi"
 perex: Iako mnogi potrošači vjeruju da savršeno narančasta kora označava
   optimalno zrelu i slatku naranču, botanička istraživanja i agronomski podaci
   pokazuju da boja kore nema izravne veze s unutarnjom zrelošću ploda.

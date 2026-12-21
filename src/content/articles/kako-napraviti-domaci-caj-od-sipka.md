@@ -3,6 +3,7 @@ title: "Kako napraviti domaći čaj od šipka: berba, čišćenje i sušenje"
 category: bilje
 author: redakcija
 image: /images/articles/sipak-caj-naslovna.webp
+imageAlt: "Kutlača u loncu sa zlatnosmeđim odvarom šipka, krupni plan"
 perex: "Domaći čaj od šipka pravi se od suhih plodova divlje ruže: osušite ih cijele na 40 do 50 °C (najviše do 60 °C), samljite u blenderu i prelijte kipućom vodom. Saznajte kada brati, kako ubrzati sušenje i zašto čaj treba procijediti kroz gusto cjedilo."
 readTime: 6
 publishedAt: 2026-12-19

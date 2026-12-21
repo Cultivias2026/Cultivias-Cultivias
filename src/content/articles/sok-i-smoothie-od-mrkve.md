@@ -3,6 +3,7 @@ title: "Sok i smoothie od mrkve: 5 jednostavnih kombinacija"
 category: povrce
 author: redakcija
 image: /images/articles/sok-i-smoothie-od-mrkve.webp
+imageAlt: "Čaše soka od mrkve i cikle te mrkva i cikla na dasci"
 perex: "Tri soka iz sokovnika i dva smoothieja iz blendera: mrkva s jabukom, narančom ili ciklom. Uz svaku kombinaciju su očišćene mase, količina vode i savjet za kratko hladno čuvanje."
 readTime: 4
 publishedAt: 2026-12-15

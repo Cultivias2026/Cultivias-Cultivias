@@ -3,6 +3,7 @@ title: "Sardinija i dugovječnost: što stvarno stoji iza priče o plavoj zoni"
 category: vijesti
 author: redakcija
 image: /images/articles/sardinija_plava_zona_hero_16x9.webp
+imageAlt: "Kamena kuća među maslinicima, planine i more u pozadini te kruh i zdjela orašastih plodova u prvom planu, Sardinija"
 perex: U planinskom dijelu središnje i istočne Sardinije stvarno je
   dokumentirana neuobičajena koncentracija osoba koje su doživjele 100 godina.
   No iza te priče ne stoji jedna namirnica, čaša vina ni jedan trik, nego

@@ -3,6 +3,7 @@ title: "Sorte naranči: koju odabrati za jelo, a koju za sok?"
 category: voce
 author: redakcija
 image: /images/articles/sorte-naranci.webp
+imageAlt: "Naranče, krvave naranče i čaša soka od naranče na lanenoj krpi"
 perex: "Za guljenje i svježe jelo odaberite Washington Navel, a za cijeđenje Valenciju. Usporedite i krvave naranče Moro, Tarocco i Sanguinello te saznajte što provjeriti na deklaraciji i pri kupnji sadnice."
 readTime: 3
 publishedAt: 2026-12-15

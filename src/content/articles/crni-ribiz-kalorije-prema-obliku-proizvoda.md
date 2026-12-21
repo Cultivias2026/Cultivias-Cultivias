@@ -3,6 +3,7 @@ title: "Crni ribiz i kalorije: svježe bobice, sok i džem"
 category: voce
 author: redakcija
 image: /images/articles/bobice-crnog-ribiza-kalorije.webp
+imageAlt: "Zdjela svježih crnih ribizla, čaša soka i staklenka džema na stolu kraj prozora"
 perex: >-
   Svježi crni ribiz ima 63 kcal na 100 g očišćenih bobica. Sok, džem i sušeni plodovi ne računaju se jednako: njihov sastav i količina vode razlikuju se od svježeg voća, a šećer i drugi dodaci mogu povećati kalorije porcije.
 readTime: 6

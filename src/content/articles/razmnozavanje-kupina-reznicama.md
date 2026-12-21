@@ -3,6 +3,7 @@ title: "Razmnožavanje kupina reznicama: korak po korak do novih sadnica"
 category: voce
 author: redakcija
 image: /images/articles/razmnozavanje-kupina-korijenske-reznice-u-tlu.webp
+imageAlt: "Ruke polažu reznice kupine u zemlju, uz škare i lopaticu"
 perex: "Uspravne kupine mogu se razmnožiti korijenskim reznicama koje se u rano proljeće polažu vodoravno u tlo. To su odrezani komadi korijena, a ne grančice preostale nakon rezidbe. Za kupine s dugim puzajućim izbojima često je prikladnije ukorjenjivanje vrha dok je još povezan s matičnim grmom."
 readTime: 3
 publishedAt: 2026-11-23

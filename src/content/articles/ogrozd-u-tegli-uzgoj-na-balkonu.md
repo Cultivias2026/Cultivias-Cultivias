@@ -3,6 +3,7 @@ title: "Ogrozd u tegli: kako uzgojiti grm na balkonu ili terasi"
 category: voce
 author: redakcija
 image: /images/articles/ogrozd-u-tegli-na-balkonu.webp
+imageAlt: "Grm ogrozda u glinenoj posudi na balkonu"
 perex: "Ogrozd možete uzgajati u tegli ako jednoj sadnici osigurate dovoljno prostora za korijen, sunčan ili blago zasjenjen položaj i ujednačeno vlažan supstrat. Odaberite posudu najmanje 40 cm široku i 40 cm duboku, s otvorima na dnu. Grm može ostati vani preko zime, uz zaštitu posude od hladnoće."
 readTime: 4
 publishedAt: 2026-11-30

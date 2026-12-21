@@ -3,6 +3,7 @@ title: Čaj od mente – svojstva, priprema i zanimljivosti
 category: bilje
 author: redakcija
 image: /images/articles/čaj-od-mente-u-šalici-s-medom.webp
+imageAlt: "Prozirna šalica čaja od mente s listovima, drvena žlica i staklenka meda"
 perex: Čaj od mente jedan je od najpoznatijih biljnih napitaka, prepoznatljiv po
   svojoj osvježavajućoj aromi i ugodnom okusu.
 readTime: 3

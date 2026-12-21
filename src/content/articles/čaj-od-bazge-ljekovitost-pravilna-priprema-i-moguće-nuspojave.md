@@ -3,6 +3,7 @@ title: "Čaj od bazge: ljekovitost, pravilna priprema i moguće nuspojave"
 category: bilje
 author: redakcija
 image: /images/articles/čaj-od-bazginih-cvjetova.webp
+imageAlt: "Suhi cvjetovi bazge na bijeloj podlozi uz drveni štapić za med i bijelu šalicu"
 perex: >-
   Čaj od cvjetova bazge (Sambucus nigra) jedan je od najstarijih biljnih
   napitaka u europskoj narodnoj medicini. Europska agencija za lijekove priznaje

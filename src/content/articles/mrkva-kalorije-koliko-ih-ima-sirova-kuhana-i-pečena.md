@@ -3,6 +3,7 @@ title: "Mrkva i kalorije: koliko ih ima sirova, kuhana i pečena?"
 category: povrce
 author: redakcija
 image: /images/articles/ubrana-crvena-mrkva-na-tanjuru.webp
+imageAlt: "Dvije svježe mrkve na bijelom tanjuru"
 perex: U ovom vodiču detaljno analiziramo kalorijsku vrijednost mrkve u svim
   njezinim oblicima – sirovoj, kuhanoj, pečenoj i smrznutoj – te otkrivamo zašto
   je [nutricionisti redovito

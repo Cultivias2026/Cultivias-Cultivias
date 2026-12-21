@@ -3,6 +3,7 @@ title: "Kamilica: biljka naših baka"
 category: bilje
 author: redakcija
 image: /images/articles/cvjetovi-kamilice-u-podne.webp
+imageAlt: "Livada kamilice s bijelim cvjetovima i žutom sredinom"
 perex: Kamilica, poznata pod znanstvenim imenom Matricaria chamomilla, jedna je
   od najstarijih "ljekovitih" biljaka.
 readTime: 6

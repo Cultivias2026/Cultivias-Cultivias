@@ -3,6 +3,7 @@ title: "Kupina: sve što trebate znati o sadnji, uzgoju i ljekovitosti"
 category: voce
 author: redakcija
 image: /images/articles/zreli-plodovi-crne-kupine.webp
+imageAlt: "Zrele kupine na grani među zelenim lišćem"
 perex: Kupina, sočno i tamno voće koje nas ljeti mami iz grmova uz putove i iz
   vrtova, puno je više od obične poslastice.
 readTime: 10

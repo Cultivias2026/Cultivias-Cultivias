@@ -3,6 +3,7 @@ title: Je li aronija štetna po naše zdravlje?
 category: voce
 author: redakcija
 image: /images/articles/zrele-bobice-aronije-na-grančici.webp
+imageAlt: "Grm aronije s tamnoplavim bobicama među lišćem"
 perex: >-
   Aronija kao voće ili sok u uobičajenim količinama za većinu ljudi nije štetna,
   a službeno propisane dnevne doze za nju ne postoje. Oprez je potreban kod

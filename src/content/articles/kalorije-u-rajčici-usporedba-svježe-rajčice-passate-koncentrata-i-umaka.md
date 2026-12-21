@@ -3,6 +3,7 @@ title: "Rajčica i kalorije: od svježeg ploda do passate i umaka"
 category: povrce
 author: redakcija
 image: /images/articles/rajčice-crvene.webp
+imageAlt: "Zrele crvene rajčice na grani s lišćem, krupni plan"
 perex: >-
   Svježa rajčica ima 18 kcal na 100 g, pa 250 g same rajčice u salati daje 45 kcal. Passata, koncentrat i gotovi umak mogu imati više kalorija na istu masu jer se razlikuju po količini vode i sastojcima. No koncentrata se u jelo dodaje mnogo manje nego passate, pa viša brojka na 100 g ne znači nužno više kalorija u tanjuru.
 readTime: 5

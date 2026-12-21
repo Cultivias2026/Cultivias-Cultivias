@@ -4,6 +4,7 @@ title: "Sorte paradajza: kompletan vodič kroz determinantne, indeterminantne i
 category: povrce
 author: redakcija
 image: /images/articles/velika-determinatna-sorta-zrele-rajčice.webp
+imageAlt: "Zrele crvene i zelene rajčice na biljci, krupni plan"
 perex: Paradajz (rajčica) je jedno od najpopularnijih povrća u vrtovima širom
   svijeta, a među različitim vrstama i sortama koje možete posaditi,
   razumijevanje karakteristika svake sorte ključno je za uspješan uzgoj.

@@ -3,6 +3,7 @@ title: "Pekmez od kupina bez koštica: tehnika pasiranja i kuhanja"
 category: voce
 author: redakcija
 image: /images/articles/pekmez-od-kupina-pasiranje-kroz-sito.webp
+imageAlt: "Ruke cijede pekmez od kupina kroz cjedilo u lonac, uz zdjelu kupina"
 perex: "Pekmez od kupina bez koštica priprema se tako da se kupine najprije zagriju, propasiraju kroz gusto sito, a zatim kuhaju sa šećerom. Pasiranjem se zadržava voćna pulpa, dok sjemenke ostaju u situ. Blender ih ne uklanja, nego ih može usitniti i ostaviti u namazu."
 readTime: 4
 publishedAt: 2026-11-23

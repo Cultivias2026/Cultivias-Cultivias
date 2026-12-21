@@ -39,6 +39,8 @@ const articlesCollection = defineCollection({
     image: z.string(),
     // Naslovna slika je generirana umjetnom inteligencijom: na njoj se prikazuje oznaka "AI" i kratki tekst.
     imageAI: z.boolean().default(false),
+    // Opisni alternativni tekst naslovne slike (što je na fotografiji). Ako nije zadan, koristi se naslov članka.
+    imageAlt: z.string().optional(),
     tags: z.array(z.string()).default([]),
     related_articles: z.array(z.string()).default([]),
     featured: z.boolean().default(false),

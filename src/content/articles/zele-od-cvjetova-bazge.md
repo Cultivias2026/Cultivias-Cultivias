@@ -3,6 +3,7 @@ title: "Žele od cvjetova bazge: recept i provjera želiranja"
 category: voce
 author: redakcija
 image: /images/articles/zele-od-cvjetova-bazge.webp
+imageAlt: "Staklenke meda od cvjetova bazge na stolu, uz tost, cvjetove bazge i naranču"
 perex: "Žele od cvjetova bazge priprema se sa sokom od slatke naranče, šećerom i Džemfixom 4:1, uz tri minute kuhanja. Saznajte i kako provjeriti je li se žele stisnuo."
 readTime: 5
 publishedAt: 2026-12-06

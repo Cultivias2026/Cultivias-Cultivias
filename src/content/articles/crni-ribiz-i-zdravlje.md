@@ -3,6 +3,7 @@ title: "Crni ribiz i zdravlje: sastav i što kažu istraživanja"
 category: voce
 author: redakcija
 image: /images/articles/crni-ribiz-bobice.webp
+imageAlt: "Zrele tamne ribizle na grani, krupni plan"
 perex: Crni ribiz (Ribes nigrum) je sitno, tamno bobičasto voće s kiselkastim
   okusom koje je tijekom stoljeća korišteno u tradicionalnoj medicini.
 readTime: 3

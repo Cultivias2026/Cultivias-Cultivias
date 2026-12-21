@@ -3,6 +3,7 @@ title: Je li eukaliptus otrovan? Toksičnost za ljude, djecu i kućne ljubimce
 category: bilje
 author: redakcija
 image: /images/articles/eukaliptus-u-kući-u-tegli.webp
+imageAlt: "Lončanica eukaliptusa na stoliću u dnevnoj sobi pokraj prozora i fotelje"
 perex: >-
   Eukaliptus i njegovo eterično ulje toksični su za ljude, pse, mačke i konje.
   Aktivni spoj 1,8-cineol (eukaliptol) uzrokuje simptome koji se javljaju unutar

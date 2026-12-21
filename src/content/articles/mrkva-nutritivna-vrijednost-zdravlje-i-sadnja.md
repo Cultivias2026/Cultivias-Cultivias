@@ -3,6 +3,7 @@ title: "Mrkva: kompletan vodič o nutritivnoj vrijednosti, zdravlju i sadnji"
 category: povrce
 author: redakcija
 image: /images/articles/crvena-mrkva-plod-i-listovi.png
+imageAlt: "Mrkva s lišćem položena na svijetlu podlogu"
 perex: Mrkva (Daucus carota) je jedno od najrasprostranjenijih i najomiljenijih
   povrća na svijetu, cijenjena zbog svoje svestranosti u kulinarstvu, hrskave
   teksture i bogatog nutritivnog profila.

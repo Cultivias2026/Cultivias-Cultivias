@@ -3,6 +3,7 @@ title: "Smrznuta aronija: kako je zamrznuti, odmrznuti i upotrijebiti"
 category: voce
 author: redakcija
 image: /images/articles/smrznuta-aronija-bobice-na-pladnju-i-u-vrecici.webp
+imageAlt: "Smrznute bobice aronije na plehu, uz plastičnu posudu"
 perex: "Aroniju zamrznite opranu, dobro osušenu i raspoređenu u jednom sloju, a zatim je prebacite u zatvorene vrećice ili posude za zamrzavanje. Smrznuta aronija može se čuvati bez dodanog šećera. Odmrzavajte samo potrebnu količinu u hladnjaku, a bobice poslije iskoristite za voćni umak, sok, pekmez ili kolač."
 readTime: 3
 publishedAt: 2026-11-22

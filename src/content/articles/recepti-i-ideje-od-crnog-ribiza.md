@@ -3,6 +3,7 @@ title: Recepti i ideje od crnog ribiza
 category: voce
 author: redakcija
 image: /images/articles/kolač-pita-od-crnog-ribiza.webp
+imageAlt: "Tart s tamnim bobicama crnog ribiza na drvenoj dasci"
 perex: >-
   Crni ribiz predstavlja pravu kulinarsku riznicu koja otvara beskrajne
   mogućnosti kreativnog kuhanja i preradbe.

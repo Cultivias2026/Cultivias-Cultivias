@@ -3,6 +3,7 @@ title: Koje su najukusnije sorte paradajza u našim krajevima?
 category: povrce
 author: redakcija
 image: /images/articles/cherry-rajcica.webp
+imageAlt: "Grana cherry rajčica, crvenih i zelenih, na svijetloj podlozi"
 perex: "Paradajz je nezaobilazna kultura u vrtovima diljem Balkana i Hrvatske, a
   izbor prave sorte ključan je za postizanje izvanrednog okusa i obilnog uroda.
   "
