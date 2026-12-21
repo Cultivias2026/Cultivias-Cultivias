@@ -83,6 +83,10 @@ Ulje se također razlikuje. Prema preglednom članku u Molecules, ulje lavandina
 
 Nije lako. Portal Gardening Know How ističe da cvjetni klasovi, listovi i miris sami ne otkrivaju o kojoj je biljci riječ, ali veličina biljke i udio kamfora u ulju mogu pomoći. U praksi je najpouzdaniji podatak latinski naziv na deklaraciji sadnice: *angustifolia* je prava lavanda, a *× intermedia* lavandin.
 
+![Usporedba: lijevo prava lavanda (Lavandula angustifolia), desno lavandin (Lavandula × intermedia), dva snopa na drvenom stolu](/images/articles/lavandin-ili-lavanda-usporedba.webp)
+
+*Ilustracija (generirana umjetnom inteligencijom): lijevo prava lavanda, desno lavandin. U stvarnosti se cvjetni klasovi ne razlikuju dovoljno pouzdano, zato provjerite latinski naziv na deklaraciji sadnice.*
+
 ## Hvarska levanda je lavandin
 
 Na Hvaru se lavandin uzgaja gotovo sto godina. Znanstveni rad u časopisu Agronomy navodi da je uzgoj lavandina u Hrvatskoj počeo 1920-ih na otocima Hvaru i Visu, u isto doba kad i velik uzgoj u južnoj Francuskoj. Hvarske sorte, takozvani lokalni oblici (*landraces*), zovu se ‘Bila’ i ‘Budrovka’. Budrovka se još naziva plava lavanda, modrulja i morulja. Prema istom radu, u ranijem razdoblju na Hvaru je 96 % uzgojenog lavandina bila ‘Bila’, a samo 4 % ‘Budrovka’, a danas se uzgajaju obje.
