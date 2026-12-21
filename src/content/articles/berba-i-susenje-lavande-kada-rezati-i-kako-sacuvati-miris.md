@@ -3,6 +3,7 @@ title: "Berba i sušenje lavande: kada rezati i kako sačuvati miris"
 category: bilje
 author: redakcija
 image: /images/articles/berba-i-susenje-lavande-kada-rezati-i-kako-sacuvati-miris.webp
+imageAI: true
 perex: "Lavandu za sušenje režemo kad je otvoreno otprilike četvrtina do tri četvrtine pupova, ujutro i kad je biljka suha. Kitice vežemo u male svežnjeve, vješamo glavama prema dolje na prozračno mjesto bez izravnog sunca, a sušenje traje oko 7 do 10 dana."
 readTime: 6
 publishedAt: 2026-12-19

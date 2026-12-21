@@ -3,6 +3,7 @@ title: "Čaj od lavande: priprema, što kažu istraživanja i kada je oprez potr
 category: bilje
 author: redakcija
 image: /images/articles/caj-od-lavande-priprema-djelovanje-i-oprez.webp
+imageAI: true
 perex: "Europska agencija za lijekove cvijet lavande priznaje kao tradicionalni biljni lijek za blage simptome stresa i iscrpljenosti te za lakše spavanje, prema dugogodišnjoj upotrebi, a ne kliničkim ispitivanjima. Čaj se priprema s 1 do 2 g cvjetova na 150 ml vode, a u trudnoći i dojenju ne preporučuje se."
 readTime: 6
 publishedAt: 2026-12-19

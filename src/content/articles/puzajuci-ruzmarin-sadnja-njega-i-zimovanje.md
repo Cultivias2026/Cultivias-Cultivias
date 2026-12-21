@@ -3,6 +3,7 @@ title: "Puzajući ružmarin: sorte, sadnja i njega u vrtu i viseće tegle"
 category: bilje
 author: redakcija
 image: /images/articles/puzajuci-ruzmarin-sadnja-njega-i-zimovanje.webp
+imageAI: true
 perex: "Puzajući ružmarin ostaje nizak, od 10 do 50 cm, a širi se i do metar i pol. Traži puno sunca i dobro dreniranu, siromašnu zemlju, a prema Kraljevskom hortikulturnom društvu dobar je za prelijevanje preko zidova i rubova tegli."
 readTime: 6
 publishedAt: 2026-12-19

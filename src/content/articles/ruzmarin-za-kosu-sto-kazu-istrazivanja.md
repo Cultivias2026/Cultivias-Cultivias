@@ -3,6 +3,7 @@ title: "Ružmarin za kosu: što kažu istraživanja o ulju ružmarina i ispadanj
 category: bilje
 author: redakcija
 image: /images/articles/ruzmarin-za-kosu-sto-kazu-istrazivanja.webp
+imageAI: true
 perex: "Jedno iransko ispitivanje na 100 osoba pokazalo je da nakon šest mjeseci ulje ružmarina i minoksidil od 2 % povećavaju broj dlaka bez razlike među njima. Ipak, ispitivanja su malobrojna i kratka, a pregledni radovi traže veće i bolje osmišljene studije."
 readTime: 6
 publishedAt: 2026-12-19
