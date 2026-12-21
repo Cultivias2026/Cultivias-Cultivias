@@ -742,6 +742,9 @@ main .text-gray-400, main .facet-title { color: #6b7280; }
   #article-body h2 { clear: both; }
 }
 
+/* Široka (vodoravna) slika usporedbe, preko cijele širine teksta */
+#article-body .cv-slika.cv-slika--siroka { float: none; clear: both; width: min(100%, 38rem); margin: 0.5rem auto 1.5rem; }
+
 /* Dvije slike jedna uz drugu (npr. šipak i nar) */
 #article-body .cv-slika-par { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin: 0.5rem 0 1.25rem; clear: both; }
 #article-body .cv-slika-par .cv-slika { float: none; width: 100%; margin: 0; }

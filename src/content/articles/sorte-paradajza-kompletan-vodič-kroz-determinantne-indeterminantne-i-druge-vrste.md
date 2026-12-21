@@ -42,6 +42,8 @@ related_articles:
 
 [Rajčicu](https://www.cultivias.com/povrce/sve-o-rajcici-od-sadnje-do-prehrambene-vrijednosti/), koju mnogi zovu i paradajz, najlakše je podijeliti prema načinu rasta. Determinantne sorte narastu do određene visine i stanu, a indeterminantne rastu i rađaju sve do prvog mraza. O toj razlici ovisi koliko će biljka trebati mjesta, kakvu potporu i koliko dugo ćete brati plodove. U nastavku saznajte po čemu se razlikuju determinantne, indeterminantne, niske, rane i kasne sorte te koju odabrati za svoj vrt ili balkon.
 
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/rajcica-determinantna-vs-indeterminantna.webp" alt="U povišenoj gredi lijevo niska grmolika rajčica puna crvenih plodova, desno visoka rajčica privezana uz kolac" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Lijevo determinantna sorta (niski grm), desno indeterminantna sorta (visoka, uz kolac)</figcaption></figure>
+
 ## Što su determinantne sorte paradajza?
 
 Determinantne sorte rastu do unaprijed određene visine, ovisno o sorti obično od 60 cm do 1,5 metra, a zatim prestaju rasti i snagu usmjeravaju u plodove. Zovu ih i niskim, grmolikim ili patuljastim sortama. Plodovi se zameću rano, a većina ih sazrije u kratkom razdoblju.

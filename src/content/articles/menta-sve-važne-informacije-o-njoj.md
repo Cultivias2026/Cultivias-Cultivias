@@ -82,6 +82,8 @@ Najpoznatije su dvije vrste:
 
 Paprena metvica obično je neplodna i ne daje sjeme, pa se razmnožava podzemnim izdancima i reznicama, navodi Savjetodavna služba Sveučilišta Arizona. Sjeme koje se prodaje kao "paprena metvica" zato često ne daje pravu paprenu metvicu.
 
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/menta-paprena-vs-klasasta-metvica.webp" alt="Dva snopa metvice na drvenom stolu: lijevo paprena metvica tamnijeg lišća, desno klasasta metvica svijetlozelenog naboranog lišća" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Lijevo paprena metvica (<i>Mentha × piperita</i>), desno klasasta metvica (<i>Mentha spicata</i>)</figcaption></figure>
+
 **Metvica *Mentha pulegium* (engl. pennyroyal) nije za čaj.** Raste i samoniklo na vlažnim mjestima, a miriše slično klasastoj metvici. Sadrži pulegon, spoj koji oštećuje jetru: njezino eterično ulje vrlo je otrovno i već jedna žlica (15 ml) može izazvati teško trovanje, navodi baza LiverTox američkih Nacionalnih instituta za zdravlje. Teška trovanja zabilježena su i kod dojenčadi kojoj je dan čaj od te biljke, zamijenjene s običnom mentom. Ne berite divlju mentu za čaj ako niste sigurni o kojoj je vrsti riječ.
 
 ## Uzgoj i berba mente

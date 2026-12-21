@@ -169,6 +169,8 @@ Ako nakon upotrebe primijetite oticanje usana, jezika ili grla ili otežano disa
 
 ## Puzava majčina dušica - ukras vrta
 
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/puzava-majcina-dusica-kamena-staza.webp" alt="Puzava majčina dušica s ružičastim cvjetovima između kamenih ploča vrtne staze" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Puzava majčina dušica među kamenjem staze: gust cvjetni tepih</figcaption></figure>
+
 Osim divlje majčine dušice, u vrtovima se uzgaja i ukrasna puzava sorta (*Thymus serpyllum* 'Coccineus'). Stvara guste, niske tepihe koji se u cvatnji prekriju crvenim ili ružičastim cvjetovima.
 
 Dobro podnosi sušu i umjereno gaženje, pa se sadi za pokrivanje tla, u kamenjare i između vrtnih staza. Uzgaja se ponajprije zbog izgleda.
@@ -178,6 +180,8 @@ Dobro podnosi sušu i umjereno gaženje, pa se sadi za pokrivanje tla, u kamenja
 Nazivi majčina dušica i timijan često se koriste kao sinonimi, ali riječ je o dvije srodne, a ipak različite biljke.
 
 Pravi timijan (*Thymus vulgaris*) raste uspravno i grmoliko, a majčina dušica (*Thymus serpyllum*) puzi po tlu. Obje imaju sličan sastav, u kojem prevladavaju timol i karvakrol, pa se obje koriste kao začin i u narodnoj medicini.
+
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/majcina-dusica-vs-timijan-usporedba.webp" alt="U kamenjaru lijevo niska puzava majčina dušica s ljubičastim cvjetovima, desno uspravan grmoliki timijan" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Lijevo puzava majčina dušica (<i>Thymus serpyllum</i>), desno uspravan timijan (<i>Thymus vulgaris</i>)</figcaption></figure>
 
 Omjer tih tvari ipak se razlikuje, što utječe na miris i okus. U kuhinji se timijan obično smatra nešto jačim, pa se dodaje u manjim količinama. Razlika je važna i kod ljekovite upotrebe: ocjena Europske agencije za lijekove odnosi se na timijan, a većina kliničkih ispitivanja provedena je s pripravcima od timijana, a ne od majčine dušice.
 

@@ -98,6 +98,8 @@ Mrkva se jede sirova kao grickalica, naribana u salati ili iscijeđena u sok. Ku
 
 Narančasta mrkva najpoznatija je i najčešća, a mrkve drugih boja sadrže drukčije biljne spojeve i imaju nešto drukčiji okus. Glavne razlike opisane su u nastavku.
 
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/mrkva-boje-narancasta-crvena-zuta-ljubicasta-bijela.webp" alt="Pet mrkvi na drvenom stolu: narančasta, crvena, žuta, ljubičasta i bijela, uz presjek ljubičaste mrkve" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Slijeva: narančasta, crvena, žuta, ljubičasta i bijela mrkva</figcaption></figure>
+
 ### Crvena mrkva – likopen
 
 Crvena mrkva boju duguje likopenu, istom pigmentu koji boji [rajčicu](https://www.cultivias.com/povrce/sve-o-rajcici-od-sadnje-do-prehrambene-vrijednosti/) i lubenicu. Slatkastog je okusa, a tradicionalno se uzgaja u Aziji; poznata je japanska sorta Kintoki.
@@ -125,6 +127,8 @@ Baby mrkva iz trgovine najčešće nije posebna sitna sorta. To su dulje i tanje
 ## Sorte mrkve – odabir prave sorte za vašu potrebu
 
 Unutar svake boje postoje brojne sorte koje se razlikuju oblikom, duljinom korijena, vremenom dozrijevanja i okusom. Izbor ovisi o tlu u vrtu i o tome hoćete li mrkvu jesti svježu, kuhati, čuvati preko zime ili cijediti.
+
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/mrkva-oblici-nantes-imperator-chantenay.webp" alt="Tri narančaste mrkve različitih oblika: valjkasta, duga šiljasta i kratka stožasta" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Slijeva: Nantes (valjkasta), Imperator (duga i šiljasta) i Chantenay (kratka i zdepasta)</figcaption></figure>
 
 ### Nantes – slatka i sočna sorta za salate
 

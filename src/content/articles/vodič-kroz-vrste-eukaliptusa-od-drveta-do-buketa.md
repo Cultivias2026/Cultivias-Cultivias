@@ -54,6 +54,8 @@ Među stotinama vrsta eukaliptusa nekoliko ih se izdvaja otpornošću, izgledom 
 
 ### Eucalyptus gunnii: Srebrnasti eukaliptus otporan na mraz
 
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/eukaliptus-gunnii-srebrnasti-listovi.webp" alt="Grana eukaliptusa Eucalyptus gunnii s okruglim srebrnastoplavim listovima" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption><i>Eucalyptus gunnii</i>: okrugli, srebrnastoplavi mladi listovi</figcaption></figure>
+
 *Eucalyptus gunnii*, na engleskom poznat kao *cider gum* (cidrasti eukaliptus), jedan je od eukaliptusa najotpornijih na mraz. Posađen u zemlju podnosi otprilike do −15 °C, a britansko Kraljevsko hortikulturno društvo (RHS) svrstava ga u skupinu otpornosti H5, koja obuhvaća biljke koje podnose zime od −10 do −15 °C. Podrijetlom je s Tasmanije, a omiljen je zbog okruglih, **srebrnastoplavih mladih listova** i svježeg mirisa nalik mentolu. Brzo raste, **do 1 metra godišnje**, i može se uzgajati kao zbijeni grm ili kao stablo.
 
 | Karakteristika | Opis |
@@ -71,17 +73,23 @@ Iako mnogi misle da je ova vrsta bezopasna, **listovi *E. gunnii* nisu sigurni z
 
 ### Eucalyptus polyanthemos: Okrugli listovi za aranžmane
 
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/eukaliptus-polyanthemos-okrugli-listovi.webp" alt="Grane eukaliptusa Eucalyptus polyanthemos s okruglim srebrnastozelenim listovima na drvenoj podlozi" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption><i>Eucalyptus polyanthemos</i>: okrugli listovi nalik novčićima</figcaption></figure>
+
 *Eucalyptus polyanthemos*, na engleskom *silver dollar gum*, zimzeleno je australsko stablo s okruglim, srebrnastozelenim listovima u obliku srca ili novčića. U cvjećarstvu se grane okruglih listova često prodaju pod nazivom Populus, iako se taj trgovački naziv ne koristi uvijek za istu vrstu. **Mladi listovi osobito su traženi** zbog oblika i boje, pa je ova vrsta česta u cvjetnim aranžmanima i buketima.
 
 Listovi *E. polyanthemos* zadržavaju svjež miris i teksturu i kad se osuše, pa su prikladni za vijence i suhe aranžmane. U cvjećarstvu se povezuju s obnovom i novim početkom, a zbog mekoće i prilagodljivosti često se biraju za vjenčane bukete i dekoracije.
 
 ### Eucalyptus radiata: Eukaliptus blažeg mirisa
 
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/eukaliptus-radiata-uski-listovi.webp" alt="Eukaliptus Eucalyptus radiata s uskim kopljastim listovima i grubom korom na debljoj grani" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption><i>Eucalyptus radiata</i>: uski, kopljasti listovi, a deblja grana ima grubu koru</figcaption></figure>
+
 *Eucalyptus radiata* vrsta je čije se eterično ulje cijeni u aromaterapiji. U odnosu na ulje plavog eukaliptusa (*E. globulus*) ima svježiji, čišći i nešto slađi miris, pa ga u aromaterapiji smatraju blažim. I ono, međutim, sadrži mnogo 1,8-cineola, pa za njega vrijede ista upozorenja kao i za ostala eukaliptusova ulja, osobito kod male djece.
 
 Deblo i deblje grane ove vrste imaju grubu, vlaknastu koru, a tanje grane glatku sivu. Listovi su kopljasti do srpasto zakrivljeni. U buketima se rijetko koristi, ali njegovo eterično ulje dio je mnogih proizvoda za aromaterapiju.
 
 ### Dugin eukaliptus (Eucalyptus deglupta): Stablo šarene kore
+
+<figure class="cv-slika cv-slika--siroka"><img src="/images/articles/dugin-eukaliptus-deglupta-sarena-kora.webp" alt="Deblo duginog eukaliptusa sa zelenim, plavim i narančastim prugama kore u tropskoj šumi" width="960" height="540" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption>Dugin eukaliptus, <i>Eucalyptus deglupta</i>: kora se ljušti u šarenim trakama</figcaption></figure>
 
 Dugin eukaliptus (*Eucalyptus deglupta*), na engleskom *Mindanao gum* ili *rainbow eucalyptus*, veliko je i brzorastuće zimzeleno stablo s otoka sjeverno od Australije, od Filipina i Indonezije do Papue Nove Gvineje. Kora mu se ljušti u trakama i otkriva **pruge jarkih boja**, od zelene i plave do ljubičaste, narančaste i smeđe.
 
