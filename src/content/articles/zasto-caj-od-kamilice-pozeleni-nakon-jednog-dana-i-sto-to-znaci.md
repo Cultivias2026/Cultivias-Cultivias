@@ -1,6 +1,6 @@
 ---
 title: "Zašto čaj od kamilice preko noći iz žutog postane zelen?"
-category: bilje
+category: vijesti
 author: redakcija
 image: /images/articles/zasto-caj-od-kamilice-pozeleni-nakon-jednog-dana-i-sto-to-znaci.webp
 imageAlt: "Staklena šalica s tamnozelenim čajem od kamilice, krupni plan"

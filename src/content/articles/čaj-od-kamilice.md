@@ -45,7 +45,7 @@ Po želji dodajte žličicu **meda** ili nekoliko kapi **limuna**.
 
 Čaj od kamilice možete piti topao ili hladan. Ohlađeni čaj koristi se i za [hladne obloge](https://www.cultivias.com/bilje/hladni-oblozi-od-kamilice/).
 
-Ostane li vam skuhani čaj do sutradan, pročitajte [zašto čaj od kamilice preko noći pozeleni](https://www.cultivias.com/bilje/zasto-caj-od-kamilice-pozeleni-nakon-jednog-dana-i-sto-to-znaci/).
+Ostane li vam skuhani čaj do sutradan, pročitajte [zašto čaj od kamilice preko noći pozeleni](https://www.cultivias.com/vijesti/zasto-caj-od-kamilice-pozeleni-nakon-jednog-dana-i-sto-to-znaci/).
 
 ![Infografika: kako pripremiti čaj, inhalaciju i hladni oblog od kamilice, s količinama i vremenom, te upozorenje da se čaj ne daje bebama mlađima od 6 mjeseci, osobama alergičnima na glavočike i da se eterično ulje ne koristi nerazrijeđeno](/images/articles/infografika-kamilica-pripravci.webp)
 
