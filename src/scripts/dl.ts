@@ -3,7 +3,7 @@
 // Tako npr. klik na sadržaj ne dobije "content_type" iz ranijeg dijeljenja.
 const PARAMETRI = [
   'method', 'content_type', 'item_id', 'share_title', 'calculator_type', 'calculator_title',
-  'feedback_value', 'poll_answer', 'toc_heading', 'link_url', 'link_text',
+  'feedback_value', 'poll_answer', 'toc_heading', 'link_url', 'link_text', 'oglas_id', 'oglas_klijent',
 ];
 
 export function dlPush(o: Record<string, unknown>) {

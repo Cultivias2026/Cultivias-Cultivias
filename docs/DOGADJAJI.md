@@ -22,6 +22,11 @@ Svaki događaj ima i parametar `page_path` (adresa članka, npr. `/voce/berba-cr
 | `nastavi_citati_klik` | klik na karticu u „Nastavi čitati” | `link_url` |
 | `sljedece_citati_klik` | klik na „Pročitajte sljedeće” | `link_url` |
 | `link_interni_klik` | klik na poveznicu na drugi članak unutar teksta | `link_url`, `link_text` |
+| `oglas_prikaz` | oglasni banner se stvarno pokazao (stranica vidljiva) | `oglas_id`, `oglas_klijent` |
+| `oglas_klik` | klik na oglas | `oglas_id`, `oglas_klijent`, `link_url` |
+| `oglas_zatvoren` | klik na × na oglasu | `oglas_id`, `oglas_klijent` |
+
+Događaji `oglas_*` idu u `dataLayer`, ali za njih još nema okidača i oznake u GTM-u, pa ih GA4 ne prima.
 
 Vrijednosti `content_type`: `clanak`, `infografika`, `kalkulator`, `ukratko`, `kalendar`, `tablica`, `odjeljak`.
 Vrijednosti `method`: `facebook`, `whatsapp`, `viber`, `x`, `linkedin`, `pinterest`, `telegram`, `email`,

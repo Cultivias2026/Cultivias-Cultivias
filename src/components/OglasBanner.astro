@@ -1,0 +1,136 @@
+---
+// Oglasni banner: pokaže se pri svakom prikazu stranice i sam nestane (vidi docs/OGLASI.md).
+// Sve što se mijenja po klijentu nalazi se u src/data/oglas.json.
+import oglas from '../data/oglas.json';
+
+const slikaRacunalo = oglas.slikaRacunalo || oglas.slikaMobitel;
+const slikaMobitel = oglas.slikaMobitel || oglas.slikaRacunalo;
+const Okvir = oglas.poveznica ? 'a' : 'div';
+const poveznicaAtributi = oglas.poveznica ? { href: oglas.poveznica, target: '_blank', rel: 'sponsored noopener' } : {};
+---
+
+{oglas.aktivan && (
+  <aside
+    id="cv-oglas"
+    class="cv-oglas"
+    aria-label="Oglas"
+    data-id={oglas.id}
+    data-klijent={oglas.klijent}
+    data-trajanje={oglas.trajanjeSekundi}
+    data-nosnippet
+    data-pagefind-ignore
+    hidden
+  >
+    <span class="cv-oglas__oznaka">Oglas</span>
+    <button type="button" class="cv-oglas__zatvori" aria-label="Zatvori oglas">×</button>
+
+    <Okvir class="cv-oglas__sadrzaj" {...poveznicaAtributi}>
+      {slikaRacunalo ? (
+        <picture>
+          <source media="(max-width: 767px)" srcset={slikaMobitel} />
+          <img src={slikaRacunalo} alt={oglas.opisSlike || oglas.klijent} />
+        </picture>
+      ) : (
+        <span class="cv-oglas__primjer">
+          <img src="/images/logo.webp" alt="" width="200" height="200" />
+          <span>{oglas.klijent}</span>
+        </span>
+      )}
+    </Okvir>
+
+    <span class="cv-oglas__traka" aria-hidden="true"></span>
+  </aside>
+)}
+
+<style is:global>
+  /* Mobitel 320×100, računalo 728×90. Banner je preko stranice, pa ne pomiče sadržaj. */
+  .cv-oglas {
+    position: fixed; z-index: 80; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom));
+    transform: translateX(-50%); width: min(320px, calc(100vw - 16px)); aspect-ratio: 320 / 100;
+    box-sizing: content-box; overflow: hidden; background: #fff; border: 1px solid #cfdad3; border-radius: 12px;
+    box-shadow: 0 10px 30px -8px rgba(18, 24, 21, 0.35); transition: opacity .25s ease, transform .25s ease;
+  }
+  @media (min-width: 768px) { .cv-oglas { width: 728px; aspect-ratio: 728 / 90; } }
+  .cv-oglas[hidden] { display: none; }
+  /* Dok je otvorena obavijest o kolačićima (dolje), oglas je na vrhu da se ne preklapaju. */
+  .cv-oglas--gore { bottom: auto; top: calc(10px + env(safe-area-inset-top)); }
+  .cv-oglas--odlazi { opacity: 0; transform: translate(-50%, 12px); pointer-events: none; }
+  .cv-oglas__sadrzaj { display: block; width: 100%; height: 100%; text-decoration: none; }
+  .cv-oglas__sadrzaj picture, .cv-oglas__sadrzaj picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .cv-oglas__primjer {
+    display: flex; align-items: center; justify-content: center; gap: 0.6rem; width: 100%; height: 100%;
+    font-weight: 700; font-size: 2rem; letter-spacing: -0.02em; color: #216b4d;
+  }
+  .cv-oglas__primjer img { width: 64px; height: 64px; object-fit: contain; }
+  .cv-oglas__oznaka {
+    position: absolute; top: 6px; left: 8px; z-index: 1; padding: 1px 6px; border-radius: 4px;
+    background: rgba(255, 255, 255, 0.92); border: 1px solid #e7ebe8; font-size: 10px; font-weight: 600;
+    letter-spacing: .06em; text-transform: uppercase; color: #5d665f; pointer-events: none;
+  }
+  .cv-oglas__zatvori {
+    position: absolute; top: 2px; right: 2px; z-index: 1; width: 32px; height: 32px; border: 0; border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92); color: #121815; font-size: 22px; line-height: 1; cursor: pointer;
+  }
+  .cv-oglas__zatvori:hover, .cv-oglas__zatvori:focus-visible { background: #e7ebe8; }
+  .cv-oglas__traka { position: absolute; left: 0; bottom: 0; width: 100%; height: 4px; background: #216b4d; transform-origin: left; }
+  @media (prefers-reduced-motion: reduce) { .cv-oglas { transition: none; } .cv-oglas__traka { display: none; } }
+  @media print { .cv-oglas { display: none !important; } }
+</style>
+
+<script>
+  import { dlPush } from '../scripts/dl';
+
+  const oglas = document.getElementById('cv-oglas');
+
+  if (oglas) {
+    const traka = oglas.querySelector<HTMLElement>('.cv-oglas__traka')!;
+    const trajanje = (Number(oglas.dataset.trajanje) || 3) * 1000;
+    const podaci = { oglas_id: oglas.dataset.id, oglas_klijent: oglas.dataset.klijent };
+    const kolacici = document.getElementById('cookie-banner');
+    let okvir = 0;
+    let odlazak = 0;
+
+    const namjesti = () =>
+      oglas.classList.toggle('cv-oglas--gore', !!kolacici && !kolacici.classList.contains('hidden'));
+
+    const zatvori = () => {
+      cancelAnimationFrame(okvir);
+      oglas.classList.add('cv-oglas--odlazi');
+      odlazak = window.setTimeout(() => (oglas.hidden = true), 260);
+    };
+
+    const prikazi = () => {
+      cancelAnimationFrame(okvir);
+      clearTimeout(odlazak);
+      namjesti();
+      oglas.classList.remove('cv-oglas--odlazi');
+      oglas.hidden = false;
+      traka.style.transform = 'scaleX(1)';
+
+      // Vrijeme teče samo dok se stranica stvarno vidi (kartica otvorena u pozadini čeka).
+      let proslo = 0;
+      let zadnje: number | null = null;
+      const korak = (sad: number) => {
+        if (zadnje === null) dlPush({ event: 'oglas_prikaz', ...podaci });
+        else proslo += Math.min(sad - zadnje, 100);
+        zadnje = sad;
+        traka.style.transform = `scaleX(${Math.max(0, 1 - proslo / trajanje)})`;
+        if (proslo >= trajanje) zatvori();
+        else okvir = requestAnimationFrame(korak);
+      };
+      okvir = requestAnimationFrame(korak);
+    };
+
+    oglas.querySelector('.cv-oglas__zatvori')!.addEventListener('click', () => {
+      dlPush({ event: 'oglas_zatvoren', ...podaci });
+      zatvori();
+    });
+    const poveznica = oglas.querySelector<HTMLAnchorElement>('a.cv-oglas__sadrzaj');
+    poveznica?.addEventListener('click', () => dlPush({ event: 'oglas_klik', ...podaci, link_url: poveznica.href }));
+    if (kolacici) new MutationObserver(namjesti).observe(kolacici, { attributes: true, attributeFilter: ['class'] });
+    // Povratak gumbom "natrag" iz memorije preglednika također je novi prikaz.
+    window.addEventListener('pageshow', (e) => { if (e.persisted) prikazi(); });
+
+    prikazi();
+  }
+</script>
