@@ -26,14 +26,14 @@ const poveznicaAtributi = oglas.poveznica ? { href: oglas.poveznica, target: '_b
     <div class="cv-oglas__kutija">
       <div class="cv-oglas__glava">
         <span class="cv-oglas__oznaka">Oglas</span>
-        <button type="button" class="cv-oglas__zatvori" aria-label="Zatvori oglas">Zatvori <span aria-hidden="true">×</span></button>
+        <button type="button" class="cv-oglas__zatvori" aria-label="Zatvori oglas"><span aria-hidden="true">×</span></button>
       </div>
 
       <Okvir class="cv-oglas__sadrzaj" {...poveznicaAtributi}>
         {slikaRacunalo ? (
           <picture>
             <source media="(orientation: portrait)" srcset={slikaMobitel} />
-            <img src={slikaRacunalo} alt={oglas.opisSlike || oglas.klijent} />
+            <img loading="lazy" src={slikaRacunalo} alt={oglas.opisSlike || oglas.klijent} />
           </picture>
         ) : (
           <span class="cv-oglas__primjer">
@@ -42,6 +42,11 @@ const poveznicaAtributi = oglas.poveznica ? { href: oglas.poveznica, target: '_b
           </span>
         )}
       </Okvir>
+
+      <div class="cv-oglas__dno">
+        <span class="cv-oglas__broj" aria-hidden="true">{oglas.trajanjeSekundi}</span>
+        <span>{oglas.poruka}</span>
+      </div>
 
       <span class="cv-oglas__traka" aria-hidden="true"></span>
     </div>
@@ -56,19 +61,27 @@ const poveznicaAtributi = oglas.poveznica ? { href: oglas.poveznica, target: '_b
   }
   .cv-oglas[hidden] { display: none; }
   .cv-oglas--odlazi { opacity: 0; pointer-events: none; }
-  /* 52px = zaglavlje (48) + traka odbrojavanja (4). */
+  /* 80px = zaglavlje (32) + poruka s odbrojavanjem (44) + traka (4). */
   .cv-oglas__kutija {
-    width: min(94vw, calc((90vh - 52px) * 16 / 9)); width: min(94vw, calc((90dvh - 52px) * 16 / 9));
+    width: min(94vw, calc((90vh - 80px) * 16 / 9)); width: min(94vw, calc((90dvh - 80px) * 16 / 9));
     overflow: hidden; background: #fff; border-radius: 14px; box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.55);
   }
-  .cv-oglas__glava { display: flex; align-items: center; justify-content: space-between; height: 48px; padding: 0 6px 0 14px; }
+  .cv-oglas__glava { display: flex; align-items: center; justify-content: space-between; height: 32px; padding: 0 2px 0 12px; }
   .cv-oglas__oznaka { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5d665f; }
+  /* Mali × na oko, ali dovoljno velik prostor za prst. */
   .cv-oglas__zatvori {
-    display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 0; border-radius: 999px;
-    background: #e7ebe8; color: #121815; font: inherit; font-size: 14px; font-weight: 600; line-height: 1; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 0;
+    border-radius: 999px; background: transparent; color: #5d665f; font: inherit; font-size: 20px; line-height: 1; cursor: pointer;
   }
-  .cv-oglas__zatvori span { font-size: 22px; }
-  .cv-oglas__zatvori:hover, .cv-oglas__zatvori:focus-visible { background: #d5ddd8; }
+  .cv-oglas__zatvori:hover, .cv-oglas__zatvori:focus-visible { background: #e7ebe8; color: #121815; }
+  .cv-oglas__dno {
+    display: flex; align-items: center; justify-content: center; gap: 10px; height: 44px; padding: 0 10px;
+    font-size: 14px; font-weight: 600; line-height: 1.2; color: #121815;
+  }
+  .cv-oglas__broj {
+    display: flex; flex: none; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 999px;
+    background: #216b4d; color: #fff; font-weight: 700; font-variant-numeric: tabular-nums;
+  }
   .cv-oglas__sadrzaj { display: block; width: 100%; aspect-ratio: 16 / 9; container-type: inline-size; text-decoration: none; }
   .cv-oglas__sadrzaj picture, .cv-oglas__sadrzaj picture img { display: block; width: 100%; height: 100%; object-fit: contain; }
   .cv-oglas__primjer {
@@ -79,15 +92,15 @@ const poveznicaAtributi = oglas.poveznica ? { href: oglas.poveznica, target: '_b
   .cv-oglas__traka { display: block; width: 100%; height: 4px; background: #216b4d; transform-origin: left; }
   /* Uspravan zaslon (mobitel). */
   @media (orientation: portrait) {
-    .cv-oglas__kutija { width: min(94vw, calc((90vh - 52px) * 9 / 16)); width: min(94vw, calc((90dvh - 52px) * 9 / 16)); }
+    .cv-oglas__kutija { width: min(94vw, calc((90vh - 80px) * 9 / 16)); width: min(94vw, calc((90dvh - 80px) * 9 / 16)); }
     .cv-oglas__sadrzaj { aspect-ratio: 9 / 16; }
     .cv-oglas__primjer { font-size: 17cqw; gap: 8cqw; }
     .cv-oglas__primjer img { width: 56cqw; height: 56cqw; }
   }
   /* Uspravan tablet: širi okvir da oglas i dalje zauzima oko dvije trećine zaslona. */
   @media (orientation: portrait) and (min-width: 600px) {
-    .cv-oglas__kutija { width: min(94vw, calc((90vh - 52px) * 2 / 3)); width: min(94vw, calc((90dvh - 52px) * 2 / 3)); }
-    .cv-oglas__sadrzaj { aspect-ratio: 2 / 3; }
+    .cv-oglas__kutija { width: min(94vw, calc((90vh - 80px) * 7 / 10)); width: min(94vw, calc((90dvh - 80px) * 7 / 10)); }
+    .cv-oglas__sadrzaj { aspect-ratio: 7 / 10; }
   }
   @media (prefers-reduced-motion: reduce) { .cv-oglas { transition: none; } .cv-oglas__traka { visibility: hidden; } }
   @media print { .cv-oglas { display: none !important; } }
@@ -100,43 +113,60 @@ const poveznicaAtributi = oglas.poveznica ? { href: oglas.poveznica, target: '_b
 
   if (oglas) {
     const traka = oglas.querySelector<HTMLElement>('.cv-oglas__traka')!;
+    const broj = oglas.querySelector<HTMLElement>('.cv-oglas__broj')!;
     const slika = oglas.querySelector<HTMLImageElement>('picture img');
     const trajanje = (Number(oglas.dataset.trajanje) || 3) * 1000;
     const podaci = { oglas_id: oglas.dataset.id, oglas_klijent: oglas.dataset.klijent };
     let okvir = 0;
-    let odlazak = 0;
+
+    // Svaki posjetitelj vidi oglas samo jednom, pri prvom dolasku (pamti se u pregledniku).
+    // ?oglas=pregled pokazuje ga ponovno, za provjeru i pokazivanje klijentu, bez brojanja.
+    const KLJUC = 'cv_oglas_vidjen';
+    const pregled = new URLSearchParams(location.search).get('oglas') === 'pregled';
+    // Ako preglednik ne da pamtiti, oglas se ne pokazuje (inače bi iskakao na svakoj stranici).
+    const vecVidjen = () => {
+      try { return localStorage.getItem(KLJUC) !== null; } catch { return true; }
+    };
+    const zapamti = () => {
+      try { localStorage.setItem(KLJUC, oglas.dataset.id ?? ''); return true; } catch { return false; }
+    };
+    const javi = (event: string, dodatno: Record<string, string> = {}) => {
+      if (!pregled) dlPush({ event, ...podaci, ...dodatno });
+    };
 
     const zatvori = () => {
       cancelAnimationFrame(okvir);
       oglas.classList.add('cv-oglas--odlazi');
-      odlazak = window.setTimeout(() => (oglas.hidden = true), 260);
+      window.setTimeout(() => (oglas.hidden = true), 260);
     };
 
     const rucnoZatvori = () => {
       if (oglas.hidden || oglas.classList.contains('cv-oglas--odlazi')) return;
-      dlPush({ event: 'oglas_zatvoren', ...podaci });
+      javi('oglas_zatvoren');
       zatvori();
     };
 
     const prikazi = async () => {
+      if (!pregled && vecVidjen()) return;
       // Odbrojavanje ne smije poteći dok se slika klijenta još učitava; ako je nema, oglas se ne pokazuje.
       if (slika) {
+        slika.loading = 'eager';
         try { await slika.decode(); } catch { return; }
       }
-      cancelAnimationFrame(okvir);
-      clearTimeout(odlazak);
-      oglas.classList.remove('cv-oglas--odlazi');
+      if (!pregled && (vecVidjen() || !zapamti())) return;
       oglas.hidden = false;
       traka.style.transform = 'scaleX(1)';
+      broj.textContent = String(Math.ceil(trajanje / 1000));
 
       // Vrijeme teče samo dok se stranica stvarno vidi (kartica otvorena u pozadini čeka).
       let proslo = 0;
       let zadnje: number | null = null;
       const korak = (sad: number) => {
-        if (zadnje === null) dlPush({ event: 'oglas_prikaz', ...podaci });
+        if (zadnje === null) javi('oglas_prikaz');
         else proslo += Math.min(sad - zadnje, 100);
         zadnje = sad;
         traka.style.transform = `scaleX(${Math.max(0, 1 - proslo / trajanje)})`;
+        broj.textContent = String(Math.max(1, Math.ceil((trajanje - proslo) / 1000)));
         if (proslo >= trajanje) zatvori();
         else okvir = requestAnimationFrame(korak);
       };
@@ -148,9 +178,7 @@ const poveznicaAtributi = oglas.poveznica ? { href: oglas.poveznica, target: '_b
     oglas.addEventListener('click', (e) => { if (e.target === oglas) rucnoZatvori(); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') rucnoZatvori(); });
     const poveznica = oglas.querySelector<HTMLAnchorElement>('a.cv-oglas__sadrzaj');
-    poveznica?.addEventListener('click', () => dlPush({ event: 'oglas_klik', ...podaci, link_url: poveznica.href }));
-    // Povratak gumbom "natrag" iz memorije preglednika također je novi prikaz.
-    window.addEventListener('pageshow', (e) => { if (e.persisted) prikazi(); });
+    poveznica?.addEventListener('click', () => javi('oglas_klik', { link_url: poveznica.href }));
 
     prikazi();
   }
