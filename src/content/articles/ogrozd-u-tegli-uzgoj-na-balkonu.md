@@ -17,6 +17,7 @@ related_articles:
   - ogrozd-bez-bodlji-sorte
   - kako-posaditi-i-razmnožiti-ogrozd
   - kada-brati-zeleni-ogrozd
+  - sadnja-jagoda-kada-kako-i-na-koji-razmak
 metaTitle: "Ogrozd u tegli: uzgoj na balkonu i terasi"
 metaDescription: "Uzgojite ogrozd u tegli: odaberite posudu najmanje 40 cm široku i duboku, prikladan supstrat te provjerite zalijevanje, prihranu i zimsku zaštitu."
 noindex: false

@@ -33,6 +33,7 @@ related_articles:
   - vodič-za-sadnju-rajčice-sve-što-trebate-znati-za-obilan-urod
   - zalijevanje-rajcica-koliko-cesto-i-kako
   - sorte-paradajza-kompletan-vodič-kroz-determinantne-indeterminantne-i-druge-vrste
+  - sadnja-jagoda-kada-kako-i-na-koji-razmak
 metaTitle: "Sadnja rajčica u tegle: vodič za balkon"
 metaDescription: "Saznajte kako odabrati teglu, posaditi rajčicu i njegovati je na balkonu uz dovoljno sunca, pravilno zalijevanje i dobru potporu."
 noindex: false

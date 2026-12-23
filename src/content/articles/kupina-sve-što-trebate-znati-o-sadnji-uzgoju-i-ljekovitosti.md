@@ -68,6 +68,7 @@ related_articles:
   - kupine-kalorije-u-svezim-zamrznutim-susenim-i-dzemu
   - ogrozd-zaboravljeno-voce
   - crni-ribiz-sve-što-trebate-znati-o-njemu
+  - sadnja-jagoda-kada-kako-i-na-koji-razmak
 ---
 
 Kupina (*Rubus fruticosus*) bobičasto je voće koje raste i divlje, uz rubove šuma i puteva, i u vrtovima, gdje se danas sade sorte bez trnja. Plodovi imaju malo kalorija, a izvor su vlakana, vitamina C i K te mangana. U nastavku saznajte što kupina sadrži, što o njezinu djelovanju kažu istraživanja, kako se priprema čaj od lista te kako kupinu posaditi, orezati, ubrati i čuvati.

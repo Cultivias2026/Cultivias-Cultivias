@@ -68,6 +68,7 @@ related_articles:
   - kadulja--ljekovita-biljka-s-dugom-tradicijom
   - majcina-dusica-sastav-uzgoj-i-upotreba
   - menta-sve-važne-informacije-o-njoj
+  - limunska-trava-uzgoj-u-tegli-berba-i-prezimljavanje
 ---
 
 Ružmarin su stari Grci i Rimljani smatrali svetom biljkom, simbolom ljubavi i sjećanja, a u kuhinji i narodnoj medicini koristi se tisućama godina. Danas je najpoznatiji kao začin, ali i kao čaj, eterično ulje i sastojak kozmetike, a znanstvenici istražuju koliko su tradicionalne primjene utemeljene. U nastavku saznajte kako ružmarin izgleda, što sadrži, kako se priprema čaj i koristi ulje, kada s njim treba biti oprezan te kako ga uzgojiti, razmnožiti, orezati i sačuvati.

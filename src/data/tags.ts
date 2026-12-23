@@ -123,6 +123,24 @@ export const TAGS: Record<string, TagDef> = {
     metaDescription: 'Članci o lavandi: kada saditi, uzgoj u vrtu i tegli, berba i sušenje, razlika između lavande i lavandina te čaj od lavande i mjere opreza.',
     intro: 'Lavanda je mirisna mediteranska biljka koja voli sunce i propusno tlo, a uspijeva i u tegli. Ovdje su naši članci o sadnji i njezi, berbi i sušenju, razlici između prave lavande i lavandina (uključujući hvarsku levandu) te o čaju od lavande i mjerama opreza.',
   },
+  'limunska-trava': {
+    hash: 'limunska-trava', name: 'Limunska trava', group: 'biljka',
+    metaTitle: 'Limunska trava: uzgoj u tegli, berba i prezimljavanje',
+    metaDescription: 'Članci o limunskoj travi: kako je uzgojiti u tegli, kada ubrati stabljike i što učiniti zimi kad temperatura padne ispod 7 °C.',
+    intro: 'Limunska trava je tropska biljka koja ne podnosi hladne zime, ali se lako uzgaja u tegli. Ovdje su naši članci o njezinu uzgoju, berbi i prezimljavanju.',
+  },
+  maticnjak: {
+    hash: 'matičnjak', name: 'Matičnjak', group: 'biljka',
+    metaTitle: 'Matičnjak (melisa): uzgoj, berba i sušenje',
+    metaDescription: 'Članci o matičnjaku (melisi): sjetva, mjesto u vrtu, kako spriječiti širenje te berba i sušenje listova.',
+    intro: 'Matičnjak, poznat i kao melisa, voli sunce ili polusjenu i brzo se širi. Ovdje su naši članci o njegovu uzgoju, obuzdavanju, berbi i sušenju.',
+  },
+  jagoda: {
+    hash: 'jagoda', name: 'Jagoda', group: 'biljka',
+    metaTitle: 'Jagode: sadnja, razmak i uzgoj',
+    metaDescription: 'Članci o jagodama: kada saditi, na koji razmak i dubinu, kako uzgajati jagode u tegli i zašto prve godine uklanjati cvjetove.',
+    intro: 'Jagode se mogu saditi u proljeće ili kasno ljeto, a prva sezona uvelike određuje kasniji urod. Ovdje su naši članci o sadnji i uzgoju jagoda.',
+  },
   bosiljak: {
     hash: 'bosiljak', name: 'Bosiljak', group: 'biljka',
     metaTitle: 'Bosiljak: uzgoj, vrste i čuvanje',

@@ -60,6 +60,8 @@ related_articles:
   - dobri-susjedi-rajčice-7-biljaka-za-bolji-rast-i-razvoj
   - kako-uzgojiti-mentu-u-tegli-kod-kuće
   - ružmarin-put-od-sadnje-do-čaja-i-ulja
+  - limunska-trava-uzgoj-u-tegli-berba-i-prezimljavanje
+  - maticnjak-melisa-uzgoj-berba-i-kako-ga-obuzdati
 ---
 
 Bosiljak je jedna od najomiljenijih začinskih biljaka, a ujedno jedna od onih koje se najčešće osuše na kuhinjskom prozoru. Razlog rijetko leži u vašoj "nesposobnosti": bosiljak potječe iz toplih krajeva, loše podnosi hladnoću i često se kupuje u posudi u kojoj za njega nema mjesta. U nastavku saznajte kako ga uzgojiti u tegli, kako zalijevati i brati te zašto vene i kako to popraviti.

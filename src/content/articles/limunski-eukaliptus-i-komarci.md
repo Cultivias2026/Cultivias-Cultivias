@@ -48,6 +48,7 @@ related_articles:
   - eukaliptus-kao-sobna-biljka-vodič-za-uzgoj-i-njegu-u-tegli
   - vodič-kroz-vrste-eukaliptusa-od-drveta-do-buketa
   - biljke-protiv-komaraca-mit-ili-stvarna-pomoć
+  - limunska-trava-uzgoj-u-tegli-berba-i-prezimljavanje
 noindex: false
 metaTitle: "Limunski eukaliptus i komarci: što djeluje, a što ne"
 metaDescription: "Repelenti s OLE-om ili PMD-om iz limunskog eukaliptusa štite od komaraca, a čisto eterično ulje i biljka u tegli ne. Kako ih koristiti i zašto ne kod male djece."

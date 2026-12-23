@@ -107,6 +107,8 @@ const settingsCollection = defineCollection({
     newsletterNote: z.string(),
     // slug članka koji stoji na vrhu naslovnice (neobavezno)
     naslovnicaGlavniClanak: z.string().optional(),
+    // 3 članka u fokusu naslovnice: prvi je glavni, ostala dva su bočne kartice (neobavezno)
+    naslovnicaFokus: z.array(z.string()).optional(),
   }),
 });
 

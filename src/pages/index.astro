@@ -20,7 +20,11 @@ const allArticles = (await sviClanci()).sort(
 
 const featuredArticles = allArticles.filter(a => a.data.featured);
 // Ručno odabran glavni članak (settings/site.json); ako ga nema, najnoviji istaknuti.
-const heroArticle = allArticles.find(a => a.slug.normalize() === site.naslovnicaGlavniClanak?.normalize())
+const fokus = (site.naslovnicaFokus ?? [])
+  .map(s => allArticles.find(a => a.slug.normalize() === s.normalize()))
+  .filter((a): a is NonNullable<typeof a> => !!a);
+const heroArticle = fokus[0]
+  || allArticles.find(a => a.slug.normalize() === site.naslovnicaGlavniClanak?.normalize())
   || featuredArticles[0] || allArticles[0];
 
 // Deduplikacija: isti članak ne prikazuje se dvaput u vidljivim blokovima naslovnice
@@ -33,7 +37,9 @@ const take = (list: typeof allArticles, n: number) => {
 };
 
 // 2 side cards (not the hero)
-const sideCards = take(allArticles, 2);
+const sideCards = fokus.slice(1, 3).length === 2
+  ? fokus.slice(1, 3).map(a => { shown.add(a.id); return a; })
+  : take(allArticles, 2);
 
 // Tabs data
 const latestArticles = take(allArticles, 5);

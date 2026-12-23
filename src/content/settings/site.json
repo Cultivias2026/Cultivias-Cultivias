@@ -1,5 +1,5 @@
 {
-  "naslovnicaGlavniClanak": "kamilica-biljka-naših-baka",
+  "naslovnicaGlavniClanak": "dobri-susjedi-rajčice-7-biljaka-za-bolji-rast-i-razvoj",
   "colorAccentDark": "#185a3f",
   "newsletterHeading": "Svaki tjedan — biljka,\n savjet i recept u vašem inboxu",
   "colorBgMint": "#ffffff",
@@ -37,5 +37,10 @@
   ],
   "colorDark": "#121815",
   "description": "Cultivias.com – vaš izvor informacija o voću, povrću i ljekovitom bilju. Stručni članci, savjeti za uzgoj i zdravlje.",
-  "colorPrimary": "#5cab88"
+  "colorPrimary": "#5cab88",
+  "naslovnicaFokus": [
+    "dobri-susjedi-rajčice-7-biljaka-za-bolji-rast-i-razvoj",
+    "eukaliptus-kao-sobna-biljka-vodič-za-uzgoj-i-njegu-u-tegli",
+    "sorte-paradajza-kompletan-vodič-kroz-determinantne-indeterminantne-i-druge-vrste"
+  ]
 }
