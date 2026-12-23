@@ -2,8 +2,9 @@
 title: "Limunska trava: kako je uzgojiti u tegli, ubrati, prezimiti i skuhati"
 category: bilje
 author: redakcija
-image: /images/placeholder.jpg
-imageAlt: "Limunska trava u tegli"
+image: /images/articles/limunska-trava-svezanj-stabljika-i-rezanje-na-dasci.webp
+imageAI: true
+imageAlt: "Svezanj stabljika limunske trave vezan špagom na drvenom stolu, uz izrezane kolutiće i nož na dasci"
 perex: "Limunska trava je tropska biljka koja ne podnosi zimu vani, pa je najlakše držati je u velikoj tegli: ljeti vani, zimi unutra. Evo kolika tegla treba, koliko je zalijevati, kako je ubrati i što s njom u kuhinji."
 readTime: 5
 publishedAt: 2026-12-23

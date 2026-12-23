@@ -2,8 +2,9 @@
 title: "Matičnjak (melisa): kako ga uzgojiti u tegli, ubrati, osušiti i skuhati"
 category: bilje
 author: redakcija
-image: /images/placeholder.jpg
-imageAlt: "Matičnjak"
+image: /images/articles/maticnjak-melisa-kosara-svjezeg-lisca-i-salica-caja.webp
+imageAI: true
+imageAlt: "Košara svježeg lišća matičnjaka na drvenom stolu, uz staklenu šalicu čaja s kriškom limuna i škare"
 perex: "Matičnjak ili melisa raste lako i brzo se širi, pa ga je najbolje držati u tegli. Evo kolika tegla treba, koliko ga zalijevati, kako ga ubrati i osušiti te što s njim u kuhinji."
 readTime: 5
 publishedAt: 2026-12-23

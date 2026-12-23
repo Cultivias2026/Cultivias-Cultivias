@@ -2,8 +2,9 @@
 title: "Sadnja jagoda: kada saditi, na koji razmak i kako ih uzgajati u tegli"
 category: voce
 author: redakcija
-image: /images/placeholder.jpg
-imageAlt: "Sadnice jagoda"
+image: /images/articles/jagode-u-kosari-i-biljke-jagode-u-vrtu.webp
+imageAI: true
+imageAlt: "Pletena košara zrelih jagoda i biljke jagode s cvjetovima i zrelim plodovima u vrtu, uz malč od slame"
 perex: "Jagode se sade u proljeće ili krajem ljeta. Prva sezona najviše ovisi o tome koliko duboko ste posadili krunu i jeste li otkinuli prve cvjetove. Evo kada, kako i kolika tegla treba."
 readTime: 5
 publishedAt: 2026-12-23
