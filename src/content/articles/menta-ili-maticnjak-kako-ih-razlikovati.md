@@ -66,16 +66,16 @@ U većini slučajeva to je dovoljno. Ako niste sigurni, pogledajte list i cvijet
 
 ## Razlike na jednom mjestu
 
-Na naslovnoj slici lijevo je menta, a desno matičnjak.
+<div class="cv-slika-par"><figure class="cv-slika"><img src="/images/articles/menta-uski-siljasti-listovi-i-ljubicasti-cvjetovi.webp" alt="Menta: svezanj s uskim šiljastim listovima i ljubičastim cvjetovima u klasu na vrhu, ispred dva odvojena lista" width="498" height="498" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption><b>Menta</b>: uski, šiljasti listovi i ljubičasti cvjetovi na vrhu</figcaption></figure><figure class="cv-slika"><img src="/images/articles/maticnjak-siroki-naborani-listovi-i-bijeli-cvjetovi.webp" alt="Matičnjak (melisa): svezanj sa širokim naboranim listovima i sitnim bijelim cvjetovima uz listove, ispred dva odvojena lista" width="498" height="498" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption><b>Matičnjak</b> (melisa): široki, naborani listovi i sitni bijeli cvjetovi</figcaption></figure></div>
 
-| | Matičnjak | Menta (klasasta metvica) |
+| | Menta (klasasta metvica) | Matičnjak |
 | --- | --- | --- |
-| **Miris** | limun | svjež, kao žvakaća guma |
-| **List** | ovalan do srcolik, širok 2,5 do 5 cm | duguljast i šiljast, širok 1 do 3 cm |
-| **Površina lista** | naborana i dlakava | gotovo bez dlačica |
-| **Cvijet** | sitan i bijel, tik uz listove | ljubičast, ružičast ili bijel, u klasu na vrhu |
-| **Visina** | oko 60 cm, u cvatu i više | do oko 1 m |
-| **Širi se** | najviše sjemenom | podzemnim izdancima |
+| **Miris** | svjež, kao žvakaća guma | limun |
+| **List** | duguljast i šiljast, širok 1 do 3 cm | ovalan do srcolik, širok 2,5 do 5 cm |
+| **Površina lista** | gotovo bez dlačica | naborana i dlakava |
+| **Cvijet** | ljubičast, ružičast ili bijel, u klasu na vrhu | sitan i bijel, tik uz listove |
+| **Visina** | do oko 1 m | oko 60 cm, u cvatu i više |
+| **Širi se** | podzemnim izdancima | najviše sjemenom |
 
 Četvrtasta stabljika ne pomaže jer je imaju obje. To je znak cijele porodice.
 
