@@ -2,9 +2,9 @@
 title: "Domaći pekmez od jagoda: recept i kako ga zgusnuti ako je rijedak"
 category: voce
 author: redakcija
-image: /images/articles/jagode-u-kosari-i-biljke-jagode-u-vrtu.webp
+image: /images/articles/domaci-pekmez-od-jagoda-u-staklenkama-i-test-na-tanjuricu.webp
 imageAI: true
-imageAlt: "Košara svježe ubranih zrelih jagoda na drvenom stolu u vrtu"
+imageAlt: "Domaći pekmez od jagoda u staklenkama i na bijelom tanjuriću za provjeru gustoće, uz lonac, polovicu limuna i svježe jagode"
 perex: "Za pekmez od jagoda dovoljni su kilogram jagoda i 600 g šećera. Evo kako ga skuhati, kako na hladnom tanjuriću provjeriti je li gotov i što napraviti ako ostane rijedak."
 readTime: 3
 publishedAt: 2026-12-30

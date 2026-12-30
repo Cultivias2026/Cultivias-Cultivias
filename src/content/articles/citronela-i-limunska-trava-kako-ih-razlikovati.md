@@ -2,9 +2,9 @@
 title: "Citronela i limunska trava: je li to ista biljka?"
 category: bilje
 author: redakcija
-image: /images/articles/limunska-trava-svezanj-stabljika-i-rezanje-na-dasci.webp
+image: /images/articles/limunska-trava-i-citronela-usporedba-stabljika.webp
 imageAI: true
-imageAlt: "Svezanj stabljika limunske trave svijetle baze na drvenom stolu, uz narezane kolutiće na dasci"
+imageAlt: "Usporedba na drvenom stolu: lijevo limunska trava svijetle baze s narezanim kolutićima, desno citronela crvenkaste baze uz bočicu eteričnog ulja"
 perex: "Citronela i limunska trava izgledaju gotovo isto i često se prodaju pod istim imenom, ali to su dvije biljke. Jedna je za kuhinju, a druga za ulje. Evo kako ih razlikovati i što pogledati na etiketi."
 readTime: 2
 publishedAt: 2026-12-30
@@ -63,6 +63,8 @@ To su dvije vrste iz istog roda, *Cymbopogon*. Obje su visoke trave, rastu u bus
 **Mirisna pelargonija** je treća biljka koju prodaju kao citronelu. Ona uopće nije trava. Ima male, razrezane listove i samo miriše slično.
 
 ## Kako ih razlikovati
+
+Na naslovnoj slici lijevo je limunska trava, a desno citronela.
 
 | | Limunska trava | Citronela |
 | --- | --- | --- |

@@ -2,9 +2,9 @@
 title: "Menta ili matičnjak: kako ih razlikovati po mirisu, listu i cvijetu"
 category: bilje
 author: redakcija
-image: /images/articles/menta-lijevo-i-maticnjak-desno-usporedba-listova.webp
+image: /images/articles/menta-i-maticnjak-usporedba-listova-i-cvjetova.webp
 imageAI: true
-imageAlt: "Usporedba: lijevo snop mente sa šiljastim listovima, desno košara matičnjaka sa širokim naboranim listovima"
+imageAlt: "Usporedba na drvenom stolu: lijevo menta s uskim šiljastim listovima i ljubičastim klasovima, desno matičnjak sa širokim naboranim listovima i sitnim bijelim cvjetovima"
 perex: "Protrljajte list među prstima: ako miriše na limun, to je matičnjak, a ako miriše svježe i hladno, menta je. Evo i ostalih znakova te koju posaditi za kuhinju, a koju ako imate mačku."
 readTime: 2
 publishedAt: 2026-12-30
@@ -65,6 +65,8 @@ Uzmite jedan list i zgnječite ga među prstima.
 U većini slučajeva to je dovoljno. Ako niste sigurni, pogledajte list i cvijet.
 
 ## Razlike na jednom mjestu
+
+Na naslovnoj slici lijevo je menta, a desno matičnjak.
 
 | | Matičnjak | Menta (klasasta metvica) |
 | --- | --- | --- |

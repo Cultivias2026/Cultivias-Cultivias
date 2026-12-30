@@ -2,9 +2,9 @@
 title: "Čaj od matičnjaka: koliko listova, koliko vode i koliko dugo stoji"
 category: bilje
 author: redakcija
-image: /images/articles/maticnjak-melisa-kosara-svjezeg-lisca-i-salica-caja.webp
+image: /images/articles/caj-od-maticnjaka-salica-suhi-i-svjezi-listovi.webp
 imageAI: true
-imageAlt: "Staklena šalica čaja od svježih listova matičnjaka s kriškom limuna, uz košaru matičnjaka"
+imageAlt: "Staklena šalica čaja od matičnjaka na stolu kraj prozora, uz svježu grančicu, zdjelicu suhih listova, cjedilo i krišku limuna"
 perex: "Za šalicu čaja od matičnjaka dovoljna je žličica do tri suhih listova ili pola šake svježih. Evo koliko vode ide, koliko čaj treba stajati i tko bi s njim trebao biti oprezan."
 readTime: 2
 publishedAt: 2026-12-30

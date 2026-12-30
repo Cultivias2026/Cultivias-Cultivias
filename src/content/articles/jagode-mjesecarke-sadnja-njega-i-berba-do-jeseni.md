@@ -2,9 +2,9 @@
 title: "Jagode mjesečarke: kako ih saditi i zašto ljeti stanu rađati"
 category: voce
 author: redakcija
-image: /images/articles/jagode-u-kosari-i-biljke-jagode-u-vrtu.webp
+image: /images/articles/jagode-mjesecarke-u-tegli-i-gredici-s-cvjetovima-i-plodovima.webp
 imageAI: true
-imageAlt: "Pletena košara zrelih jagoda i biljke jagode sa zrelim plodovima u vrtu, uz malč od slame"
+imageAlt: "Jagode mjesečarke u glinenoj tegli i u gredici zastrtoj slamom, istodobno s bijelim cvjetovima te zelenim i zrelim plodovima"
 perex: "Jagode mjesečarke rode u valovima, od svibnja do jeseni, i to već u prvoj godini. Evo kada i kako ih saditi, koliko ih zalijevati i gnojiti te zašto po velikoj vrućini naprave pauzu."
 readTime: 3
 publishedAt: 2026-12-30
