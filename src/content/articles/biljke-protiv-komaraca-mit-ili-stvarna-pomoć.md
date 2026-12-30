@@ -21,6 +21,7 @@ related_articles:
   - limunski-eukaliptus-i-komarci
   - menta-sve-važne-informacije-o-njoj
   - ružmarin-put-od-sadnje-do-čaja-i-ulja
+  - citronela-i-limunska-trava-kako-ih-razlikovati
 ---
 [Stručnjaci Sveučilišta Florida, UF/IFAS Extensiona](https://blogs.ifas.ufl.edu/news/2025/08/06/florida-experts-break-down-the-buzz-on-the-myth-of-mosquito-repelling-plants/), [Iowa State University Extensiona](https://yardandgarden.extension.iastate.edu/encyclopedia/mosquito-control) i [Colorado State University Extensiona](https://planttalk.colostate.edu/topics/insects-diseases/1400-20-plants-repel-mosquitoes/) u tome su vrlo jasni: živa biljka nije isto što i testirani repelentni proizvod.
 

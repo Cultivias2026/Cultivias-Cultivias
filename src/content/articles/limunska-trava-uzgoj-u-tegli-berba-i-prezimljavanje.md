@@ -71,6 +71,7 @@ related_articles:
   - kako-uzgojiti-mentu-u-tegli-kod-kuće
   - ružmarin-put-od-sadnje-do-čaja-i-ulja
   - limunski-eukaliptus-i-komarci
+  - citronela-i-limunska-trava-kako-ih-razlikovati
 ---
 
 Limunska trava (*Cymbopogon citratus*) mirisom podsjeća na limun, a u kuhinji se koristi za juhe, curry i umake. Dolazi iz Indije i Šri Lanke, pa joj naša zima ne odgovara. Zato je najlakše uzgajati je u tegli. Ne miješajte je s [limunskim eukaliptusom](https://www.cultivias.com/bilje/limunski-eukaliptus-i-komarci/), to je posve druga biljka.

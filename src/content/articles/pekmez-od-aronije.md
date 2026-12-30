@@ -17,6 +17,7 @@ related_articles:
   - smrznuta-aronija
   - sok-od-aronije
   - aronija-kalorije-svježe-bobice-sok-prah-i-sušena-aronija
+  - pekmez-od-jagoda-recept-i-kako-ga-zgusnuti
 metaTitle: "Pekmez od aronije: recept, gustoća i blaža trpkost"
 metaDescription: "Ogledni recept za namaz od aronije i jabuke s točnim količinama. Provjerite gustoću, primjer porcije i čuvanje u hladnjaku ili zamrzivaču."
 noindex: false

@@ -29,6 +29,7 @@ related_articles:
   - kako-pravilno-osušiti-kamilicu-za-savršen-čaj
   - kamilica-i-probava
   - kamilica-biljka-naših-baka
+  - caj-od-maticnjaka-koliko-listova-i-koliko-dugo-stoji
 ---
 
 Čaj od kamilice priprema se od osušenih cvjetova [kamilice](https://www.cultivias.com/bilje/kamilica-biljka-na%C5%A1ih-baka/) i jedan je od najčešće pijenih biljnih čajeva. Ljudi ga najčešće piju za opuštanje, lakši san i kod blagih [probavnih tegoba](https://www.cultivias.com/bilje/kamilica-i-probava/). Ne sadrži kofein, pa se može piti i navečer, toplo ili hladno. U nastavku saznajte kako ga pripremiti, koliko ga piti, što o njegovu djelovanju kažu istraživanja i kome nije preporučljiv.

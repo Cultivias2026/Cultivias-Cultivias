@@ -17,6 +17,7 @@ related_articles:
   - sirup-od-kupina
   - kupine-kalorije-u-svezim-zamrznutim-susenim-i-dzemu
   - kupina-sve-što-trebate-znati-o-sadnji-uzgoju-i-ljekovitosti
+  - pekmez-od-jagoda-recept-i-kako-ga-zgusnuti
 metaTitle: "Pekmez od kupina bez koštica: pasiranje i recept"
 metaDescription: "Napravite pekmez od kupina bez koštica uz točne količine i upute za pasiranje, kuhanje, provjeru gustoće te čuvanje u hladnjaku ili zamrzivaču."
 noindex: false

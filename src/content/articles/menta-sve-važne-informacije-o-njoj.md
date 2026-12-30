@@ -45,6 +45,7 @@ related_articles:
   - kako-uzgojiti-mentu-u-tegli-kod-kuće
   - vodič-za-berbu-i-sušenje-mente-od-svježeg-lista-do-čaja
   - čaj-od-mente--svojstva-priprema-i-zanimljivosti
+  - menta-ili-maticnjak-kako-ih-razlikovati
 ---
 
 Menta je ljekovita i začinska biljka koja se stoljećima koristi u kuhinji i narodnoj medicini, a danas je jedan od najpopularnijih okusa na svijetu. Većina vrsta lako se uzgaja, a listovi se koriste svježi i sušeni, za čaj, sokove i jela. U nastavku saznajte što je menta, po čemu se razlikuju njezine vrste, kako je uzgojiti, što o njezinu djelovanju kažu stručna tijela i kada s njom treba biti oprezan.

@@ -71,6 +71,8 @@ related_articles:
   - vodič-za-berbu-i-sušenje-mente-od-svježeg-lista-do-čaja
   - bosiljak-uzgoj-u-tegli-i-zasto-vene
   - limunska-trava-uzgoj-u-tegli-berba-i-prezimljavanje
+  - caj-od-maticnjaka-koliko-listova-i-koliko-dugo-stoji
+  - menta-ili-maticnjak-kako-ih-razlikovati
 ---
 
 Matičnjak (*Melissa officinalis*), kod nas poznat i kao melisa, pripada istoj porodici kao [menta](https://www.cultivias.com/bilje/kako-uzgojiti-mentu-u-tegli-kod-ku%C4%87e/) i [bosiljak](https://www.cultivias.com/bilje/bosiljak-uzgoj-u-tegli-i-zasto-vene/). Listovi su ovalni i mirišu na limun. Ljeti se pojave sitni bijeli cvjetovi, a cvjetne stabljike narastu do 90 cm. Lako raste, ali se brzo širi kao menta. Zato je tegla najlakše rješenje.

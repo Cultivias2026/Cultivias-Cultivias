@@ -38,6 +38,7 @@ related_articles:
   - vodič-za-berbu-i-sušenje-mente-od-svježeg-lista-do-čaja
   - čaj-od-mente--svojstva-priprema-i-zanimljivosti
   - maticnjak-melisa-uzgoj-berba-i-kako-ga-obuzdati
+  - menta-ili-maticnjak-kako-ih-razlikovati
 ---
 
 Mentu je najlakše uzgojiti iz gotove sadnice, jer njezino sjeme često slabo klija, a paprena metvica sjeme gotovo i ne daje. U tegli joj lako osigurate dovoljno vlage i spriječite da se proširi po cijelom vrtu. U nastavku saznajte kako odabrati sadnicu i posudu, kako [mentu](https://www.cultivias.com/bilje/menta-sve-va%C5%BEne-informacije-o-njoj/) posaditi, zalijevati i orezivati te kako je brati.

@@ -125,21 +125,21 @@ export const TAGS: Record<string, TagDef> = {
   },
   'limunska-trava': {
     hash: 'limunska-trava', name: 'Limunska trava', group: 'biljka',
-    metaTitle: 'Limunska trava: uzgoj u tegli, berba i prezimljavanje',
+    metaTitle: 'Limunska trava i citronela: uzgoj, berba i razlike',
     metaDescription: 'Članci o limunskoj travi: kako je uzgojiti u tegli, kada ubrati stabljike i što učiniti zimi kad temperatura padne ispod 7 °C.',
-    intro: 'Limunska trava je tropska biljka koja ne podnosi hladne zime, ali se lako uzgaja u tegli. Ovdje su naši članci o njezinu uzgoju, berbi i prezimljavanju.',
+    intro: 'Limunska trava je tropska biljka koja ne podnosi hladne zime, ali se lako uzgaja u tegli. Ovdje su naši članci o njezinu uzgoju, berbi i prezimljavanju te o tome po čemu se razlikuje od citronele.',
   },
   maticnjak: {
     hash: 'matičnjak', name: 'Matičnjak', group: 'biljka',
-    metaTitle: 'Matičnjak (melisa): uzgoj, berba i sušenje',
+    metaTitle: 'Matičnjak (melisa): uzgoj, berba i čaj',
     metaDescription: 'Članci o matičnjaku (melisi): sjetva, mjesto u vrtu, kako spriječiti širenje te berba i sušenje listova.',
-    intro: 'Matičnjak, poznat i kao melisa, voli sunce ili polusjenu i brzo se širi. Ovdje su naši članci o njegovu uzgoju, obuzdavanju, berbi i sušenju.',
+    intro: 'Matičnjak, poznat i kao melisa, voli sunce ili polusjenu i brzo se širi. Ovdje su naši članci o njegovu uzgoju, berbi i sušenju, pripremi čaja i razlici između matičnjaka i mente.',
   },
   jagoda: {
     hash: 'jagoda', name: 'Jagoda', group: 'biljka',
-    metaTitle: 'Jagode: sadnja, razmak i uzgoj',
+    metaTitle: 'Jagode: sadnja, mjesečarke i pekmez',
     metaDescription: 'Članci o jagodama: kada saditi, na koji razmak i dubinu, kako uzgajati jagode u tegli i zašto prve godine uklanjati cvjetove.',
-    intro: 'Jagode se mogu saditi u proljeće ili kasno ljeto, a prva sezona uvelike određuje kasniji urod. Ovdje su naši članci o sadnji i uzgoju jagoda.',
+    intro: 'Jagode se mogu saditi u proljeće ili kasno ljeto, a prva sezona uvelike određuje kasniji urod. Ovdje su naši članci o sadnji jagoda, jagodama mjesečarkama i domaćem pekmezu.',
   },
   bosiljak: {
     hash: 'bosiljak', name: 'Bosiljak', group: 'biljka',

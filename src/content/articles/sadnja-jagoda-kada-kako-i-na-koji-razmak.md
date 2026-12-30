@@ -64,6 +64,8 @@ related_articles:
   - ogrozd-u-tegli-uzgoj-na-balkonu
   - sadnja-rajcica-u-tegle-na-balkonu
   - kupina-sve-što-trebate-znati-o-sadnji-uzgoju-i-ljekovitosti
+  - jagode-mjesecarke-sadnja-njega-i-berba-do-jeseni
+  - pekmez-od-jagoda-recept-i-kako-ga-zgusnuti
 ---
 
 Jagode lako rastu i u vrtu i na balkonu. Postoje sorte koje rode jednom godišnje (od početka lipnja do početka kolovoza), sorte koje rode više puta tijekom sezone i sitne divlje (alpske) jagode. Od vrste ovisi samo koliko ćete dugo brati. Sadnja je ista.
