@@ -8,8 +8,6 @@
 //   - uz marketinšku privolu player se učita unaprijed (miš iznad sličice, fokus tipkovnicom
 //     ili zadržavanje kod videa), pa je dovoljan jedan klik
 
-import { dlPush } from './dl';
-
 const videi = document.querySelectorAll<HTMLElement>('#article-body .cv-video[data-video]');
 
 function privola(): boolean {
@@ -30,7 +28,8 @@ const uMiru = (fn: () => void) =>
   'requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 2000 }) : setTimeout(fn, 200);
 
 // YouTube IFrame API: dohvaća se tek zajedno s playerom (ne pri učitavanju stranice).
-// Služi samo za mjerenje gledanja; reprodukciju uvijek pokreće posjetitelj u playeru.
+// Uz njega GA4 (poboljšano mjerenje) sam šalje video_start, video_progress i video_complete,
+// pa ih ovdje i u GTM-u ne treba slati (inače se broje dvaput). Reprodukciju uvijek pokreće posjetitelj u playeru.
 let api: Promise<any> | null = null;
 function ucitajApi(): Promise<any> {
   api ??= new Promise((ok, greska) => {
@@ -45,38 +44,6 @@ function ucitajApi(): Promise<any> {
     setTimeout(() => greska(new Error('YouTube API: istek vremena')), 4000);
   });
   return api;
-}
-
-// Događaji gledanja (docs/DOGADJAJI.md): video_start, video_progress (25, 50, 75), video_complete.
-// Svaki se šalje najviše jednom po otvaranju stranice.
-function mjeri(fig: HTMLElement) {
-  const poslano = new Set<string>();
-  let sat = 0;
-  const posalji = (event: string, postotak: number) => {
-    const k = `${event}${postotak}`;
-    if (poslano.has(k)) return;
-    poslano.add(k);
-    dlPush({
-      event,
-      video_provider: 'youtube',
-      video_title: fig.dataset.naslov || '',
-      video_url: `https://www.youtube.com/watch?v=${fig.dataset.video}`,
-      video_percent: postotak,
-    });
-  };
-  return (e: any) => {
-    window.clearInterval(sat);
-    if (e.data === 1) {
-      posalji('video_start', 0);
-      sat = window.setInterval(() => {
-        const ukupno = e.target.getDuration();
-        const p = ukupno ? (e.target.getCurrentTime() / ukupno) * 100 : 0;
-        for (const prag of [25, 50, 75]) if (p >= prag) posalji('video_progress', prag);
-      }, 1000);
-    } else if (e.data === 0) {
-      posalji('video_complete', 100);
-    }
-  };
 }
 
 function ucitaj(fig: HTMLElement, naKlik: boolean) {
@@ -113,7 +80,7 @@ function ucitaj(fig: HTMLElement, naKlik: boolean) {
         width: '100%',
         height: '100%',
         playerVars: { rel: 0, origin: location.origin },
-        events: { onReady: spremno, onStateChange: mjeri(fig) },
+        events: { onReady: spremno },
       });
       okvir?.querySelector('iframe')?.addEventListener('load', () => setTimeout(spremno, 1500), { once: true });
     })
