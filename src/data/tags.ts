@@ -153,6 +153,12 @@ export const TAGS: Record<string, TagDef> = {
     metaDescription: 'Članci o kupini: sadnja i uzgoj u vrtu, sastav i ljekovitost te kalorije svježih, zamrznutih i sušenih kupina i džema od kupina.',
     intro: 'Kupina raste divlje uz rubove šuma, a vrtne sorte, od kojih su mnoge bez trnja, daju krupnije plodove. Ovdje su naši članci o sadnji i uzgoju kupine, njezinu sastavu i kalorijama svježih, zamrznutih i sušenih kupina te džema.',
   },
+  'pampas-trava': {
+    hash: 'pampas-trava', name: 'Pampas trava', group: 'biljka',
+    metaTitle: 'Pampas trava: zabrana, uklanjanje i zamjene',
+    metaDescription: 'Članci o pampas travi: otkad je zabranjena u Hrvatskoj, zašto je na crnoj listi invazivnih vrsta, kako je ukloniti iz vrta i čime je zamijeniti.',
+    intro: 'Pampas trava dugo je bila omiljena ukrasna trava, a od 2024. na hrvatskoj je crnoj listi invazivnih vrsta. Ovdje su naši članci o zabrani, uklanjanju iz vrta i dopuštenim zamjenama.',
+  },
   ginko: {
     hash: 'ginko', name: 'Ginko', group: 'biljka',
     metaTitle: 'Ginko: uzgoj, rast stabla i ljekovitost',

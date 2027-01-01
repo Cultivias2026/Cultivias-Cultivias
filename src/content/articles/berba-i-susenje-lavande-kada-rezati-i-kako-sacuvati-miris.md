@@ -48,6 +48,7 @@ related_articles:
   - lavanda-kada-saditi-uzgoj-u-vrtu-i-tegli
   - ružmarin-put-od-sadnje-do-čaja-i-ulja
   - majcina-dusica-sastav-uzgoj-i-upotreba
+  - pampas-trava-zabranjena-u-hrvatskoj-otkad-i-zasto
 ---
 
 Lavanda je najmirisnija kad je beremo u pravom trenutku, a tu se izvori razilaze: jedni savjetuju zatvorene pupove, drugi gotovo potpuno otvorene cvjetove. Razlog je u tome što se sve ne suši za isto. Za čaj i kolače važan je okus, za vrećice miris, a za ukrasne kitice boja koja se ne osipa. U nastavku saznajte kada rezati, kako vezati i sušiti lavandu i kako je spremiti.

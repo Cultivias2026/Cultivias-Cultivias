@@ -20,6 +20,7 @@ related_articles:
   - zašto-je-eukaliptus-postao-omiljeni-dodatak-modernim-suhim-buketima
   - vodič-kroz-vrste-eukaliptusa-od-drveta-do-buketa
   - eukaliptus-kao-sobna-biljka-vodič-za-uzgoj-i-njegu-u-tegli
+  - pampas-trava-zabranjena-u-hrvatskoj-otkad-i-zasto
 ---
 Eukaliptus je posljednjih godina postao jedan od najtraženijih detalja za dom: izgleda elegantno, diskretno miriše i dobro se uklapa u gotovo svaki interijer. No mnogi se razočaraju kada se listovi već nakon nekoliko dana počnu sušiti, gubiti boju i otpadati.
 

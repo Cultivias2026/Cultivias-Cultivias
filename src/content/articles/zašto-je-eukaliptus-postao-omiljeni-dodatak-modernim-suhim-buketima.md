@@ -20,6 +20,7 @@ related_articles:
   - popularna-mirisna-biljka-opasna-je-za-mačke-i-pse-radi-se-o-eukaliptusu
   - ne-bacajte-suhi-eukaliptus-jednostavna-metoda-pretvara-ga-u-dekoraciju-koja-traje-mjesecima
   - vodič-kroz-vrste-eukaliptusa-od-drveta-do-buketa
+  - pampas-trava-zabranjena-u-hrvatskoj-otkad-i-zasto
 noindex: false
 ---
 ## Što eukaliptusu omogućuje da dugo izgleda dobro?
