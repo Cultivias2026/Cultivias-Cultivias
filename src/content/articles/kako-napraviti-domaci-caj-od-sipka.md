@@ -41,6 +41,10 @@ kalendar:
       vrsta: berba
       mjeseci: [9, 10, 11]
       opis: od rujna do studenoga, ovisno o lokaciji i godini
+video:
+  id: "wxtMVmZMwuo"
+  naslov: "Čaj od šipka od berbe do šalice u 5 koraka"
+  trajanje: "1:14"
 oprez:
   stavke:
     - "Beru se samo plodovi biljke koju sigurno prepoznajete. Divljih ruža ima mnogo i međusobno su vrlo slične."

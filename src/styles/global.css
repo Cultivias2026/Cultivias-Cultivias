@@ -749,3 +749,24 @@ main .text-gray-400, main .facet-title { color: #6b7280; }
 #article-body .cv-slika-par { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin: 0.5rem 0 1.25rem; clear: both; }
 #article-body .cv-slika-par .cv-slika { float: none; width: 100%; margin: 0; }
 @media (max-width: 480px) { #article-body .cv-slika-par { grid-template-columns: minmax(0, 1fr); } }
+
+/* Video s YouTubea (frontmatter: video). Pri učitavanju je tu samo sličica; player dodaje src/scripts/video.ts. */
+#article-body .cv-video { margin: 1.75rem 0; clear: both; }
+#article-body .cv-video__okvir { position: relative; aspect-ratio: 16 / 9; border-radius: var(--cv-list); overflow: hidden; background: #121815; }
+#article-body .cv-video__poster, #article-body .cv-video__okvir iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+#article-body .cv-video__poster { z-index: 1; display: block; color: #fff; text-decoration: none; transition: opacity 0.25s; }
+#article-body .cv-video__poster img { display: block; width: 100%; height: 100%; margin: 0; border-radius: 0; object-fit: cover; }
+#article-body .cv-video__play { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 4.25rem; height: 4.25rem; margin: -2.125rem 0 0 -2.125rem; border-radius: 999px; background: var(--t-deep); box-shadow: 0 0 0 0.35rem rgb(255 255 255 / 0.4), 0 0.5rem 1.5rem rgb(0 0 0 / 0.3); transition: transform 0.2s var(--cv-ease); }
+#article-body .cv-video__play svg { width: 1.9rem; height: 1.9rem; margin-left: 0.2rem; }
+#article-body .cv-video__poster:hover .cv-video__play, #article-body .cv-video__poster:focus-visible .cv-video__play { transform: scale(1.08); }
+#article-body .cv-video__poster:focus-visible { outline: 3px solid var(--t-deep); outline-offset: -3px; }
+#article-body .cv-video__traj { position: absolute; right: 0.45rem; bottom: 0.45rem; padding: 0.05rem 0.4rem; border-radius: 0.35rem; background: rgb(18 24 21 / 0.82); font-size: 0.75rem; font-weight: 600; line-height: 1.5; }
+#article-body .cv-video[data-stanje="ucitavanje"] .cv-video__play { animation: cv-video-puls 0.7s ease-in-out infinite alternate; }
+#article-body .cv-video[data-stanje="spreman"] .cv-video__poster { opacity: 0; pointer-events: none; }
+#article-body .cv-video figcaption { margin-top: 0.6rem; font-size: 0.9rem; line-height: 1.45; color: #3b4741; }
+#article-body .cv-video__nap { display: block; margin-top: 0.15rem; font-size: 0.78rem; color: #5b6b62; }
+@keyframes cv-video-puls { to { opacity: 0.5; } }
+@media (prefers-reduced-motion: reduce) {
+  #article-body .cv-video__poster, #article-body .cv-video__play { transition: none; animation: none !important; }
+}
+@media print { #article-body .cv-video__okvir { display: none; } }

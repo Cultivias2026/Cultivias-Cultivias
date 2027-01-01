@@ -4,6 +4,8 @@
 // i sami se umeću iza uvodnog odlomka. Na drugo mjesto ih možeš staviti oznakom
 //   <div data-blok="ukratko"></div>   ili   <div data-blok="oprez"></div>
 // Kalkulator se umeće oznakom <div data-kalkulator="kljuc"></div> (ključevi u src/data/kalkulatori.mjs).
+// Video s YouTubea piše se u frontmatter (polje `video`) i sam se umeće ispod uvodnog odlomka,
+// iznad okvira Ukratko. Na drugo mjesto ide oznakom <div data-blok="video"></div>.
 // Sve se pretvara u običan HTML već pri buildu, pa ga Google i čitatelji vide bez JavaScripta.
 
 import { KALKULATORI } from '../data/kalkulatori.mjs';
@@ -120,6 +122,36 @@ function renderOprez(fm) {
   return h + '</aside>';
 }
 
+const IKONA_PLAY =
+  '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14Z"/></svg>';
+
+// Video s YouTubea. U HTML-u stranice je samo sličica s našeg poslužitelja i poveznica na video,
+// pa se pri učitavanju stranice ništa ne dohvaća s YouTubea. Player dodaje src/scripts/video.ts
+// tek na zahtjev i bez autoplaya: YouTube pregled broji samo kad posjetitelj sam pritisne gumb u playeru.
+function renderVideo(fm) {
+  const v = fm.video;
+  if (!v?.id) return '';
+  const id = esc(v.id);
+  const naslov = esc(v.naslov || 'Video');
+  const trajanje = v.trajanje ? esc(v.trajanje) : '';
+  const slika = `/images/video/${id}`;
+  return (
+    `<figure class="cv-video not-prose" id="video" data-video="${id}" data-naslov="${naslov}">` +
+    '<div class="cv-video__okvir">' +
+    `<a class="cv-video__poster" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener noreferrer" ` +
+    `aria-label="Pokreni video: ${naslov}${trajanje ? ` (${trajanje})` : ''}">` +
+    `<img src="${slika}.webp" srcset="${slika}-640.webp 640w, ${slika}.webp 960w" ` +
+    'sizes="(min-width: 1024px) calc(100vw - 27rem), 100vw" alt="" width="960" height="540" loading="lazy" decoding="async">' +
+    `<span class="cv-video__play">${IKONA_PLAY}</span>` +
+    (trajanje ? `<span class="cv-video__traj" aria-hidden="true">${trajanje}</span>` : '') +
+    '</a></div>' +
+    `<figcaption><strong>Video:</strong> ${naslov}` +
+    '<span class="cv-video__nap" aria-live="polite" data-pagefind-ignore>' +
+    'Klikom se učitava YouTubeov player, koji može postaviti kolačiće.</span>' +
+    '</figcaption></figure>'
+  );
+}
+
 const polje = (label, k, v, { min, max, step }, mod = '') =>
   `<label class="cv-kalk__polje${mod}"><span>${esc(label)}</span>` +
   `<input type="number" inputmode="decimal" min="${min}" max="${max}" step="${step}" value="${v}" data-k="${k}"></label>`;
@@ -218,6 +250,7 @@ export function rehypeBlokovi() {
     kalkPolitika = politika(fm);
     let imaUkratko = false;
     let imaOprez = false;
+    let imaVideo = false;
 
     for (const n of djeca) {
       if (n.type !== 'raw') continue;
@@ -231,10 +264,18 @@ export function rehypeBlokovi() {
       } else if (m[2] === 'oprez') {
         n.value = renderOprez(fm);
         imaOprez = true;
+      } else if (m[2] === 'video') {
+        n.value = renderVideo(fm);
+        imaVideo = true;
       }
     }
 
+    // Redoslijed iza uvodnog odlomka: video, Ukratko, Oprez.
     const umetni = [];
+    if (!imaVideo) {
+      const h = renderVideo(fm);
+      if (h) umetni.push(h);
+    }
     if (!imaUkratko) {
       const h = renderUkratko(fm);
       if (h) umetni.push(h);

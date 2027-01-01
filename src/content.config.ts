@@ -78,6 +78,14 @@ const articlesCollection = defineCollection({
       vise: z.string().optional(),
       viseTekst: z.string().optional(),
     }).optional(),
+    // Video s YouTubea – sam se umeće ispod uvodnog odlomka, iznad okvira Ukratko.
+    // Sličica videa: public/images/video/<id>.webp (960×540) i <id>-640.webp (640×360).
+    // Player se učitava tek na zahtjev posjetitelja, pa video ne usporava učitavanje stranice.
+    video: z.object({
+      id: z.string().regex(/^[A-Za-z0-9_-]{11}$/), // YouTube ID, npr. wxtMVmZMwuo
+      naslov: z.string(),
+      trajanje: z.string().optional(), // npr. "1:14"
+    }).optional(),
   }),
 });
 

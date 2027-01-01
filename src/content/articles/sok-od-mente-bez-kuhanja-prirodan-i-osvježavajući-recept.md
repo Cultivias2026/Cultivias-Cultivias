@@ -16,6 +16,10 @@ tags:
   - menta
   - recepti
 noindex: false
+video:
+  id: "k_R9xU-wrGE"
+  naslov: "Sirup od mente bez kuhanja u 4 koraka"
+  trajanje: "2:34"
 oprez:
   stavke:
     - Ako ste alergični na usnače ili ste već imali reakciju na mentu, prije pijenja se posavjetujte s liječnikom.
