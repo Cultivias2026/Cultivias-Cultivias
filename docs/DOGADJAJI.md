@@ -22,6 +22,12 @@ Svaki događaj ima i parametar `page_path` (adresa članka, npr. `/voce/berba-cr
 | `nastavi_citati_klik` | klik na karticu u „Nastavi čitati” | `link_url` |
 | `sljedece_citati_klik` | klik na „Pročitajte sljedeće” | `link_url` |
 | `link_interni_klik` | klik na poveznicu na drugi članak unutar teksta | `link_url`, `link_text` |
+| `video_start` | posjetitelj je pokrenuo YouTube video u članku | `video_provider`, `video_title`, `video_url`, `video_percent` (0) |
+| `video_progress` | odgledano 25, 50 i 75 % videa | isto, `video_percent` = 25 / 50 / 75 |
+| `video_complete` | video odgledan do kraja | isto, `video_percent` = 100 |
+
+Video događaji koriste standardne GA4 nazive, pa GA4 naslov i adresu videa prikazuje bez dodatnih dimenzija. Svaki se šalje
+najviše jednom po otvaranju stranice. U GTM-u: okidač `CE - video`, oznaka `GA4 - video`.
 
 Vrijednosti `content_type`: `clanak`, `infografika`, `kalkulator`, `ukratko`, `kalendar`, `tablica`, `odjeljak`.
 Vrijednosti `method`: `facebook`, `whatsapp`, `viber`, `x`, `linkedin`, `pinterest`, `telegram`, `email`,

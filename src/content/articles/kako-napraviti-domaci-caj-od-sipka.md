@@ -4,9 +4,10 @@ category: bilje
 author: redakcija
 image: /images/articles/sipak-plodovi-naslovna.webp
 imageAlt: "Svježe ubrani crveni plodovi šipka na papirnatom ručniku"
-perex: "Domaći čaj od šipka pravi se od suhih plodova divlje ruže: osušite ih cijele na 40 do 50 °C (najviše do 60 °C), samljite u blenderu i prelijte kipućom vodom. Saznajte kada brati, kako ubrzati sušenje i zašto čaj treba procijediti kroz gusto cjedilo."
+perex: "Domaći čaj od šipka pravi se od suhih plodova divlje ruže: osušite ih cijele na 40 do 50 °C (najviše do 60 °C), samljite u blenderu, zakuhajte u vodi i ostavite da odstoji barem 5 minuta. Saznajte kada brati, kako ubrzati sušenje i zašto čaj treba procijediti kroz gusto cjedilo."
 readTime: 6
 publishedAt: 2026-12-19
+updatedAt: 2027-01-02
 expert_reviewed: false
 featured: false
 editors_pick: false
@@ -26,9 +27,9 @@ ukratko:
     - k: Sušenje
       v: "Cijeli plodovi, bez prepolavanja, u tankom sloju na 40 do 50 °C, najviše do 60 °C; brže uz toplu peć ili u pećnici"
     - k: Količina
-      v: "1 žličica usitnjenih suhih plodova na 2 dl kipuće vode; samljeveno u blenderu manje, uz obavezno cijeđenje kroz gusto cjedilo"
-    - k: Stajanje
-      v: "Poklopljeno, 5 minuta ili dok se ne ohladi"
+      v: "1 žličica usitnjenih suhih plodova na 2 dl vode; praha iz blendera pola do jedne žličice"
+    - k: Kuhanje
+      v: "Zakuhajte, maknite s vatre i ostavite poklopljeno barem 5 minuta"
     - k: Cijeđenje
       v: "Obavezno kroz gusto cjedilo ili gazu zbog dlačica i sjemenki"
 kalendar:
@@ -58,7 +59,7 @@ related_articles:
   - kako-pravilno-osušiti-kamilicu-za-savršen-čaj
   - vodič-za-berbu-i-sušenje-mente-od-svježeg-lista-do-čaja
 ---
-Domaći čaj od šipka priprema se od **osušenih plodova divlje ruže**: plodove osušite na 40 do 50 °C (najviše do 60 °C), usitnite ih i prelijte kipućom vodom, otprilike **žličicu na 2 dl**. Najvažniji korak koji se često preskače je cijeđenje, jer su unutar ploda dlačice koje nadražuju.
+Domaći čaj od šipka priprema se od **osušenih plodova divlje ruže**: plodove osušite na 40 do 50 °C (najviše do 60 °C), usitnite ih, zakuhajte u vodi, otprilike **žličicu na 2 dl**, i ostavite da odstoje barem 5 minuta. Najvažniji korak koji se često preskače je cijeđenje, jer su unutar ploda dlačice koje nadražuju.
 
 ## Koji šipak je za čaj
 
@@ -74,7 +75,7 @@ Ne miješajte ga s plodom nara. U Hrvatskoj se i nar često zove šipak, ali je 
 
 Često se čuje da šipak treba brati nakon prvog mraza jer postaje slađi. To je uobičajeni savjet, ali ne i pravilo: dio autora [bere i prije hladnog vremena bez problema](https://lovelygreens.com/foraging-for-rose-hips/), dok drugi upozoravaju da [jak mraz plodove kvari](https://commonsensehome.com/harvesting-rose-hips/). Brati treba čvrste, sjajne i crvene plodove, a ne smežurane, pljesnive ili oštećene.
 
-Plodove otkinite zajedno s malim dijelom peteljke ili ih odrežite škarama. Nosite rukavice i dugi rukav jer su grane trnovite.
+Plodove otkinite zajedno s malim dijelom peteljke ili ih odrežite škarama. Birajte grmove dalje od prometa i onečišćenja. Obavezno nosite rukavice, a dobro dođe i dugi rukav, jer su grane trnovite.
 
 ## Kako očistiti i osušiti plodove
 
@@ -82,7 +83,7 @@ Plodove operite hladnom vodom, otresite i odrežite ostatke peteljke i čaške.
 
 **Sušimo ih cijele, bez prepolavanja.** Tako je najjednostavnije i ne treba vaditi sjemenke ni dlačice: sve ostaje u plodu, a dlačice se uklanjaju tek pri cijeđenju gotovog čaja. Sušenje cijelih plodova je sporije i valja ga pratiti. [Gospodarski list](https://gospodarski.hr/Rubrike/Ljekovito-bilje/sipurika-je-puna-c-vitamina) navodi da se mogu sušiti i prepolovljeni plodovi te da rezanje ili lagano gnječenje ubrzava sušenje, ali to nije potrebno.
 
-Plodove složite u **jednom tankom sloju** na rešetku sušilice ili na čistu mrežu. Sušite na **40 do 50 °C, najviše do 60 °C**, u sušilici, pećnici ili na toplom prozračnom mjestu (pojedinosti niže). Sušenje je gotovo kada su plodovi tvrdi i lomljivi, bez ikakve mekoće. Isto načelo kao kod [sušenja kamilice](https://www.cultivias.com/bilje/kako-pravilno-osu%C5%A1iti-kamilicu-za-savr%C5%A1en-%C4%8Daj/) vrijedi i ovdje: tanak sloj i dobar protok zraka.
+Plodove složite u **jednom tankom sloju** na papir, čistu mrežu ili rešetku sušilice. Sušite na **40 do 50 °C, najviše do 60 °C**, u sušilici, pećnici ili na toplom prozračnom mjestu (pojedinosti niže). Sušenje je gotovo kada su plodovi potpuno suhi, tvrdi i lomljivi, bez ikakve mekoće. Pljesnive ili sumnjive plodove obavezno bacite. Isto načelo kao kod [sušenja kamilice](https://www.cultivias.com/bilje/kako-pravilno-osu%C5%A1iti-kamilicu-za-savr%C5%A1en-%C4%8Daj/) vrijedi i ovdje: tanak sloj i dobar protok zraka.
 
 ### Na kojoj temperaturi sušiti
 
@@ -123,15 +124,15 @@ Izvori daju različite količine pa je dobro krenuti od manje i prilagoditi okus
 
 Postupak:
 
-1. **Usitnite plodove.** Najbolje je koristiti samljeveni prah (vidi gore). Ako nemate blender, cijele suhe plodove lagano zdrobite ili nasjeckajte, tako da se otvore i da voda doprije do mesa ploda.
+1. **Usitnite plodove.** Najbolje je koristiti samljeveni prah (vidi gore). Ako nemate blender, suhe plodove grubo razmrvite nožem, tako da se otvore i da voda doprije do mesa ploda.
 
-2. **Prelijte kipućom vodom.** Odmjerite plodove u šalicu ili čajnik od stakla, keramike ili nehrđajućeg čelika. Izbjegavajte aluminij, koji, prema istom savjetu, [mijenja boju plodova](https://www.bottomlineinc.com/?p=922).
+2. **Zakuhajte.** Usitnjene plodove stavite u lonac s vodom i pustite da voda zakuha, pa lonac odmah maknite s vatre. Koristite posudu od nehrđajućeg čelika ili emajla. Izbjegavajte aluminij, koji, prema istom savjetu, [mijenja boju plodova](https://www.bottomlineinc.com/?p=922).
 
-3. **Poklopite i ostavite stajati.** Najmanje **5 minuta**, a možete i dok se ne ohladi, ako volite jači okus.
+3. **Poklopite i ostavite da odstoji.** Barem **5 minuta**, a možete i dok se ne ohladi, ako volite jači okus.
 
 4. **Procijedite kroz gusto cjedilo.** Čaj prelijte kroz **gusto sito, cjedilo ili čistu gazu** u drugu šalicu. Dlačice iz ploda nadražuju, pa je ovo korak koji se ne preskače, kao i kod [sirupa od šipka koji preporučuje procjeđivanje kroz finu tkaninu](https://woodlandtrust.org.uk/blog/2019/07/raw-rosehip-syrup).
 
-5. **Po želji začinite.** Šipak je kiselkast i voćan, a dobro se slaže s medom ili s listom mente iz vlastite tegle (kako se uzgaja, pročitajte u [članku o uzgoju mente u tegli](https://www.cultivias.com/bilje/kako-uzgojiti-mentu-u-tegli-kod-ku%C4%87e/)).
+5. **Poslužite.** Čaj ulijte u šalicu i pričekajte nekoliko minuta da se malo ohladi, a tek ga onda po želji zasladite medom. Šipak je kiselkast i voćan, a dobro se slaže s medom ili s listom mente iz vlastite tegle (kako se uzgaja, pročitajte u [članku o uzgoju mente u tegli](https://www.cultivias.com/bilje/kako-uzgojiti-mentu-u-tegli-kod-ku%C4%87e/)).
 
 Ovdje ne iznosimo tvrdnje o zdravstvenom učinku čaja: članak opisuje samo kako ga pripremiti.
 

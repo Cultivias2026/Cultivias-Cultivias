@@ -66,18 +66,18 @@ export const KALKULATORI = {
     naslov: 'Preračunajte recept na svoju količinu vode',
     label: 'Količina vode',
     jedinica: 'l',
-    baza: 5,
+    baza: 1,
     min: 1,
     max: 10,
     korak: 0.5,
     sastojci: [
-      { n: 'hladne vode', k: 5, j: 'l', z: 0.5 },
-      { n: 'kristalnog šećera', k: 5, j: 'kg', z: 0.1 },
-      { n: 'svježih listova mente', k: [200, 250], j: 'g', z: 5 },
-      { n: 'limunske kiseline', k: [15, 20], j: 'g', z: 1 },
+      { n: 'hladne vode', k: 1, j: 'l', z: 0.5 },
+      { n: 'kristalnog šećera', k: 1, j: 'kg', z: 0.1 },
+      { n: 'svježih listova mente', k: [50, 70], j: 'g', z: 5 },
+      { n: 'limunske kiseline', k: 10, j: 'g', z: 1 },
     ],
     napomena:
-      'Omjer je isti kao u receptu: kilogram šećera na litru vode. Gotov sirup čuvajte u hladnjaku do dva mjeseca ili ga zamrznite.',
+      'Omjer je isti kao u receptu: kilogram šećera na litru vode. Gotov sirup čuvajte u hladnjaku dva do tri tjedna ili ga zamrznite.',
   },
 
   'ribiz-sadnice': {

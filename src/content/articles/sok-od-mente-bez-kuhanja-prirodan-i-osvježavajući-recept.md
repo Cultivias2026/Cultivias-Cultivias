@@ -8,7 +8,7 @@ perex: Priprema soka od mente predstavlja jedan od najjednostavnijih načina da
   uživate u prirodnom okusu ove aromatične biljke.
 readTime: 7
 publishedAt: 2025-08-04
-updatedAt: 2026-11-23
+updatedAt: 2027-01-02
 expert_reviewed: false
 featured: false
 editors_pick: false
@@ -33,7 +33,7 @@ related_articles:
   - vodič-za-berbu-i-sušenje-mente-od-svježeg-lista-do-čaja
 ---
 
-Ovaj tradicionalni recept priprema se bez kuhanja: listovi mente dva dana odstoje u hladnoj vodi sa šećerom i limunskom kiselinom, a dobiveni bistri sirup pije se razrijeđen vodom. Hladni postupak čuva svjež miris mente, a sirup je jednostavno pripremiti. U nastavku saznajte koji su sastojci potrebni, kako sirup pripremiti korak po korak, kako ga sigurno čuvati i koliko šećera ima.
+Ovaj tradicionalni recept priprema se bez kuhanja: nasjeckani listovi mente 24 sata odstoje u hladnoj vodi, zatim se tekućina procijedi i pomiješa sa šećerom i limunskom kiselinom. Dobiveni sirup pije se razrijeđen vodom. Hladni postupak čuva svjež miris mente, a sirup je jednostavno pripremiti. U nastavku saznajte koji su sastojci potrebni, kako sirup pripremiti korak po korak, kako ga sigurno čuvati i koliko šećera ima.
 
 ## Zašto odabrati sok od mente bez kuhanja?
 
@@ -46,66 +46,62 @@ Za domaći sirup trebaju vam samo **četiri sastojka i malo strpljenja**. Pritom
 Za sirup od mente bez kuhanja trebate:
 
 * **svježe listove mlade [mente (metvice)](https://www.cultivias.com/bilje/menta-sve-va%C5%BEne-informacije-o-njoj/)**
-* **limunsku kiselinu** ili svježi limun
+* **limunsku kiselinu**
 * **kristalni šećer**
 * **čistu hladnu vodu**
 
-**Sastojci za 5 litara vode:**
+**Sastojci za 1 litru vode:**
 
-* **voda** – 5 litara
-* **šećer** – 5 kg
-* **menta** – 200 do 250 g svježih listova
-* **limunska kiselina** – 15 do 20 g, otprilike jedna puna žlica (najtočnije je izvagati)
+* **voda** – 1 litra
+* **šećer** – 1 kg
+* **menta** – 50 do 70 g svježih listova
+* **limunska kiselina** – oko 10 g (najtočnije je izvagati)
 
 <div data-kalkulator="menta-sok"></div>
 
-**Napomena:** Količinu šećera i limunske kiseline možete prilagoditi ukusu. Ako želite kiseliji okus, dodajte više limunske kiseline, a mente stavite više ili manje, ovisno o tome koliko jak okus želite. Uvijek je bolje početi s manjom količinom i dodati po potrebi.
+**Napomena:** Mente stavite više ili manje, ovisno o tome koliko jak okus želite. Ako želite kiseliji okus, dodajte malo više limunske kiseline, ali pazite da ne prekrije aromu mente.
 
 Imajte na umu da šećer i limunska kiselina sirup i čuvaju od kvarenja. Što manje šećera stavite, to sirup prije provrije ili se uplijesni, pa ga tada pripremite manje i brže potrošite.
 
 ## Korak po korak priprema soka
 
-Priprema traje tri dana, a svaki je korak jednostavan.
+Listovi se namaču 24 sata, a nakon toga sirup se odmah zaslađuje i puni u boce.
 
-### Prvi dan pripreme – hladni postupak
+### Priprema i namakanje mente
 
 * **Operite svježe listove mente** pod mlazom **hladne vode**, da uklonite prašinu i nečistoće.
 * **Sitno nasjeckajte** oprane i ocijeđene listove. Sjeckanjem se oslobađaju eterična ulja, koja soku daju karakterističan okus i miris.
-* Nasjeckane listove stavite u veću posudu, pospite ih **limunskom kiselinom** i dodajte **šećer**.
-* Prelijte smjesu **hladnom vodom** i pokrijte posudu. Ostavite je da odstoji **24 sata** na sobnoj temperaturi, na hladnijem mjestu, zaštićenom od sunca.
-* Smjesu povremeno promiješajte **drvenom kuhačom** ili priborom od nehrđajućeg čelika.
+* Nasjeckane listove stavite u veću posudu i prelijte ih **hladnom vodom**.
+* Posudu pokrijte i ostavite da odstoji **24 sata** na sobnoj temperaturi, na hladnijem mjestu, zaštićenom od sunca.
+* U ta 24 sata smjesu povremeno promiješajte **drvenom kuhačom** ili priborom od nehrđajućeg čelika.
 
 Posudu birajte od stakla, keramike ili nehrđajućeg čelika. Posude i pribor od aluminija ili bakra nisu za kisele smjese, jer kiselina iz njih otapa metal.
 
-### Drugi dan – filtriranje i dozrijevanje bez termičke obrade
+### Cijeđenje, šećer i limunska kiselina
 
-Nakon 24 sata slijedi filtriranje i dozrijevanje:
+Nakon 24 sata:
 
-* **Lagano procijedite sadržaj** kroz gusto cjedilo ili nekoliko slojeva gaze. Budite nježni, da se tekućina ne zamuti.
-* U bistru tekućinu po želji **dodajte još šećera** i kolutove svježeg limuna.
-* Posudu ponovno pokrijte i ostavite da odstoji još **24 sata**.
-* Tijekom drugog dana smjesu povremeno **promiješajte drvenom kuhačom**, da se šećer potpuno otopi.
+* **Procijedite sok** kroz gusto cjedilo, a listove dobro pritisnite da izvučete sav sok.
+* U tekućinu dodajte **šećer**, kilogram na svaku litru vode.
+* Dodajte i **limunsku kiselinu**, otprilike 10 g na litru vode.
+* Sve miješajte kuhačom **dok se šećer potpuno ne otopi**.
 
-### Finalno filtriranje i punjenje (3. dan)
+Ako želite bistriji sirup, prije punjenja ga još jednom procijedite kroz fino cjedilo ili gazu. Tako će na dnu boca biti manje taloga.
 
-Nakon drugog dana sok od mente još jednom procijedite kroz fino cjedilo. Tako će sirup biti bistar, a na dnu boca neće se stvarati talog.
+### Punjenje u boce
 
-Temeljito filtriranje važno je i za trajnost, jer sirup nije toplinski obrađen.
-
-**Punjenje i skladištenje:**
-
-* Za punjenje koristite isključivo **čiste, oprane i osušene staklene boce**.
-* Pažljivo ulijte sok, ostavljajući **oko 2 cm prostora do vrha**.
-* Boce **dobro zatvorite**, da sirup ne dolazi u dodir sa zrakom.
+* Koristite isključivo **čiste, oprane i osušene staklene boce**.
+* Pažljivo ulijte sirup, ostavljajući **oko 2 cm prostora do vrha**.
+* Boce **dobro zatvorite** i odmah spremite u hladnjak.
 
 ## Čuvanje i trajnost soka
 
 Sirup koji se ne kuha nije steriliziran. Šećer i limunska kiselina usporavaju kvarenje, ali ga ne sprječavaju potpuno, pa sirup može provreti ili se uplijesniti.
 
-* **U hladnjaku** – sirup čuvajte u hladnjaku, gdje ostaje svjež do dva mjeseca. Otvorenu bocu uvijek vratite u hladnjak.
+* **U hladnjaku** – sirup čuvajte u hladnjaku, gdje bi trebao ostati svjež dva do tri tjedna. Otvorenu bocu uvijek vratite u hladnjak.
 * **U zamrzivaču** – za dulje čuvanje sirup ulijte u čiste plastične boce, ostavite prostor za širenje i zamrznite ga. Tako se čuva nekoliko mjeseci bez gubitka kvalitete.
 
-**Ako se u sirupu pojave mjehurići, miris po alkoholu ili kiselom, zamućenje ili plijesan, sirup bacite.** Takav sirup je provrio ili se pokvario i ne treba ga piti.
+**Ako se u sirupu pojave mjehurići, čudan miris (po alkoholu ili kiselom), plijesan ili bilo kakva vizualna promjena, sirup bacite.** Takav sirup je provrio ili se pokvario i ne treba ga piti.
 
 ## Prednosti soka od mente bez kuhanja
 
@@ -115,7 +111,7 @@ Ipak, sirup od mente nije izvor vitamina. U njemu je ponajprije otopljeni šeće
 
 ## Koliko šećera i kalorija ima sok od mente?
 
-Po ovom receptu, s 5 kg šećera na 5 litara vode, 100 ml sirupa ima otprilike 60 g šećera i oko 240 kcal. Čaša od 250 ml u koju ulijete 50 ml sirupa tako sadrži oko 30 g šećera i oko 120 kcal.
+Po ovom receptu, s kilogramom šećera na litru vode, 100 ml sirupa ima otprilike 60 g šećera i oko 240 kcal. Čaša od 250 ml u koju ulijete 50 ml sirupa tako sadrži oko 30 g šećera i oko 120 kcal.
 
 Svjetska zdravstvena organizacija (WHO) savjetuje odraslima i djeci da slobodni šećeri, odnosno dodani šećer te šećer iz meda, sirupa i sokova, čine manje od 10 % dnevnog unosa energije. Za odraslu osobu to je otprilike 50 g na dan, a još bolje je manje od 25 g. Jedna čaša soka od mente tako može potrošiti veći dio te granice.
 
