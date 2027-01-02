@@ -64,7 +64,7 @@ To su dvije vrste iz istog roda, *Cymbopogon*. Obje su visoke trave, rastu u bus
 
 ## Kako ih razlikovati
 
-Na naslovnoj slici lijevo je limunska trava, a desno citronela.
+<div class="cv-slika-par"><figure class="cv-slika"><img src="/images/articles/limunska-trava-svijetla-zadebljala-baza-stabljike.webp" alt="Limunska trava: svežanj stabljika sa svijetlom, zadebljalom bazom i zelenim listovima, uz narezane kolutiće i nož" width="576" height="432" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption><b>Limunska trava</b>: svijetla, zadebljala baza stabljike, za kuhinju i čaj</figcaption></figure><figure class="cv-slika"><img src="/images/articles/citronela-crvenkasta-baza-stabljike-i-dugi-listovi.webp" alt="Citronela: svežanj stabljika s crvenkastom bazom i dugim zelenim listovima, uz bočicu eteričnog ulja" width="576" height="432" loading="lazy" decoding="async"><span class="cv-ai-oznaka"><span class="cv-ai-oznaka__bedz" aria-hidden="true">AI</span><span>Ilustracija je generirana umjetnom inteligencijom</span></span><figcaption><b>Citronela</b>: crvenkasta baza stabljike, za eterično ulje</figcaption></figure></div>
 
 | | Limunska trava | Citronela |
 | --- | --- | --- |
